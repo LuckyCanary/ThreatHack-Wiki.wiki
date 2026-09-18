@@ -1,26 +1,35 @@
 # Geomancer
 
-The **Geomancer** is the culminating boss of the Era 1 public playtest and the endpoint of the [Warding Route](Warding-Route).
+Era 1 boss whose encounter mechanics sit on top of a normal underlying Actor stat block.
 
-> **Spoiler warning:** The sections below discuss encounter structure and rewards.
+## Runtime baseline
 
-## Encounter identity
+| Property | Value |
+|---|---|
+| Max HP | 280 |
+| Body HP | 180 |
+| Max Mana | 80 |
+| Armor | 5 |
+| Physical Evasion | 0% |
+| Movement time | 100% |
+| Impact | 5 |
+| Stability | 5 |
+| Magic Resistance | 0 |
+| Resolve | 20 |
+| XP reward | 250 |
+| Attributes | Might 1, Precision 3, Vitality 4, Perception 4, Will 4 |
+| Elemental / status profile | Boss encounter mechanics provide additional protection/invulnerability windows |
 
-The fight expands the ward-network lessons introduced by [Warding Chambers](Warding-Chamber). It is a multi-stage encounter built around ward machinery, defenders, movement, and explicit vulnerability windows rather than a single uninterrupted damage race.
+The boss encounter layers phase rules and ward-network mechanics over these underlying actor stats; raw HP/Armor do not describe every vulnerability window.
 
-## Reading the fight
+## Boss-stat caveat
 
-The Geomancer is protected during command/mechanic states and becomes vulnerable during intended attack windows. Ward defenders and room machinery are part of the encounter state, so killing ordinary enemies is not always the same thing as progressing the boss.
-
-The encounter uses several authored phases and transitions, with dialogue and visual state changes intended to indicate the next objective.
-
-## Reward
-
-Defeating the Geomancer allows the player to recover the unique [Geomancer's Staff](Geomancers-Staff) and advance the Era 1 campaign objective.
+The Geomancer's **280 Max HP** is the runtime result of 180 Body HP plus Vitality 4. Encounter phases can make the boss invulnerable or otherwise change what attacks are meaningful, so this number should not be read as a simple stand-and-trade health pool.
 
 ## See also
 
-- [Campaign](Campaign)
-- [Warding Route](Warding-Route)
-- [Warding Chamber](Warding-Chamber)
-- [Geomancer's Staff](Geomancers-Staff)
+- [Creature Stats](Creature-Stats)
+- [Creatures](Creatures)
+- [Combat](Combat)
+- [Creature Interaction Matrix](Creature-Interaction-Matrix)
+- [Ward Interaction Matrix](Ward-Interaction-Matrix)

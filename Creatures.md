@@ -22,3 +22,8 @@ See [Elements and Surfaces](Elements-and-Surfaces), [Status Effects](Status-Effe
 ## Related reference
 
 See [Creature Interaction Matrix](Creature-Interaction-Matrix).
+
+
+## Exact stats
+
+See [Creature Stats](Creature-Stats) for runtime-derived baseline HP, Armor, defenses, movement timing, attributes, and XP.

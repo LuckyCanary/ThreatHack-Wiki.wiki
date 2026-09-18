@@ -1,23 +1,32 @@
 # Ward Wisp
 
-Agile arcane support. Its high lightning resistance and Electrified immunity make direct electrical pressure inefficient compared with other approaches.
+Agile arcane support tied closely to the ward ecosystem.
 
-## Base profile
+## Runtime baseline
 
 | Property | Value |
 |---|---|
+| Max HP | 45 |
 | Body HP | 20 |
-| Innate Armor | 0 |
+| Max Mana | 80 |
+| Armor | 0 |
 | Physical Evasion | 20% |
-| Movement | Fast (70% movement time) |
-| Elemental profile | Lightning 80% resistance; Electrified immune |
+| Movement time | 70% |
+| Impact | 5 |
+| Stability | 5 |
+| Magic Resistance | 20 |
+| Resolve | 20 |
+| XP reward | 15 |
+| Attributes | Might 1, Precision 3, Vitality 1, Perception 3, Will 4 |
+| Elemental / status profile | Lightning 80%; Electrified immune |
 
-## Strategy notes
-
-ThreatHack creatures are intended to be read in context. Nearby allies, terrain, surfaces, equipment, and room mechanics can matter as much as the creature's raw profile.
+Ward-network support can change its tactical behavior; these are its unmodified prototype values.
 
 ## See also
 
+- [Creature Stats](Creature-Stats)
 - [Creatures](Creatures)
 - [Combat](Combat)
-- [Elements and Surfaces](Elements-and-Surfaces)
+- [Creature Interaction Matrix](Creature-Interaction-Matrix)
+- [Ward Interaction Matrix](Ward-Interaction-Matrix)
+- [Elemental Interaction Matrix](Elemental-Interaction-Matrix)

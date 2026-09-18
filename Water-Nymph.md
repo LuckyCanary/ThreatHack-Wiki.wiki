@@ -1,23 +1,31 @@
 # Water Nymph
 
-Water-aligned caster. Water attacks are ineffective, while lightning is a pronounced vulnerability.
+Water-aligned fountain-bound creature with strong elemental asymmetries.
 
-## Base profile
+## Runtime baseline
 
 | Property | Value |
 |---|---|
+| Max HP | 110 |
 | Body HP | 60 |
-| Innate Armor | 0 |
-| Physical Evasion | — |
-| Movement | 90% movement time |
-| Elemental profile | Water immune; Fire 50% resist; Lightning vulnerability; partial Burning resistance |
+| Max Mana | 80 |
+| Armor | 0 |
+| Physical Evasion | 0% |
+| Movement time | 90% |
+| Impact | 5 |
+| Stability | 5 |
+| Magic Resistance | 0 |
+| Resolve | 20 |
+| XP reward | 85 |
+| Attributes | Might 1, Precision 1, Vitality 2, Perception 3, Will 4 |
+| Elemental / status profile | Water immune; Fire 50%; Lightning -100%; Burning status resistance 50% |
 
-## Strategy notes
-
-ThreatHack creatures are intended to be read in context. Nearby allies, terrain, surfaces, equipment, and room mechanics can matter as much as the creature's raw profile.
+Fountain-bound healing and environmental behavior can make its effective durability higher than its baseline HP suggests.
 
 ## See also
 
+- [Creature Stats](Creature-Stats)
 - [Creatures](Creatures)
 - [Combat](Combat)
-- [Elements and Surfaces](Elements-and-Surfaces)
+- [Creature Interaction Matrix](Creature-Interaction-Matrix)
+- [Elemental Interaction Matrix](Elemental-Interaction-Matrix)

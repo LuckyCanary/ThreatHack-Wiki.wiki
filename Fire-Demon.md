@@ -1,25 +1,31 @@
 # Fire Demon
 
-The **Fire Demon** is the current implemented name of the Era 1 fire-aligned environmental creature.
+Fast fire-aligned skirmisher/caster with strong Fire protection and a Water weakness.
+
+## Runtime baseline
 
 | Property | Value |
-|---|---:|
-| HP | 24 |
+|---|---|
+| Max HP | 49 |
+| Body HP | 24 |
+| Max Mana | 60 |
 | Armor | 0 |
-| Magic Resistance | 1 |
-| Movement time | 80% |
-| XP | 32 |
 | Physical Evasion | 18% |
-| Fire resistance | 90% + Fire immunity |
-| Water resistance | -50% vulnerability |
-| Burning | Immune |
+| Movement time | 80% |
+| Impact | 5 |
+| Stability | 5 |
+| Magic Resistance | 5 |
+| Resolve | 15 |
+| XP reward | 32 |
+| Attributes | Might 1, Precision 3, Vitality 1, Perception 3, Will 3 |
+| Elemental / status profile | Fire immune; Water -50%; Burning immune |
 
-## Environment interaction
-
-Fire Demons are tied to the oil/fire ecosystem rather than being only ordinary room population. Newly ignited connected oil can rarely produce one, with the ignition event controlling the emergence so a connected pool does not repeatedly spawn them from the same ignition.
+Its spell/AI behavior is not represented by the raw ratings alone.
 
 ## See also
 
-- [Fire](Fire)
-- [Oil](Oil)
+- [Creature Stats](Creature-Stats)
+- [Creatures](Creatures)
+- [Combat](Combat)
+- [Creature Interaction Matrix](Creature-Interaction-Matrix)
 - [Elemental Interaction Matrix](Elemental-Interaction-Matrix)
