@@ -25,3 +25,7 @@ Successful meaningful accomplishments award skill progress; repeat farming of th
 - [Perception](Perception)
 - [Traps](Traps)
 - [Doors and Locks](Doors-and-Locks)
+
+## Social uses
+
+Stealing is used against both merchants and eligible neutral NPC belongings. See [Social Interaction Matrix](Social-Interaction-Matrix) for detection consequences, hiring, and surrender.

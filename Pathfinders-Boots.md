@@ -1,23 +1,18 @@
 # Pathfinder's Boots
 
-Insulated soles resist Lightning and electrical disruption, though poorly made pairs can become dangerously conductive when soaked.
-
-## Statistics
+Insulated boots built for dangerous terrain and electrical hazards.
 
 | Property | Value |
 |---|---|
-| Slot/type | Boots |
-| Requirements | None |
-| Defense rating | 5 |
-| Hazard Damage Reduction Rating | 300 |
-| Elemental resistances | Lightning 20% |
-| Status resistances | Electrified 25% |
+| Armor | 5 |
+| Hazard damage reduction | **30%** |
+| Lightning resistance | 20% |
+| Electrified status resistance | 25% |
+
+Cursed/Blessed quality can significantly change the hazard and electrical protection. A cursed pair also has a dangerous Waterlogged × Lightning interaction.
 
 ## Acquisition
 
-The Survey route puzzle chain grants Pathfinder's Boots as its capstone reward once all required Survey stations are solved.
+Pathfinder's Boots are the Survey-route capstone reward and can also enter merchant stock at floor 5.
 
-## See also
-
-- [Equipment](Equipment)
-- [Combat](Combat)
+See [Survey Branch](Survey-Branch), [Elemental Interaction Matrix](Elemental-Interaction-Matrix), and [Loot and Availability](Loot-and-Availability).

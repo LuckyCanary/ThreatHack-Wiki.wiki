@@ -1,16 +1,26 @@
-# Armor and Equipment
+# Equipment
 
-Current equipment definitions include body armor, headgear, gloves, boots/greaves, shields, rings, amulets, and magical foci.
+ThreatHack separates equipment by slot and tactical role rather than treating Armor as a single linear upgrade track.
 
-Examples include **Padded Tunic**, **Ranger's Jerkin**, **Runesewn Robe**, **Forged Cuirass**, **Horned Helm**, **Runeward Cowl**, **Emberforged Gauntlets**, **Hawkeye Gloves**, **Silentstep Boots**, **Pathfinder's Boots**, **Ironroot Greaves**, **Buckler**, **Kite Shield**, **Ward Shield**, several rings and amulets, and the **Runic Focus**.
+## Slots
 
-Special equipment generally keeps its core identity across BUC states: blessed versions strengthen the defining effect while cursed versions weaken or worsen it rather than transforming the item into a different type.
+Body armor, helmet, gloves, boots/greaves, shield, two ring slots, amulet, weapon, ammunition, and backup weapon/shield/ammunition state are represented separately. Weapon traits such as **Two-Handed** can restrict compatible equipment combinations.
 
+## Current Era 1 examples
 
-## Requirements
+| Slot | Examples | Typical role |
+|---|---|---|
+| Body | [Padded Tunic](Padded-Tunic), [Ranger's Jerkin](Rangers-Jerkin), [Runesewn Robe](Runesewn-Robe), [Forged Cuirass](Forged-Cuirass) | Physical protection or build support |
+| Helmet | [Horned Helm](Horned-Helm), [Hunter's Hood](Hunters-Hood), [Runeward Cowl](Runeward-Cowl) | Charge, accuracy/Perception, anti-magic |
+| Gloves | [Emberforged Gauntlets](Emberforged-Gauntlets), [Hawkeye Gloves](Hawkeye-Gloves), [Channeler's Wraps](Channelers-Wraps) | Melee heat, ranged precision, Mana efficiency |
+| Feet | [Silentstep Boots](Silentstep-Boots), [Fleet Boots](Fleet-Boots), [Pathfinder's Boots](Pathfinders-Boots), [Ironroot Greaves](Ironroot-Greaves) | Noise, mobility/status control, hazards, stability |
+| Shield | [Buckler](Buckler), [Kite Shield](Kite-Shield) | Guard capacity, Armor, Stability |
+| Jewelry | [Jewelry](Jewelry) | Build modifiers, resources, utility, drawbacks |
 
-Some specialist equipment has attribute or technique requirements. See [Equipment Requirements](Equipment-Requirements) for the consolidated current list.
+The **Ward Shield** and **Runic Focus** exist in the development catalog but are not ordinary current Era 1 loot; they are intentionally not presented as normal obtainable gear here.
 
-## Related reference
+## Requirements and BUC
 
-See [Item Interaction Matrix](Item-Interaction-Matrix).
+Some specialist gear has Might, Precision, Will, or technique requirements. See [Equipment Requirements](Equipment-Requirements). Many items also respond to Blessed/Uncursed/Cursed quality; BUC usually modifies the item's defining effect rather than changing its identity.
+
+See [Blessed, Uncursed and Cursed](Blessed-Uncursed-Cursed) and [Item Interaction Matrix](Item-Interaction-Matrix).

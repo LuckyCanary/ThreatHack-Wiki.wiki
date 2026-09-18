@@ -1,26 +1,17 @@
 # Crossbow
 
-A braced, highly accurate shot with exceptional power, penetration, and Impact; its mechanism must be reloaded after firing.
-
-## Statistics
+A one-handed heavy ranged weapon with a deliberate **loaded → fire → unloaded → reload** rhythm.
 
 | Property | Value |
 |---|---|
-| Slot/type | Weapon |
 | Requirements | Might 3, Precision 2 |
-| Traits | Crossbow |
 | Weight | 5.0 |
-| Ranged power rating | 35 |
-| Ranged accuracy rating | 150 |
-| Ranged armor penetration | 350 |
-| Flat ranged penetration | 5 |
-| Impact rating | 25 |
+| Ranged power | 35 |
+| Ranged accuracy bonus | +15 percentage points |
+| Ranged Armor penetration | **35%** |
+| Flat Armor penetration | 5 |
+| Impact | 25 |
 
-## Combat role
+The Crossbow fires [Bolts](Bolt). Its high power, accuracy, penetration, and Impact are balanced by the reload commitment after each shot.
 
-One-handed heavy ranged weapon with strong power, accuracy, penetration, and Impact. Firing leaves it unloaded and it must be reloaded.
-
-## See also
-
-- [Weapons](Weapons)
-- [Combat](Combat)
+See [Ranged Combat](Ranged-Combat), [Ammunition](Ammunition), and [Equipment Requirements](Equipment-Requirements).

@@ -1,24 +1,16 @@
 # Pilgrim's Spear
 
-Controls approach with Reach, but loses accuracy when enemies crowd inside the spear point.
-
-## Statistics
+A Reach weapon used by Pilgrims and Priest Guards to control approach.
 
 | Property | Value |
 |---|---|
-| Slot/type | Weapon |
 | Requirements | Might 2 |
 | Traits | Reach |
 | Weight | 5.0 |
-| Power rating | 15 |
-| Melee accuracy rating | 25 |
-| Melee armor penetration | 150 |
+| Power | 15 |
+| Melee accuracy bonus | +2.5 percentage points |
+| Melee Armor penetration | **15%** |
 
-## Combat role
+Reach lets the spear threaten entry into its preferred space, but the weapon loses accuracy when an enemy crowds inside the spear point.
 
-Reach weapon for controlling approach. It becomes less accurate when a target crowds inside the spear point.
-
-## See also
-
-- [Weapons](Weapons)
-- [Combat](Combat)
+See [Weapons](Weapons), [Combat Interaction Matrix](Combat-Interaction-Matrix), and [Pilgrims](Pilgrims).

@@ -1,29 +1,24 @@
-# Creatures
+# Creatures and Actors
 
-The current Era 1 public-playtest ecology includes ordinary dungeon rivals, elemental creatures, and ward-network enemies.
+Era 1 mixes hostile dungeon creatures with neutral travelers and the player's companion. This page is the behavior index; numerical baselines are centralized on [Creature Stats](Creature-Stats).
 
-## Common Era 1 threats
+## Hostile threats
 
-- [Ruin Delver](Ruin-Delver) — mobile rival explorer using equipment and items
-- [Glyph Scarab](Glyph-Scarab) — ward-maintenance creature that applies Ward Marks
-- [Ward Wisp](Ward-Wisp) — agile arcane support creature
-- [Ward Construct](Ward-Construct) — slow armored ward guardian
-- [Water Nymph](Water-Nymph) — water-aligned caster with strong elemental affinities
-- [Fire Demon](Fire-Demon) — agile fire-aligned caster
-
-## Boss
-
+- [Ruin Delver](Ruin-Delver) — scavenging humanoid combatant
+- [Glyph Scarab](Glyph-Scarab) — ward-maintenance creature
+- [Ward Wisp](Ward-Wisp) — mobile ward support/controller
+- [Ward Construct](Ward-Construct) — slow armored defender
+- [Water Nymph](Water-Nymph) — water-aligned caster
+- [Fire Demon](Fire-Demon) — fire-aligned threat associated with oil ignition
 - [Geomancer](Geomancer) — Era 1 boss
 
-Creature effectiveness depends on more than HP. Armor, evasion, resistances, immunities, movement timing, AI role, equipment, and environmental interactions all matter.
+## Allied and neutral actors
 
-See [Elements and Surfaces](Elements-and-Surfaces), [Status Effects](Status-Effects), and [Combat](Combat) for shared mechanics.
+- [Fang](Fang) — permanent companion
+- [Scavengers](Scavengers)
+- [Pilgrims](Pilgrims)
+- [Priests](Priests)
+- [Priest Guard](Priest-Guard)
+- [Merchants](Merchants)
 
-## Related reference
-
-See [Creature Interaction Matrix](Creature-Interaction-Matrix).
-
-
-## Exact stats
-
-See [Creature Stats](Creature-Stats) for runtime-derived baseline HP, Armor, defenses, movement timing, attributes, and XP.
+See [Creature Interaction Matrix](Creature-Interaction-Matrix) for ecology and [Social Interaction Matrix](Social-Interaction-Matrix) for neutral relationships.

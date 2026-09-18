@@ -1,32 +1,26 @@
 # Ward Wisp
 
-Agile arcane support tied closely to the ward ecosystem.
+A fast ward-support creature that can channel Ward Shock and becomes more dangerous around a powered ward network.
 
-## Runtime baseline
+## Baseline stats
 
-| Property | Value |
-|---|---|
-| Max HP | 45 |
-| Body HP | 20 |
-| Max Mana | 80 |
-| Armor | 0 |
-| Physical Evasion | 20% |
+| Stat | Value |
+|---|---:|
+| Max HP | **45** |
+| Armor | **0** |
+| Evasion | 20% |
 | Movement time | 70% |
-| Impact | 5 |
-| Stability | 5 |
-| Magic Resistance | 20 |
-| Resolve | 20 |
-| XP reward | 15 |
-| Attributes | Might 1, Precision 3, Vitality 1, Perception 3, Will 4 |
-| Elemental / status profile | Lightning 80%; Electrified immune |
+| XP | 15 |
 
-Ward-network support can change its tactical behavior; these are its unmodified prototype values.
+## Defenses
+
+Lightning 80%; Electrified immune.
+
+## Interactions
+
+See [Creature Interaction Matrix](Creature-Interaction-Matrix) for ecology and AI relationships. See [Ward Interaction Matrix](Ward-Interaction-Matrix) for the ward-network details.
 
 ## See also
 
 - [Creature Stats](Creature-Stats)
 - [Creatures](Creatures)
-- [Combat](Combat)
-- [Creature Interaction Matrix](Creature-Interaction-Matrix)
-- [Ward Interaction Matrix](Ward-Interaction-Matrix)
-- [Elemental Interaction Matrix](Elemental-Interaction-Matrix)

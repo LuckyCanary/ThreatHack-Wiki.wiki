@@ -4,7 +4,7 @@ ThreatHack's elemental system is stateful: the same hit can produce different da
 
 ## Actor-state interactions
 
-| Source / state | Target / context | Implemented result |
+| Source / state | Target / context | Result |
 |---|---|---|
 | Water | Burning actor | Clears Burning; Waterlogged can then apply |
 | Water | Oiled actor | Removes Oiled and **does not** immediately make the actor Waterlogged on that same application |

@@ -1,37 +1,39 @@
 # Loot and Availability
 
-Era 1 loot broadens by floor instead of making the full catalog available immediately. This page summarizes **ordinary loose-floor and merchant progression**, not guaranteed branch rewards or every creature/room-specific drop.
+Era 1 does not expose the whole item catalog at once. **Loose-floor loot and merchant stock have separate gates**, while branch rewards and creature-specific drops can bypass those ordinary tables. This distinction matters when asking whether an item is merely defined or actually obtainable in the current demo.
 
-## Floor 1 baseline
+## Loose-floor progression
 
-Loose-floor basics include unidentified consumables, Arrows, Bolts, Gold, Apple, Cheese, Bread, Food Rations, Lockpicks, Fire Strikers, ornamental jewelry, and several harmful jewelry outcomes. Merchants can already sell basic food, Arrows, Health Potion, Identify/Mapping effects, Lockpicks, Hunting Knife, and Ranger's Jerkin. Unidentified potion/scroll effects can appear in shops from floor 1 so shop presence does not identify an appearance.
+| Earliest tier | Notable additions to ordinary loose-floor loot |
+|---|---|
+| Floor 1 | Unidentified potions/scrolls, Arrows, Bolts, Gold, Apple, Cheese, Bread, Food Ration, Lockpick, Fire Striker, ornamental jewelry, Ring of Frailty, Ring of Clumsiness, Amulet of Burden |
+| Floor 2 | Spark/Ignite spellbooks, Bow, Crossbow, Buckler, Runed Staff, Surveyor's Pick, Runesewn Robe, Ranger's Jerkin, Emberforged Gauntlets, Silentstep Boots, Hawkeye Gloves, Channeler's Wraps, Water Jet spellbook |
+| Floor 3 | Confuse, Knock, Water Jet, Reveal and Cure Wounds spellbooks; Ironroot Greaves, Fleet Boots, Mnemonic Amulet, Ring of Vigilance, Horned Helm, Hunter's Hood, Runeward Cowl |
+| Floor 4 | Pilgrim's Hammer, Ring of Resonance, Ring of Might, Ring of Archery, Windreader Amulet, Forged Cuirass, Kite Shield, Amulet of Fortitude, Ring of Steadfast Guard, Devotional Amulet, Dispel spellbook |
+| Floor 5 | Stone Skin spellbook and late-tier food weighting changes |
 
-## Floor 2 expansion
+Weights vary by floor; appearing in a tier means the item is eligible, not guaranteed.
 
-Ordinary availability expands to early magic and specialist gear including Spark/Ignite spellbooks, Bow, Crossbow, Buckler, Runed Staff, Surveyor's Pick, Runesewn Robe, Ranger's Jerkin, Emberforged Gauntlets, Silentstep Boots, Hawkeye Gloves, Channeler's Wraps, and Water Jet spellbook. Merchant progression also opens several related consumables and spellbooks.
+## Merchant progression
 
-## Floor 3 expansion
+| Earliest floor | Notable stock unlocked |
+|---|---|
+| 1 | Basic food, Arrows, Health Potion, Identify/Mapping, Lockpick, Hunting Knife, Ranger's Jerkin; unidentified potion/scroll effects can also appear so shop stock does not reveal an unknown appearance |
+| 2 | Bolts, Fire Striker, Surveyor's Pick, Bow, Buckler, Crossbow, Runed Staff, Runesewn Robe, Strength/Mana potions, Lightning/Knock effects, Spark/Ignite spellbooks, Silentstep Boots, Hawkeye Gloves, Channeler's Wraps |
+| 3 | Confuse, Cure Wounds, Knock, Water Jet and Reveal spellbooks; Backwash/Fireball scrolls; Ring of Vigilance, Horned Helm, Hunter's Hood, Runeward Cowl, Pilgrim's Spear, Fleet Boots |
+| 4 | Dispel spellbook, Pilgrim's Hammer, late rings/amulets, Kite Shield, Forged Cuirass, Emberforged Gauntlets |
+| 5 | Stone Skin spellbook, Pathfinder's Boots |
 
-Confuse, Knock, Water Jet, Reveal, and Cure Wounds spellbooks become structurally available along with gear such as Ironroot Greaves, Fleet Boots, Mnemonic Amulet, Ring of Vigilance, Horned Helm, Hunter's Hood, Runeward Cowl, and Pilgrim's Spear through merchant progression.
+## Other acquisition paths
 
-## Floor 4 expansion
+- **Starting kit:** Hunting Knife, Padded Tunic, Food Ration.
+- **Survey route:** Pathfinder's Boots are also a capstone reward path rather than only a shop possibility.
+- **Creature/remains tables:** Water Nymphs, Ward creatures, and other actors can have dedicated loot/remains outcomes.
+- **Ruin Delver:** drops what it is actually carrying/scavenged rather than creating a synthetic fixed death bundle.
+- **Era 1 finale:** Geomancer's Staff is a unique capstone reward.
 
-Late-Era-1 ordinary gear includes Pilgrim's Hammer, Ring of Resonance, Ring of Might, Ring of Archery, Windreader Amulet, Forged Cuirass, Kite Shield, Amulet of Fortitude, Ring of Steadfast Guard, Devotional Amulet, and Dispel spellbook.
+## Defined but not ordinary current-demo loot
 
-## Floor 5
+Ward Shield and Runic Focus are defined equipment but excluded from ordinary Era 1 procedural/merchant distribution. The Levitate spellbook is retired from the active learned-spell pool. Later-development items such as Everfull Quiver are not ordinary current-demo content.
 
-Stone Skin spellbook reaches its ordinary access gate; Pathfinder's Boots can enter merchant availability at floor 5, while the Survey route also has its own capstone reward path.
-
-## Context-specific sources
-
-Creature drops and authored rooms can use their own tables. For example, Water Nymph profiles can produce potions, Backwash Scrolls, and Water Jet spellbooks; Ward-network creatures have their own profiles; Ruin Delvers use carried/scavenged inventory as death loot rather than generating a synthetic fixed drop at death.
-
-## Not ordinary Era 1 loot
-
-Deferred Ward Shield and Runic Focus are explicitly excluded from Era 1 procedural sources and merchants. Levitate's spellbook is retired from the active player spell pool. Later-development campaign items such as Everfull Quiver are not part of the ordinary current-demo catalog.
-
-## See also
-
-- [Items](Items)
-- [Merchants](Merchants)
-- [Spells](Spells)
+See [Items](Items), [Merchants](Merchants), and [Branches](Branches).

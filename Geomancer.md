@@ -1,35 +1,29 @@
 # Geomancer
 
-Era 1 boss whose encounter mechanics sit on top of a normal underlying Actor stat block.
+The Geomancer is the Era 1 boss and the culmination of the Warding route. The fight is built around encounter phases and ward-network objectives rather than a simple race through one health bar.
 
-## Runtime baseline
+## Baseline stats
 
-| Property | Value |
-|---|---|
-| Max HP | 280 |
-| Body HP | 180 |
+| Stat | Value |
+|---|---:|
+| Max HP | **280** |
 | Max Mana | 80 |
 | Armor | 5 |
-| Physical Evasion | 0% |
+| Evasion | 0% |
 | Movement time | 100% |
 | Impact | 5 |
 | Stability | 5 |
 | Magic Resistance | 0 |
 | Resolve | 20 |
-| XP reward | 250 |
-| Attributes | Might 1, Precision 3, Vitality 4, Perception 4, Will 4 |
-| Elemental / status profile | Boss encounter mechanics provide additional protection/invulnerability windows |
+| XP | 250 |
+| Might / Precision / Vitality / Perception / Will | 1 / 3 / 4 / 4 / 4 |
 
-The boss encounter layers phase rules and ward-network mechanics over these underlying actor stats; raw HP/Armor do not describe every vulnerability window.
+> **Spoilers below:** the following sections discuss the structure of the boss encounter.
 
-## Boss-stat caveat
+## Encounter structure
 
-The Geomancer's **280 Max HP** is the runtime result of 180 Body HP plus Vitality 4. Encounter phases can make the boss invulnerable or otherwise change what attacks are meaningful, so this number should not be read as a simple stand-and-trade health pool.
+The Geomancer's raw HP and Armor do not describe every damage window. Ward-network commands, protection phases, support creatures, and the state of the chamber determine when direct attacks are meaningful. Treat phase objectives as part of the boss's defense rather than assuming every turn should be spent attacking the Geomancer directly.
 
-## See also
+The encounter eventually rewards [Geomancer's Staff](Geomancers-Staff). The staff grants the player's Ward Shock/Bind action, but does not transfer the Geomancer's boss-only Shock Lattice or Impalement techniques.
 
-- [Creature Stats](Creature-Stats)
-- [Creatures](Creatures)
-- [Combat](Combat)
-- [Creature Interaction Matrix](Creature-Interaction-Matrix)
-- [Ward Interaction Matrix](Ward-Interaction-Matrix)
+See [Warding Chamber](Warding-Chamber), [Ward Interaction Matrix](Ward-Interaction-Matrix), [Creature Stats](Creature-Stats), and [Geomancer's Staff](Geomancers-Staff).

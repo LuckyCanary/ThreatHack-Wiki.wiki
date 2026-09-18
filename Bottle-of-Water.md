@@ -1,12 +1,15 @@
 # Bottle of Water
 
-Ordinary bottled water.
+A portable use of the fountain-water system.
 
-## Effect
+## Uses
 
-Can be blessed at an altar to create Holy Water. It also participates in water interactions.
+- **Drink:** resolves the normal fountain drink outcome from the bottle.
+- **Pour on equipment:** resolves the fountain dip effect for a carried equippable item.
+- **Offer to Fang:** resolves the fountain drink effect for Fang.
+- **Altar interaction:** a valid blessing rite can transform the bottle into [Holy Water](Holy-Water).
 
-## Item properties
+Because the contents use fountain outcome rules, Bottle of Water is more than a simple Waterlogged consumable.
 
 | Property | Value |
 |---|---|
@@ -14,8 +17,4 @@ Can be blessed at an altar to create Holy Water. It also participates in water i
 | Stackable | Yes |
 | Starts unidentified | Yes |
 
-## See also
-
-- [Consumables](Consumables)
-- [Identification](Identification)
-- [Elements and Surfaces](Elements-and-Surfaces)
+See [Fountains](Fountains), [Item Interaction Matrix](Item-Interaction-Matrix), and [Faith and Altars](Faith-and-Altars).

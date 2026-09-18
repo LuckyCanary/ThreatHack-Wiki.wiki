@@ -24,7 +24,7 @@ ThreatHack uses temporary states for elemental interactions, tactical openings, 
 
 ## Magical/support states
 
-Stone Skin, Ward, Reveal, Confused, Sickened, Weakened, Strengthened, Hallucinating, Concealed, ward-binding states, and encounter-specific effects use the same actor-state framework but have their own mechanics.
+[Stone Skin](Stone-Skin), Ward, Reveal, [Confused](Confused), Sickened, Weakened, Strengthened, Hallucinating, Concealed, ward-binding states, and encounter-specific effects use the same actor-state framework but have their own mechanics.
 
 ## See also
 

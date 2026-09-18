@@ -16,3 +16,7 @@ Depending on state and Favor, altar interactions can include:
 - prayer and covenant interaction.
 
 Meditation and Red Hunt challenge content can grant temporary benefits and interact with Favor differently depending on the player's covenant.
+
+## See also
+
+- [Social Interaction Matrix](Social-Interaction-Matrix)

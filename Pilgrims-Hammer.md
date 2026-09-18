@@ -1,24 +1,16 @@
 # Pilgrim's Hammer
 
-The heavy head delivers exceptional Impact, but a missed swing leaves an opening.
-
-## Statistics
+A heavy two-handed weapon built around Impact and committed swings.
 
 | Property | Value |
 |---|---|
-| Slot/type | Weapon |
 | Requirements | Might 3, Heavy Familiar |
-| Traits | Two Handed |
+| Traits | Two-Handed |
 | Weight | 7.0 |
-| Power rating | 20 |
-| Melee armor penetration | 100 |
-| Impact rating | 20 |
+| Power | 20 |
+| Impact | 20 |
+| Melee Armor penetration | **10%** |
 
-## Combat role
+Missing with the hammer can create an opening, so its high Impact comes with a meaningful commitment. Its BUC scaling also changes its penetration/reduction ratio by 5 percentage points per quality step where applicable.
 
-Heavy two-handed weapon with high Impact and penetration. A missed swing can leave the wielder open.
-
-## See also
-
-- [Weapons](Weapons)
-- [Combat](Combat)
+See [Weapons](Weapons), [Combat Proficiency](Combat-Proficiency), and [Combat](Combat).

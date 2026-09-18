@@ -1,29 +1,32 @@
 # Dungeon Interaction Matrix
 
-## Route and branch relationships
+This matrix covers **route, room, and progression dependencies**. Object-level verbs such as opening doors or drinking from fountains live on [Ground & HERE interactions](Ground-Interaction-Matrix).
 
-| Structure / event | Connection | Implemented relationship |
+## Route structure
+
+| Structure / event | Connection | Relationship |
 |---|---|---|
-| Main 1–5 | Era 1 approach | Primary spine before the mandatory Warding route |
+| Main Ruins 1–5 | Era 1 approach | Primary progression spine before the mandatory Warding route |
 | Survey branch | Main 1 → Main 4 | Two-node alternate route when selected for the run |
-| Pilgrim pocket | Random Main 1–4 attachment | One-node optional branch when selected |
-| Treasury pocket | Random Main 1–4 attachment | One-node optional branch when selected |
+| Pilgrim pocket | Random Main 1–4 attachment | One-node optional social/religious branch when selected |
+| Treasury pocket | Random Main 1–4 attachment | One-node optional reward branch when selected |
 | Warding route | Main 5 → Warding 1–3 | Mandatory logical depths 6–8 |
 | Warding 1 | Landmark budget | Guaranteed Warding Chamber budget 1 |
 | Warding 2 | Landmark budget | Guaranteed Warding Chamber budget 1 |
 | Warding 3 | Boss approach | Era 1 terminus / Geomancer approach |
 | Red Hunt | One eligible node | 35% run chance; at most one trial on Main 2–5 or Warding 1–2 |
 
-## Search and feature relationships
+## Discovery and room-state dependencies
 
-| Source/context | Target | Result |
+| Mechanic | Depends on | Result |
 |---|---|---|
-| Search | Hidden secret door | Reveals it as a normal closed door when inside the visible search footprint |
-| Hidden secret door | HERE/context | Offers no door action before discovery, including when the hidden door is also locked internally |
-| Search | Hidden trap | Can reveal it so Disarm Trap becomes available |
-| Searchable decoration | HERE/context | Exposes its authored Search Decoration interaction |
-| Survey plinth | Survey puzzle state | Reset Survey Stones appears only when reset is currently valid |
-| Meditation seat | Meditation room identity | Meditate appears only in the supported meditation-room context |
-| Red Hunt feature | Eligible room/state | Begin Red Hunt Trial appears only while that trial is available |
+| Secret door discovery | Search footprint + visibility | Hidden wall-like tile becomes a normal discovered door |
+| Hidden trap discovery | Search footprint | Trap becomes known and eligible for Disarm |
+| Survey reset | Survey puzzle state | Reset action appears only when reset is meaningful |
+| Meditation | Correct meditation-room identity | Meditation action exists only in its supported context |
+| Red Hunt | Eligible room and unused trial state | Trial-start interaction becomes available |
+| Priest presence | Pilgrim branch | The branch guarantees at least one Priest when generation has valid placement space |
+| Priest bodyguard | Pilgrim shrine room | Priest population logic supplies a nearby Priest Guard and shared deity alignment |
+| Warding Chamber Core | Chamber progression | Local Ward Core extraction contributes to the finale network progression |
 
-See [Branches](Branches), [Secret Doors](Secret-Doors), [Searching](Searching), [Warding Chamber](Warding-Chamber), and [Campaign](Campaign).
+See [Branches](Branches), [Searching](Searching), [Pilgrim Branch](Pilgrim-Branch), [Warding Chamber](Warding-Chamber), and [Campaign](Campaign).

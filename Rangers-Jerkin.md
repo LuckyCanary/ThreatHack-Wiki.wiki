@@ -1,17 +1,12 @@
 # Ranger's Jerkin
 
-The light cut leaves your shoulders free for a steady draw.
-
-## Statistics
+Light body armor tuned for ranged accuracy.
 
 | Property | Value |
 |---|---|
-| Slot/type | Armor |
-| Requirements | None |
-| Defense rating | 5 |
-| Ranged accuracy rating | 50 |
+| Armor | 5 |
+| Ranged accuracy bonus | **+5 percentage points** |
 
-## See also
+BUC quality shifts its accuracy bonus in smaller 2-percentage-point steps. The Era 1 merchant also wears a Ranger's Jerkin as personal equipment.
 
-- [Equipment](Equipment)
-- [Combat](Combat)
+See [Equipment](Equipment), [Ranged Combat](Ranged-Combat), and [Merchants](Merchants).

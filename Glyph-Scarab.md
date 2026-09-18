@@ -1,32 +1,26 @@
 # Glyph Scarab
 
-Small ward-maintenance creature that marks targets and supports constructs and ward systems.
+A ward-maintenance creature that can repair damaged living Ward Constructs. Powered ward infrastructure strengthens its repair behavior.
 
-## Runtime baseline
+## Baseline stats
 
-| Property | Value |
-|---|---|
-| Max HP | 45 |
-| Body HP | 20 |
-| Max Mana | 40 |
-| Armor | 5 |
-| Physical Evasion | 5% |
+| Stat | Value |
+|---|---:|
+| Max HP | **45** |
+| Armor | **5** |
+| Evasion | 5% |
 | Movement time | 85% |
-| Impact | 5 |
-| Stability | 5 |
-| Magic Resistance | 0 |
-| Resolve | 10 |
-| XP reward | 22 |
-| Attributes | Might 1, Precision 2, Vitality 1, Perception 3, Will 2 |
-| Elemental / status profile | Fire 25%; Lightning 20%; Burning/Electrified status resistance 25% |
+| XP | 22 |
 
-Its Ward Mark and repair/support behavior are separate from these baseline combat ratings.
+## Defenses
+
+Fire 25%; Lightning 20%; Burning/Electrified resistance 25%.
+
+## Interactions
+
+See [Creature Interaction Matrix](Creature-Interaction-Matrix) for ecology and AI relationships. See [Ward Interaction Matrix](Ward-Interaction-Matrix) for the ward-network details.
 
 ## See also
 
 - [Creature Stats](Creature-Stats)
 - [Creatures](Creatures)
-- [Combat](Combat)
-- [Creature Interaction Matrix](Creature-Interaction-Matrix)
-- [Ward Interaction Matrix](Ward-Interaction-Matrix)
-- [Elemental Interaction Matrix](Elemental-Interaction-Matrix)

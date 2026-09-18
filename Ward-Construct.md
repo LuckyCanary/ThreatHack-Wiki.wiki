@@ -1,36 +1,26 @@
 # Ward Construct
 
-Slow, durable ward guardian with innate Guard and unusually high Stability.
+A slow, durable ward defender. Glyph Scarabs can repair a damaged living Construct, while Wisps and Constructs form a mutually supportive ward formation.
 
-## Runtime baseline
+## Baseline stats
 
-| Property | Value |
-|---|---|
-| Max HP | 85 |
-| Body HP | 10 |
-| Max Mana | 40 |
-| Armor | 10 |
-| Physical Evasion | 0% |
+| Stat | Value |
+|---|---:|
+| Max HP | **85** |
+| Armor | **10** |
+| Evasion | 0% |
 | Movement time | 140% |
-| Impact | 15 |
-| Stability | 30 |
-| Magic Resistance | 10 |
-| Resolve | 20 |
-| XP reward | 45 |
-| Attributes | Might 3, Precision 1, Vitality 3, Perception 2, Will 2 |
-| Elemental / status profile | Fire 35%; Lightning 40%; Burning/Electrified status resistance 20%; innate Guard |
+| XP | 45 |
 
-Ward-network bonuses and repair can alter its effective defenses during encounters.
+## Defenses
 
-## Defensive profile
+Fire 35%; Lightning 40%; innate Guard; Burning/Electrified resistance 20%.
 
-The Construct begins with **innate Guard**. Its Stability of 30 comes from its Might-derived rating plus its authored innate Stability contribution; the raw `innate_poise=3` constructor value is not itself the displayed Stability value.
+## Interactions
+
+See [Creature Interaction Matrix](Creature-Interaction-Matrix) for ecology and AI relationships. See [Ward Interaction Matrix](Ward-Interaction-Matrix) for the ward-network details.
 
 ## See also
 
 - [Creature Stats](Creature-Stats)
 - [Creatures](Creatures)
-- [Combat](Combat)
-- [Creature Interaction Matrix](Creature-Interaction-Matrix)
-- [Ward Interaction Matrix](Ward-Interaction-Matrix)
-- [Elemental Interaction Matrix](Elemental-Interaction-Matrix)

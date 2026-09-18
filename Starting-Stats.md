@@ -1,18 +1,23 @@
 # Starting Stats
 
-Every new run begins from the same baseline player body and fixed starter equipment. Hidden growth tendencies can vary between runs, but the visible starting attributes are fixed.
+Every new run begins from the same **Everyman** baseline rather than a class selection.
 
-| Property | Starting value |
+## Player baseline
+
+| Stat | Starting value |
 |---|---:|
-| HP body base | 75 |
+| Max HP | **150** |
+| Max Mana | **40** |
 | Might | 2 |
 | Precision | 2 |
 | Vitality | 3 |
 | Perception | 2 |
 | Will | 2 |
-| Inventory weight capacity | 45 |
-| Hunger | 1400 / 1400 |
-| Maximum level | 20 |
+| Armor | **3** with the starting Padded Tunic equipped |
+| Hunger | **1400 / 1400** |
+| Level cap | 20 |
+
+Max HP already includes the HP granted by starting Vitality; Max Mana likewise includes starting Will. These are the values the player begins play with, not the lower internal body/resource components from which they are calculated.
 
 ## Starting equipment
 
@@ -20,11 +25,11 @@ Every new run begins from the same baseline player body and fixed starter equipm
 - [Padded Tunic](Padded-Tunic)
 - [Food Ration](Food-Ration)
 
-The Hunting Knife establishes the opening melee-training bias, but later loot can redirect a run into ranged, magic, heavy, reach, shield, or hybrid play.
+The starting kit supports immediate melee combat and gives two 250-nutrition ration portions without committing the character to a permanent class.
 
 ## See also
 
-- [Getting Started](Getting-Started)
 - [Attributes](Attributes)
 - [Progression](Progression)
 - [Equipment](Equipment)
+- [Hunger](Hunger)

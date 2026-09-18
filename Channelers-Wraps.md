@@ -1,17 +1,13 @@
 # Channeler's Wraps
 
-When you hold your ground, the wraps conserve Mana while casting.
-
-## Statistics
+Caster gloves that reward holding position while spellcasting.
 
 | Property | Value |
 |---|---|
-| Slot/type | Gloves |
-| Requirements | Will 2 |
-| Defense rating | 5 |
-| Stationary casting effect | Reduces Mana cost while holding position |
+| Requirement | Will 2 |
+| Armor | 5 |
+| Stationary Mana discount | **5 Mana** |
 
-## See also
+The discount applies when the stationary-casting condition is met; it is not a general passive Mana regeneration effect.
 
-- [Equipment](Equipment)
-- [Combat](Combat)
+See [Equipment](Equipment), [Magic](Magic), and [Equipment Requirements](Equipment-Requirements).

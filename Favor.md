@@ -36,3 +36,7 @@ Exploration, searching, inventory use, puzzles, dialogue, and backtracking do no
 - [Red Hunt](Red-Hunt)
 - [Veiled Path](Veiled-Path)
 - [Meditation](Meditation)
+
+## See also
+
+- [Social Interaction Matrix](Social-Interaction-Matrix)

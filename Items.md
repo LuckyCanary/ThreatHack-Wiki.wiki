@@ -19,6 +19,7 @@ ThreatHack's current Era 1 item system includes equipment, ammunition, food, uni
 - [Food](Food)
 - [Ammunition](Ammunition)
 - [Tools](Tools)
+- [Gold Coins](Gold-Coins)
 
 ## Cross-system item reference
 

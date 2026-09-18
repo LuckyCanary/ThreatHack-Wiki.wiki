@@ -1,17 +1,14 @@
 # Consumables
 
-## Potions and liquids
+Consumables include food, potions/liquids, scrolls, and several special one-use resources. Many potions and scrolls begin unidentified, so visible appearance is not a reliable identity until learned during the run.
 
-Current liquid definitions include Health Potion, Mana Potion, Strength Potion, Vitality Potion, Weakness Potion, Tainted Water, Holy Water, Bottle of Oil, Bottled Nymph Essence, Bottled Wisp Essence, and Bottle of Water.
+## Categories
 
-Drinking a potion can leave an **Empty Bottle**. Thrown potions and glass bottles break on impact.
+- [Potions](Potions) — healing, Mana, temporary buffs/debuffs, water/oil, Holy Water, and creature essences
+- [Scrolls](Scrolls) — one-use magical effects such as Fireball, Lightning, Knock, Backwash, Identify, and Mapping
+- [Food](Food) — restores Hunger rather than HP
+- [Spellbooks](Spellbooks) — learn or advance spell mastery rather than being cast directly like scrolls
 
-## Scrolls
+A scroll existing does **not** imply that an equivalent learned player spell exists. For example, the Levitation Scroll remains current while Levitate is retired from the active learned-spell pool.
 
-Current scroll definitions include Confusion, Fireball, Lightning, Levitation, Knock, Backwash, Cursing, Ruin, Identify, and Mapping scrolls.
-
-A scroll existing does **not** mean an equivalent learned spell is active. For example, Levitation Scroll remains defined while Levitate is retired from the active learned-spell pool.
-
-## Holy Water
-
-Holy Water can improve carried equipment one BUC step: cursed → uncursed → blessed. An already blessed item is unchanged.
+See [Identification](Identification) and [Item Interaction Matrix](Item-Interaction-Matrix).

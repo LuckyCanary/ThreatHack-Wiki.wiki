@@ -1,26 +1,21 @@
 # Surveyor's Pick
 
-Its narrow point finds seams in masonry, rubble, and construct plating.
+A two-handed utility weapon whose narrow point works both masonry and construct plating.
 
 ## Statistics
 
 | Property | Value |
 |---|---|
-| Slot/type | Weapon |
 | Requirements | Might 2 |
-| Traits | Two Handed |
+| Traits | Two-Handed |
 | Weight | 6.0 |
-| Power rating | 15 |
-| Construct crack defense reduction | 10 |
-| Construct crack duration | 3 |
-| Impact rating | 10 |
-| Melee armor penetration | 300 |
+| Power | 15 |
+| Impact | 10 |
+| Melee Armor penetration | **30%** |
+| Construct Armor crack | **-10 Armor for 3 turns** |
 
-## Combat role
+## Uses
 
-Two-handed utility weapon with strong armor penetration and Impact. It can crack construct defenses and is tied to Survey/excavation utility.
+A supported collapsed passage can be cleared with the pick through the normal HERE interaction. Against Ward Constructs, its special crack effect temporarily lowers Armor, making follow-up attacks more effective.
 
-## See also
-
-- [Weapons](Weapons)
-- [Combat](Combat)
+See [Weapons](Weapons), [Ground & HERE Interaction Matrix](Ground-Interaction-Matrix), and [Ward Construct](Ward-Construct).

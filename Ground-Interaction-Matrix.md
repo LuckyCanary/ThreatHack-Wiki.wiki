@@ -1,85 +1,60 @@
-# Ground Interaction Matrix
+# Ground & HERE Interaction Matrix
 
-This page maps the world interactions exposed through the canonical HERE/context system. Keyboard interaction, hover context, and mouse click-to-interact all ultimately resolve through the same gameplay interaction layer.
+This page maps actions exposed through the canonical [HERE/context system](HERE-Interactions). Keyboard interaction, hover context, and click-to-interact resolve through the same gameplay interaction layer.
 
 ## Items and remains
 
-| Context | Player-facing action | Requirement / result |
+| Context | Action | Result / requirement |
 |---|---|---|
-| Item on player's tile | Pick Up | Adds the item to inventory when possible |
-| Multiple items on player's tile | Pick Up All | Attempts to collect the whole stack of ground items |
-| Disguised Mimic | Open | Resolves as a Mimic bump/attack rather than a real chest |
-| Ordinary edible corpse | Eat Corpse | Consumes the corpse through the corpse-food action |
+| Item on player's tile | Pick Up | Adds it to inventory when capacity allows |
+| Several items on player's tile | Pick Up All | Attempts to collect the available pile |
+| Disguised Mimic | Open | Resolves as the Mimic encounter, not a normal chest |
+| Edible corpse | Eat Corpse | Uses corpse-food rules |
 | Fang's corpse | Pick Up | Fang is carried rather than eaten |
-| Bottlable special remains | Bottle Remains | Uses the remains-specific bottling action |
-| Glyph Scarab remains | Special remains interaction | Exposed as a distinct remains interaction; Fang can also forage these remains |
-| Non-edible ordinary remains | Inspect Remains | Informational interaction rather than eating |
+| Bottlable special remains | Bottle Remains | Converts the remains through its specific bottling interaction |
+| Other remains | Inspect Remains | Gives information when no edible/bottling action applies |
 
-## Chests
+## Chests and doors
 
-| Chest state | Available interaction | Result |
+| State | Action | Result |
 |---|---|---|
-| Revealed trapped chest | Disarm Chest Trap | Attempts trap disarming before access |
-| Locked, ordinary chest | Unlock Locked Chest | Uses the chest unlock action |
-| Locked, ordinary chest | Force Locked Chest | Alternative to unlocking |
-| Key-sealed Chain cache without key | Inspect Chain Cache Seal | Explains that the Geomancer's ward-key is required |
-| Closed, unlocked chest | Open Chest | Opens it, then continues into chest storage |
-| Open chest | Access Chest | Opens the storage interface directly |
+| Revealed trapped chest | Disarm Chest Trap | Attempts disarming before access |
+| Locked chest | Unlock / Force | Uses the selected access method |
+| Key-sealed Chain cache | Inspect Seal | Explains the required ward-key condition |
+| Closed unlocked chest | Open Chest | Opens the container |
+| Open chest | Access Chest | Opens storage directly |
+| Hidden secret door | None | Behaves as a wall until [Searching](Searching) reveals it |
+| Locked discovered door | Unlock / Force / Kick | Offers available access methods |
+| Closed unlocked door | Open Door | Opens it |
+| Open door | Close Door | Closes it |
+| Collapsed passage | Use Surveyor's Pick | Routes through the rubble-clearing action |
 
-## Doors and passages
+## Fixtures and progression objects
 
-| World state | Available interaction | Result |
+| Feature | Action | Result / follow-up |
 |---|---|---|
-| Hidden secret door | None | It remains indistinguishable from a wall until discovered |
-| Locked discovered door | Unlock Door | Attempts lockpicking/unlocking |
-| Locked discovered door | Force Door | Force-based alternative |
-| Locked discovered door | Kick Door | Kick-based alternative |
-| Closed unlocked door | Open Door | Opens the door |
-| Open door | Close Door | Closes the door |
-| Collapsed passage | Rubble — Use Surveyor's Pick | Routes through the rubble-clearing movement action |
-
-## Fountains, altars, barrels, traps
-
-| Feature | Interaction | Result / follow-up |
-|---|---|---|
-| Charged fountain | Drink Water | Spends a fountain charge and resolves the fountain drink outcome table |
-| Charged fountain | Dip in Water | Opens item selection; equipment uses the fountain BUC gamble, while an Empty Bottle can be filled |
-| Altar | Use Altar | Opens altar rites for the altar's deity/context |
+| Charged fountain | Drink Water | Spends a charge and resolves the fountain drink table |
+| Charged fountain | Dip in Water | Equipment uses the fountain dip rules; an Empty Bottle can be filled |
+| Altar | Use Altar | Opens deity/context-appropriate rites |
 | Known active trap | Disarm Trap | Attempts trap disarming |
-| Oil barrel | Fill Empty Bottle with Oil | Converts an Empty Bottle into oil if the barrel still contains oil |
-| Oil barrel | Break Oil Barrel | Breaks the barrel and creates its environmental oil consequence |
+| Oil barrel | Fill Empty Bottle | Produces Bottle of Oil while oil remains |
+| Oil barrel | Break | Creates the barrel's environmental oil consequence |
+| Stairs | Ascend / Descend | Changes dungeon node/floor |
+| Searchable decoration | Search Decoration | Resolves its special search interaction |
+| Valid meditation feature | Meditate | Uses [Meditation](Meditation) in the supported room context |
+| Eligible Red Hunt feature | Begin Trial | Starts the Red Hunt trial |
+| Survey plinth | Reset Survey Stones | Appears only when the puzzle can currently be reset |
+| Warding Chamber Ward Stone | Extract Ward Core | Removes that chamber's available progression Core |
+| Great Ward Core | Wake / Fuse / Remove | Available action depends on finale progression state |
 
 ## Actors
 
-| Actor state | Context action | Result |
-|---|---|---|
-| Hostile living actor | Attack | Direct bump-style attack action |
-| Surrendering hostile | Accept Surrender | Opens surrender confirmation/handling before the normal hostile action |
-| Non-hostile living actor | Interact | Opens the universal actor interaction menu |
-| Merchant | Trade / actor interaction | Merchant dialogue and trade are available through actor interaction |
-| Neutral NPC with dialogue | Talk / actor interaction | Dialogue is available through actor interaction |
-| Neutral or merchant target | Steal | Risky action exposed from the actor interaction menu where valid |
-| Neutral target | Attack | Requires deliberate confirmation rather than becoming the safe default |
+Living non-hostile actors appear as a single **Interact** entry; dialogue, trade, theft, hiring, services, and deliberate attack choices are resolved inside the actor interaction flow. Hostile actors expose combat behavior, and surrendering civilians can expose **Accept Surrender**.
 
-## Room and progression features
-
-| Feature/state | Interaction | Result |
-|---|---|---|
-| Down stairs | Descend | Changes dungeon node/floor |
-| Up stairs | Ascend | Changes dungeon node/floor |
-| Searchable decoration | Search Decoration | Performs the authored decoration search |
-| Meditation seat / valid brazier | Meditate | Uses Meditation in a valid meditation room |
-| Eligible Red Hunt feature | Begin Red Hunt Trial | Starts the trial |
-| Survey plinth when reset is valid | Reset Survey Stones | Resets the Survey puzzle state |
-| Warding Chamber Ward Stone | Extract Ward Core | Extracts that node's progression Core when still available |
-| Great Ward Core, inactive command | Wake Great Ward Network | Activates the command phase |
-| Great Ward Core, fusion-ready | Fuse Ward Cores | Performs Core fusion |
-| Great Ward Core after victory | Remove Great Ward Core | Removes the completed progression object |
+See [Social Interaction Matrix](Social-Interaction-Matrix) for the detailed actor relationships rather than duplicating them here.
 
 ## Range and mouse behavior
 
-Some interactions require the player to **stand on the target tile**: ground items, stairs, searchable decorations, Meditation, Red Hunt, special remains, edible corpses, and remains inspection. Many object interactions instead work from an adjacent tile.
+Ground items, stairs, special remains, corpses, Meditation, Red Hunt, and searchable decorations generally require occupying the relevant tile. Many doors, chests, fixtures, and actors are used from adjacency. A distant click can establish intent and path toward the target; the interaction is validated again when the player reaches a legal range.
 
-A visible distant tile can still be a click-to-interact destination. The click establishes intent first; the player paths into the required range, and the normal interaction is validated again when the action is actually performed.
-
-See [HERE Interactions](HERE-Interactions), [Mouse Controls](Mouse-Controls), [Doors and Locks](Doors-and-Locks), and [Fountains](Fountains).
+See [HERE Interactions](HERE-Interactions) and [Mouse Controls](Mouse-Controls).

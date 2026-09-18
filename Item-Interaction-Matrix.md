@@ -1,50 +1,37 @@
 # Item Interaction Matrix
 
-The source keeps a machine-readable interaction profile for the item catalog. It tracks whether an item is usable, throwable, equippable, BUC-aware, elemental, terrain-interactive, AI-usable, merchant-relevant, transformable, religion-related, trap-related, or build-progression-related.
+This page is for **item transformations and unusual cross-system uses**. Ordinary equipment bonuses stay on the item's own article.
 
-Rather than reproducing a huge all-items × all-capabilities grid here, this page focuses on the items whose cross-system behavior is most useful to know while playing.
-
-## Transformations and state changes
+## Transformations
 
 | Source item | Target / context | Result |
 |---|---|---|
-| Empty Bottle | Charged fountain | Becomes [Bottle of Water](Bottle-of-Water) |
+| [Empty Bottle](Empty-Bottle) | Charged fountain | Becomes [Bottle of Water](Bottle-of-Water) |
 | Empty Bottle | Oil barrel with oil remaining | Becomes [Bottle of Oil](Bottle-of-Oil) |
-| Bottle of Water | Altar blessing rite | Becomes [Holy Water](Holy-Water) when the rite succeeds/is available |
-| Bottle of Oil | Arrow stack | Prepares up to 12 arrows with oil |
-| Prepared arrows | Fire Striker / valid ignition | Become ignited arrows |
-| Prepared arrows carried by an actor | Actor receives Fire contact | Ignite incidentally |
-| Ward Core / Cracked Ward Core | Warding progression | Routed through the Ward Core progression tracker rather than ordinary Chain-component handling |
+| Bottle of Water | Valid altar blessing rite | Becomes [Holy Water](Holy-Water) |
+| Bottle of Oil | Arrow stack | Prepares up to **12 arrows** with oil |
+| Oil-prepared arrows | Fire Striker / valid ignition | Become burning ammunition |
+| Carried oil-prepared arrows | Carrier is hit by resolved Fire contact | Can ignite incidentally |
+| Holy Water | Carried equipment | Moves BUC one step toward Blessed and identifies the selected item |
 
-## Equipment and BUC interactions
+## Terrain and actor uses
 
-| Item/context | Interaction | Result |
+| Item | Context | Result |
 |---|---|---|
-| Any equippable item | BUC system | Equippable items participate in Blessed/Uncursed/Cursed state |
-| Equippable item | Fountain dip | Can be cursed, shifted toward blessed, identified by direct experience, or trigger the rare hostile-water outcome |
-| Equippable item | Holy Water | Advances one BUC step toward Blessed |
-| Equippable item | Altar blessing rite | Can advance one BUC step toward Blessed for Favor |
-| Equipped gear | Bottle of Oil | Oils the wearer/gear context and can apply Oiled to the actor |
-| Stowed equippable gear | Bottle of Oil | Item is slicked narratively but the actor is not immediately exposed to flame through equipped state |
+| Bottle of Water | Drink | Resolves the same fountain-drink gamble from a bottle |
+| Bottle of Water | Equipment | Resolves the fountain-dip equipment effect from a bottle |
+| Bottle of Water | Fang | Can be offered to Fang and resolves the fountain-drink effect for him |
+| Bottle of Oil | Equipped gear | Applies Oiled to the wearer; exposed flame becomes dangerous |
+| Bottle of Oil | Stowed equippable | Oils the carried item without immediately oiling the actor |
+| Bottle of Oil | Drink | Causes 8 turns of sickness |
+| Bottled Nymph Essence | Drink | Permanently +20 Max HP and clears Waterlogged |
+| Bottled Wisp Essence | Drink | Restores up to 15 Mana |
+| [Surveyor's Pick](Surveyors-Pick) | Collapsed passage | Clears supported rubble passages |
+| Surveyor's Pick | Ward Construct | Cracks construct Armor by 10 for 3 turns when its special hit effect applies |
+| [Geomancer's Staff](Geomancers-Staff) | Fire/weapon action | Grants the player's Ward Shock control action; boss-only techniques are not inherited |
 
-## Special cross-system items
+## BUC and equipment state
 
-| Item | Elemental | Terrain | Religion | Traps | Other notable interaction |
-|---|:---:|:---:|:---:|:---:|---|
-| [Bottle of Water](Bottle-of-Water) | ✓ | ✓ | ✓ |  | Reuses fountain drink/dip outcome tables; can be offered to Fang |
-| [Holy Water](Holy-Water) |  |  | ✓ |  | Purifies carried equipment one BUC step |
-| [Bottle of Oil](Bottle-of-Oil) | ✓ | ✓ |  |  | Oil surfaces, Oiled state, equipment oiling, arrow preparation |
-| [Fire Striker](Fire-Striker) | ✓ | ✓ |  |  | Ignition tool for valid fire targets |
-| [Bottled Wisp Essence](Bottled-Wisp-Essence) | ✓ |  |  |  | Ward-creature remains resource; restores Mana |
-| [Bottled Nymph Essence](Bottled-Nymph-Essence) | ✓ |  |  |  | Permanent max-HP reward and clears Waterlogged |
-| [Charged Ward Core](Charged-Ward-Core) | ✓ |  |  |  | Warding progression/resource |
-| [Cracked Ward Core](Cracked-Ward-Core) | ✓ |  |  |  | Warding progression/resource |
-| [Surveyor's Pick](Surveyors-Pick) |  | ✓ |  | ✓ | Rubble/construct/trap utility as well as melee use |
-| [Lockpick](Lockpick) |  |  |  | ✓ | Door/chest lock utility |
-| [Geomancer's Staff](Geomancers-Staff) |  | ✓ |  |  | Grants Ward Shock; is also a campaign-gated capstone item |
+Blessed/uncursed/cursed quality modifies many pieces without changing their item identity. Holy Water advances one BUC step toward Blessed. Fountain dipping can also alter equipment through its own gamble. See [Blessed, Uncursed and Cursed](Blessed-Uncursed-Cursed).
 
-## Shared AI-use rule
-
-Usable **Potions, Scrolls, and Food** are AI-usable under the shared item policy where the actor has permission/capability to use them. That is why an item can matter to enemy behavior even if its article is written primarily from the player's point of view.
-
-**Later-development note:** Everfull Quiver exists in the broader project and is tagged for transformation/build progression, but it is not normal current Era 1 demo loot.
+See [Elemental Interaction Matrix](Elemental-Interaction-Matrix), [Equipment](Equipment), and [Loot and Availability](Loot-and-Availability).
