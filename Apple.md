@@ -15,5 +15,5 @@ Restores 50 nutrition.
 
 ## See also
 
-- [[Consumables|Consumables]]
-- [[Identification|Identification]]
+- [Consumables](Consumables)
+- [Identification](Identification)

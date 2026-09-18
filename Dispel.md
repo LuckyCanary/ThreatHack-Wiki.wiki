@@ -11,4 +11,4 @@ Dispel is an active Tier-1 learned spell that removes Magic Ward from an actor.
 | Maximum range | 5 |
 | Effect | Removes `magic_ward` |
 
-See [[Magic|Magic]] and [[Spell-Evolution|Spell Evolution]].
+See [Magic](Magic) and [Spell Evolution](Spell-Evolution).

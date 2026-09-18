@@ -14,4 +14,4 @@ Confuse is an active Tier-0 learned control spell.
 
 It applies Confused rather than dealing direct elemental damage.
 
-See [[Magic|Magic]] and [[Status-Effects|Status Effects]].
+See [Magic](Magic) and [Status Effects](Status-Effects).

@@ -16,5 +16,5 @@ Grants temporary levitation. The scroll remains current even though Levitate is 
 
 ## See also
 
-- [[Consumables|Consumables]]
-- [[Identification|Identification]]
+- [Consumables](Consumables)
+- [Identification](Identification)

@@ -14,4 +14,4 @@ Selected exact current Era 1 actor values from the canonical actor definitions.
 
 Movement time below 100% is faster than the ordinary baseline; above 100% is slower.
 
-See individual creature pages and [[Creature-Interaction-Matrix|Creature Interaction Matrix]] for behavior and cross-system relationships.
+See individual creature pages and [Creature Interaction Matrix](Creature-Interaction-Matrix) for behavior and cross-system relationships.

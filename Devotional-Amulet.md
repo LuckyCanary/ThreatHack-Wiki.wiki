@@ -12,5 +12,5 @@ Prayer attention recovers one additional turn per committed turn.
 
 ## See also
 
-- [[Equipment|Equipment]]
-- [[Combat|Combat]]
+- [Equipment](Equipment)
+- [Combat](Combat)

@@ -15,11 +15,11 @@ Other liquids include Strength/Weakness effects, Holy Water, Oil, ordinary Water
 
 ## Bottles
 
-Successfully drinking a potion leaves an [[Empty-Bottle|Empty Bottle]] for the player. If inventory space is unavailable, the bottle falls at the player's feet. Enemy potion use and thrown potions do not create a recoverable player bottle.
+Successfully drinking a potion leaves an [Empty Bottle](Empty-Bottle) for the player. If inventory space is unavailable, the bottle falls at the player's feet. Enemy potion use and thrown potions do not create a recoverable player bottle.
 
 ## See also
 
-- [[Consumables|Consumables]]
-- [[Identification|Identification]]
-- [[Fountains|Fountains]]
-- [[Item-Interaction-Matrix|Item Interaction Matrix]]
+- [Consumables](Consumables)
+- [Identification](Identification)
+- [Fountains](Fountains)
+- [Item Interaction Matrix](Item-Interaction-Matrix)

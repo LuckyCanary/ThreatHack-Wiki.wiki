@@ -12,5 +12,5 @@ An existing shield Guard withstands one additional level of sustained pressure; 
 
 ## See also
 
-- [[Equipment|Equipment]]
-- [[Combat|Combat]]
+- [Equipment](Equipment)
+- [Combat](Combat)

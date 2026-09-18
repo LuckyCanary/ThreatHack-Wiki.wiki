@@ -1,6 +1,6 @@
 # Lightning Strike
 
-Lightning Strike is a stronger lightning effect currently available through [[Lightning-Scroll|Lightning Scrolls]] and as part of Spark's mastery path rather than as a root spellbook.
+Lightning Strike is a stronger lightning effect currently available through [Lightning Scrolls](Lightning-Scroll) and as part of Spark's mastery path rather than as a root spellbook.
 
 | Property | Value |
 |---|---|
@@ -12,7 +12,7 @@ A Lightning Scroll automatically chooses the nearest visible hostile within five
 
 ## See also
 
-- [[Spark|Spark]]
-- [[Lightning|Lightning]]
-- [[Lightning-Scroll|Lightning Scroll]]
-- [[Spell-Evolution|Spell Evolution]]
+- [Spark](Spark)
+- [Lightning](Lightning)
+- [Lightning Scroll](Lightning-Scroll)
+- [Spell Evolution](Spell-Evolution)

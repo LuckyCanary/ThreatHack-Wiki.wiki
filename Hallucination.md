@@ -8,6 +8,6 @@ Some corpse effects deliberately pair hallucination with information: eating a h
 
 ## See also
 
-- [[Status-Effects|Status Effects]]
-- [[Identification|Identification]]
-- [[Fang|Fang]]
+- [Status Effects](Status-Effects)
+- [Identification](Identification)
+- [Fang](Fang)

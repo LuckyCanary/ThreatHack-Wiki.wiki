@@ -11,4 +11,4 @@ Cure Wounds is an active Tier-0 healing spell.
 | Maximum range | 4 |
 | Healing | 12 |
 
-See [[Magic|Magic]].
+See [Magic](Magic).

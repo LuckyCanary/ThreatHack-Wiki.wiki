@@ -47,4 +47,4 @@ Mastery 3: **Bulwark** or **Ward**. Mastery 6: **Adamant Skin** or **Greater War
 | Ward | 15 | Magic Ward duration 8 |
 | Greater Ward | 18 | Magic Ward duration 12 |
 
-See [[Searing-Brand|Searing Brand]], [[Fireball|Fireball]], [[Lightning-Strike|Lightning Strike]], [[Backwash|Backwash]], and [[Deluge|Deluge]].
+See [Searing Brand](Searing-Brand), [Fireball](Fireball), [Lightning Strike](Lightning-Strike), [Backwash](Backwash), and [Deluge](Deluge).

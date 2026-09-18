@@ -20,5 +20,5 @@ Heavy two-handed weapon with high Impact and penetration. A missed swing can lea
 
 ## See also
 
-- [[Weapons|Weapons]]
-- [[Combat|Combat]]
+- [Weapons](Weapons)
+- [Combat](Combat)

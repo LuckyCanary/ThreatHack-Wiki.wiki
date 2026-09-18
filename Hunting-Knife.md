@@ -22,5 +22,5 @@ Part of the fixed new-run starting kit.
 
 ## See also
 
-- [[Weapons|Weapons]]
-- [[Combat|Combat]]
+- [Weapons](Weapons)
+- [Combat](Combat)

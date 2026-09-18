@@ -8,7 +8,7 @@ The enemy mix favors Ruin Delvers and Ward creatures, with Fire Demons also pres
 
 ## See also
 
-- [[Branches|Branches]]
-- [[Traps|Traps]]
-- [[Crossbow-Trap|Crossbow Trap]]
-- [[Merchants|Merchants]]
+- [Branches](Branches)
+- [Traps](Traps)
+- [Crossbow Trap](Crossbow-Trap)
+- [Merchants](Merchants)

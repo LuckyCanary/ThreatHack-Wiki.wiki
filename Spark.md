@@ -13,6 +13,6 @@ Spark is an active Tier-0 learned Lightning spell.
 | Status | Electrified |
 | Base volatility | 10% |
 
-Its mastery path adds [[Lightning-Strike|Lightning Strike]] at mastery 3 and Chain Lightning at mastery 6.
+Its mastery path adds [Lightning Strike](Lightning-Strike) at mastery 3 and Chain Lightning at mastery 6.
 
-See [[Spell-Evolution|Spell Evolution]] and [[Elemental-Resistance|Elemental Resistance]].
+See [Spell Evolution](Spell-Evolution) and [Elemental Resistance](Elemental-Resistance).

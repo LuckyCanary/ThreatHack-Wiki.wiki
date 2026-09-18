@@ -4,37 +4,37 @@ Armor includes body armor, helmets, gloves, boots/greaves, and shields. Differen
 
 ## Body armor
 
-- [[Padded-Tunic|Padded Tunic]]
-- [[Rangers-Jerkin|Ranger's Jerkin]]
-- [[Runesewn-Robe|Runesewn Robe]]
-- [[Forged-Cuirass|Forged Cuirass]]
+- [Padded Tunic](Padded-Tunic)
+- [Ranger's Jerkin](Rangers-Jerkin)
+- [Runesewn Robe](Runesewn-Robe)
+- [Forged Cuirass](Forged-Cuirass)
 
 ## Helmets
 
-- [[Horned-Helm|Horned Helm]]
-- [[Hunters-Hood|Hunter's Hood]]
-- [[Runeward-Cowl|Runeward Cowl]]
+- [Horned Helm](Horned-Helm)
+- [Hunter's Hood](Hunters-Hood)
+- [Runeward Cowl](Runeward-Cowl)
 
 ## Gloves
 
-- [[Emberforged-Gauntlets|Emberforged Gauntlets]]
-- [[Hawkeye-Gloves|Hawkeye Gloves]]
-- [[Channelers-Wraps|Channeler's Wraps]]
+- [Emberforged Gauntlets](Emberforged-Gauntlets)
+- [Hawkeye Gloves](Hawkeye-Gloves)
+- [Channeler's Wraps](Channelers-Wraps)
 
 ## Boots and greaves
 
-- [[Silentstep-Boots|Silentstep Boots]]
-- [[Fleet-Boots|Fleet Boots]]
-- [[Pathfinders-Boots|Pathfinder's Boots]]
-- [[Ironroot-Greaves|Ironroot Greaves]]
+- [Silentstep Boots](Silentstep-Boots)
+- [Fleet Boots](Fleet-Boots)
+- [Pathfinder's Boots](Pathfinders-Boots)
+- [Ironroot Greaves](Ironroot-Greaves)
 
 ## Shields
 
-- [[Buckler|Buckler]]
-- [[Kite-Shield|Kite Shield]]
-- [[Shields-and-Guard|Shields and Guard]]
+- [Buckler](Buckler)
+- [Kite Shield](Kite-Shield)
+- [Shields and Guard](Shields-and-Guard)
 
 ## See also
 
-- [[Equipment|Equipment]]
-- [[Blessed-Uncursed-Cursed|Blessed, Uncursed, and Cursed]]
+- [Equipment](Equipment)
+- [Blessed, Uncursed, and Cursed](Blessed-Uncursed-Cursed)

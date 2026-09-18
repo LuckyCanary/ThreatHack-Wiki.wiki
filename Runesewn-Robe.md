@@ -13,5 +13,5 @@ Its stitched runes steady the shape of your spells.
 
 ## See also
 
-- [[Equipment|Equipment]]
-- [[Combat|Combat]]
+- [Equipment](Equipment)
+- [Combat](Combat)

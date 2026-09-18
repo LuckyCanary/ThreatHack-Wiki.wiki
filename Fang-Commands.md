@@ -37,5 +37,5 @@ Clears the current tactical order and returns Fang to formation behavior without
 
 ## See also
 
-- [[Fang|Fang]]
-- [[Fang-Interaction-Matrix|Fang Interaction Matrix]]
+- [Fang](Fang)
+- [Fang Interaction Matrix](Fang-Interaction-Matrix)

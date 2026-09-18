@@ -18,4 +18,4 @@ The dungeon mixes procedural rooms with authored semantic room types. Era 1 incl
 
 ## Related reference
 
-See [[HERE-Interactions|HERE Interactions]].
+See [HERE Interactions](HERE-Interactions).

@@ -1,28 +1,16 @@
 # Armor and Equipment
 
-Current Era 1 equipment includes body armor, headgear, gloves, boots/greaves, shields, rings, amulets, weapons, and magical implements. Equipment can contribute Armor/Defense, accuracy, Power, Potency, Magic Resistance, elemental/status resistance, Guard capacity, Perception, noise reduction, and specialized conditional mechanics.
+Current equipment definitions include body armor, headgear, gloves, boots/greaves, shields, rings, amulets, and magical foci.
 
-## Current Era 1 examples
+Examples include **Padded Tunic**, **Ranger's Jerkin**, **Runesewn Robe**, **Forged Cuirass**, **Horned Helm**, **Runeward Cowl**, **Emberforged Gauntlets**, **Hawkeye Gloves**, **Silentstep Boots**, **Pathfinder's Boots**, **Ironroot Greaves**, **Buckler**, **Kite Shield**, **Ward Shield**, several rings and amulets, and the **Runic Focus**.
 
-- Body: [[Padded-Tunic|Padded Tunic]], [[Rangers-Jerkin|Ranger's Jerkin]], [[Runesewn-Robe|Runesewn Robe]], [[Forged-Cuirass|Forged Cuirass]]
-- Head: [[Horned-Helm|Horned Helm]], [[Hunters-Hood|Hunter's Hood]], [[Runeward-Cowl|Runeward Cowl]]
-- Hands: [[Emberforged-Gauntlets|Emberforged Gauntlets]], [[Hawkeye-Gloves|Hawkeye Gloves]], [[Channelers-Wraps|Channeler's Wraps]]
-- Feet/legs: [[Silentstep-Boots|Silentstep Boots]], [[Pathfinders-Boots|Pathfinder's Boots]], [[Ironroot-Greaves|Ironroot Greaves]], [[Fleet-Boots|Fleet Boots]]
-- Shields: [[Buckler|Buckler]], [[Kite-Shield|Kite Shield]]
-- Jewelry: see [[Jewelry|Jewelry]]
+Special equipment generally keeps its core identity across BUC states: blessed versions strengthen the defining effect while cursed versions weaken or worsen it rather than transforming the item into a different type.
+
 
 ## Requirements
 
-Specialist gear can require Might, Precision, Will, and in one case a combat technique rank. See [[Equipment-Requirements|Equipment Requirements]].
+Some specialist equipment has attribute or technique requirements. See [Equipment Requirements](Equipment-Requirements) for the consolidated current list.
 
-## BUC
+## Related reference
 
-Equippable items participate in Blessed/Uncursed/Cursed rules. Where an item has a BUC step, the state modifies its defining authored effect rather than turning it into an unrelated item. See [[Blessed-Uncursed-Cursed|Blessed, Uncursed, and Cursed]].
-
-## Deferred definitions
-
-The development source contains **Ward Shield** and **Runic Focus** definitions, both requiring Will 2, but tests explicitly mark them **deferred** and exclude them from Era 1 procedural loot and merchant stock. They are therefore not listed above as current obtainable public-demo equipment.
-
-## Cross-system reference
-
-See [[Item-Interaction-Matrix|Item Interaction Matrix]] and [[Loot-and-Availability|Loot and Availability]].
+See [Item Interaction Matrix](Item-Interaction-Matrix).

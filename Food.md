@@ -1,17 +1,13 @@
 # Food and Hunger
 
-Current generated food values are:
+Generated carried foods include:
 
-| Food | Nutrition | Charges |
-|---|---:|---:|
-| [Apple](Apple) | 50 | 1 |
-| [Cheese Wedge](Cheese-Wedge) | 100 | 1 |
-| [Loaf of Bread](Loaf-of-Bread) | 150 | 1 |
-| [Food Ration](Food-Ration) | 250 | 2 |
-| [Royal Jelly](Royal-Jelly) | 300 | 2 |
+- Food Ration
+- Apple
+- Cheese Wedge
+- Loaf of Bread
+- Royal Jelly
 
-A new run begins with one Food Ration. A two-charge food is consumed across multiple uses rather than delivering the entire item at once.
+A new run begins with one Food Ration.
 
-Both the player and Fang use hunger. Corpse nutrition can differ between them, and some corpses have poison/status or other special consequences instead of functioning as generic food.
-
-See [[Hunger|Hunger]] and [[Fang|Fang]].
+Both the player and Fang have hunger systems. Corpse nutrition differs between them: the player receives a reduced share of a corpse's listed nutrition while Fang receives the full value. Some corpses also carry poison, temporary effects, identification effects, or other special consequences.

@@ -18,5 +18,5 @@ One Food Ration is included in every new-run starting kit.
 
 ## See also
 
-- [[Consumables|Consumables]]
-- [[Identification|Identification]]
+- [Consumables](Consumables)
+- [Identification](Identification)

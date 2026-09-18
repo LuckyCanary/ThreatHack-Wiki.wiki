@@ -17,5 +17,5 @@ Two-handed mobile ranged weapon. It cannot fire while a hostile is adjacent and 
 
 ## See also
 
-- [[Weapons|Weapons]]
-- [[Combat|Combat]]
+- [Weapons](Weapons)
+- [Combat](Combat)

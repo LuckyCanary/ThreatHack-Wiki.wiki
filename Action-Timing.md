@@ -6,7 +6,7 @@ ThreatHack's scheduler allows different actions and actors to consume different 
 
 Ordinary movement has base action time **80**, then applies the actor's movement-time percentage. Fang, for example, has a 75% movement-time multiplier; a Ward Construct has 140%.
 
-[[Withdraw|Withdraw]] costs the larger of normal movement +25 or 130% of normal movement.
+[Withdraw](Withdraw) costs the larger of normal movement +25 or 130% of normal movement.
 
 ## Representative weapon timings
 
@@ -28,6 +28,6 @@ Action timing is why a faster actor or lighter attack can act more frequently on
 
 ## See also
 
-- [[Combat|Combat]]
-- [[Fang|Fang]]
-- [[Weapons|Weapons]]
+- [Combat](Combat)
+- [Fang](Fang)
+- [Weapons](Weapons)

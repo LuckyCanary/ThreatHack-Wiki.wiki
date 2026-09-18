@@ -4,7 +4,7 @@ Lightning specializes in direct electrical damage and interaction with electrica
 
 ## Electrified
 
-[[Spark|Spark]] applies [[Electrified|Electrified]] as part of its lightning attack.
+[Spark](Spark) applies [Electrified](Electrified) as part of its lightning attack.
 
 ## Water synergy
 
@@ -16,7 +16,7 @@ Creatures can have innate elemental resistances, vulnerabilities, or immunities,
 
 ## See also
 
-- [[Spark|Spark]]
-- [[Waterlogged|Waterlogged]]
-- [[Electrified|Electrified]]
-- [[Elements-and-Surfaces|Elements and Surfaces]]
+- [Spark](Spark)
+- [Waterlogged](Waterlogged)
+- [Electrified](Electrified)
+- [Elements and Surfaces](Elements-and-Surfaces)

@@ -12,16 +12,16 @@ Fang starts at **1500 / 1500** hunger. He emergency-forages only when sufficient
 
 ## Food
 
-- [[Apple|Apple]] — 50 nutrition
-- [[Cheese-Wedge|Cheese Wedge]] — 100
-- [[Loaf-of-Bread|Loaf of Bread]] — 150
-- [[Food-Ration|Food Ration]] — two 250-nutrition portions
-- [[Royal-Jelly|Royal Jelly]] — two 300-nutrition portions
+- [Apple](Apple) — 50 nutrition
+- [Cheese Wedge](Cheese-Wedge) — 100
+- [Loaf of Bread](Loaf-of-Bread) — 150
+- [Food Ration](Food-Ration) — two 250-nutrition portions
+- [Royal Jelly](Royal-Jelly) — two 300-nutrition portions
 
 Rotten flesh causes hunger-draining sickness rather than preserving its original corpse reward.
 
 ## See also
 
-- [[Food|Food]]
-- [[Fang|Fang]]
-- [[Camping|Camping]]
+- [Food](Food)
+- [Fang](Fang)
+- [Camping](Camping)

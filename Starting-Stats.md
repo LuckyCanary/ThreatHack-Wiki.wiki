@@ -16,15 +16,15 @@ Every new run begins from the same baseline player body and fixed starter equipm
 
 ## Starting equipment
 
-- [[Hunting-Knife|Hunting Knife]]
-- [[Padded-Tunic|Padded Tunic]]
-- [[Food-Ration|Food Ration]]
+- [Hunting Knife](Hunting-Knife)
+- [Padded Tunic](Padded-Tunic)
+- [Food Ration](Food-Ration)
 
 The Hunting Knife establishes the opening melee-training bias, but later loot can redirect a run into ranged, magic, heavy, reach, shield, or hybrid play.
 
 ## See also
 
-- [[Getting-Started|Getting Started]]
-- [[Attributes|Attributes]]
-- [[Progression|Progression]]
-- [[Equipment|Equipment]]
+- [Getting Started](Getting-Started)
+- [Attributes](Attributes)
+- [Progression](Progression)
+- [Equipment](Equipment)

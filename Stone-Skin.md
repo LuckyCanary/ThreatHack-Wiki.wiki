@@ -12,4 +12,4 @@ Stone Skin is an active Tier-1 self-buff spell.
 
 At mastery 3 it can add Bulwark or Ward; mastery 6 upgrades those paths to Adamant Skin or Greater Ward.
 
-See [[Spell-Evolution|Spell Evolution]].
+See [Spell Evolution](Spell-Evolution).

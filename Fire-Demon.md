@@ -20,6 +20,6 @@ Fire Demons are tied to the oil/fire ecosystem rather than being only ordinary r
 
 ## See also
 
-- [[Fire|Fire]]
-- [[Oil|Oil]]
-- [[Elemental-Interaction-Matrix|Elemental Interaction Matrix]]
+- [Fire](Fire)
+- [Oil](Oil)
+- [Elemental Interaction Matrix](Elemental-Interaction-Matrix)

@@ -22,5 +22,5 @@ Two-handed utility weapon with strong armor penetration and Impact. It can crack
 
 ## See also
 
-- [[Weapons|Weapons]]
-- [[Combat|Combat]]
+- [Weapons](Weapons)
+- [Combat](Combat)

@@ -16,5 +16,5 @@ Adds 2 Vitality and heals the maximum-HP increase immediately.
 
 ## See also
 
-- [[Consumables|Consumables]]
-- [[Identification|Identification]]
+- [Consumables](Consumables)
+- [Identification](Identification)

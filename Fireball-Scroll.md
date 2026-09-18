@@ -16,5 +16,5 @@ Launches an area fire attack affecting the target tile and its four cardinal nei
 
 ## See also
 
-- [[Consumables|Consumables]]
-- [[Identification|Identification]]
+- [Consumables](Consumables)
+- [Identification](Identification)

@@ -11,6 +11,6 @@ Ignite is an active Tier-0 learned Fire spell aimed at a tile.
 | Base damage | 1 Fire |
 | Effects | Burning, terrain mutation, prepared-ammunition ignition interaction |
 
-Ignite's mastery-3 choices are Fireball, Firewall, and [[Searing-Brand|Searing Brand]]. The root remains castable after evolving.
+Ignite's mastery-3 choices are Fireball, Firewall, and [Searing Brand](Searing-Brand). The root remains castable after evolving.
 
-See [[Fire|Fire]] and [[Spell-Evolution|Spell Evolution]].
+See [Fire](Fire) and [Spell Evolution](Spell-Evolution).

@@ -13,5 +13,5 @@ A victorious strike leaves force coiled around your next blow.
 
 ## See also
 
-- [[Equipment|Equipment]]
-- [[Combat|Combat]]
+- [Equipment](Equipment)
+- [Combat](Combat)

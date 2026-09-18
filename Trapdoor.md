@@ -12,5 +12,5 @@ Like other floor traps, it can exist hidden, be revealed, be disarmed, or be con
 
 ## See also
 
-- [[Traps|Traps]]
-- [[Exploration|Exploration]]
+- [Traps](Traps)
+- [Exploration](Exploration)

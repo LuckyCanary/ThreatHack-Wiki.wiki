@@ -20,4 +20,4 @@ The floor column is a structural access gate; actual appearance frequency still 
 
 Mastery can add evolved castable forms without replacing the root spell. Examples include Fireball, Lightning Strike, Backwash, Deluge, Searing Brand, Ward, and later upgrades. Some of those forms also exist as scroll or innate spell definitions independent of player mastery.
 
-See [[Spell-Evolution|Spell Evolution]] and [[Spellbooks-and-Mastery|Spellbooks and Mastery]].
+See [Spell Evolution](Spell-Evolution) and [Spellbooks and Mastery](Spellbooks-and-Mastery).

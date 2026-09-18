@@ -8,12 +8,16 @@ The current dungeon graph assigns one Warding Chamber landmark budget to **Wardi
 
 ## Encounter ecology
 
-The chamber combines [[Ward-Construct|Ward Constructs]], [[Ward-Wisp|Ward Wisps]], and [[Glyph-Scarab|Glyph Scarabs]] with ward machinery. Their behavior is deliberately interdependent: constructs provide direct pressure, wisps operate support/network behaviors, and scarabs can maintain or repair ward infrastructure.
+The chamber combines [Ward Constructs](Ward-Construct), [Ward Wisps](Ward-Wisp), and [Glyph Scarabs](Glyph-Scarab) with ward machinery. Their behavior is deliberately interdependent: constructs provide direct pressure, wisps operate support/network behaviors, and scarabs can maintain or repair ward infrastructure.
 
-The chambers teach the ward relationships that are expanded in the [[Geomancer|Geomancer]] finale.
+The chambers teach the ward relationships that are expanded in the [Geomancer](Geomancer) finale.
 
 ## See also
 
-- [[Warding-Route|Warding Route]]
-- [[Creature-Interaction-Matrix|Creature Interaction Matrix]]
-- [[Dungeon-Interaction-Matrix|Dungeon Interaction Matrix]]
+- [Warding Route](Warding-Route)
+- [Creature Interaction Matrix](Creature-Interaction-Matrix)
+- [Dungeon Interaction Matrix](Dungeon-Interaction-Matrix)
+
+## Cross-system reference
+
+See the [Ward Interaction Matrix](Ward-Interaction-Matrix) for the chamber ecology, Ward Core progression, and Ward Shock relationships.

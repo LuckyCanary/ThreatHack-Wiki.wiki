@@ -21,5 +21,5 @@ Two-handed reusable magic weapon. Its bolt is Mana-free, while the staff also im
 
 ## See also
 
-- [[Weapons|Weapons]]
-- [[Combat|Combat]]
+- [Weapons](Weapons)
+- [Combat](Combat)

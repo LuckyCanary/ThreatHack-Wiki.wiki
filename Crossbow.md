@@ -22,5 +22,5 @@ One-handed heavy ranged weapon with strong power, accuracy, penetration, and Imp
 
 ## See also
 
-- [[Weapons|Weapons]]
-- [[Combat|Combat]]
+- [Weapons](Weapons)
+- [Combat](Combat)

@@ -8,11 +8,11 @@ The condition represents stored electrical charge and can participate in chained
 
 ## Sources
 
-[[Spark|Spark]] applies Electrified as part of its attack.
+[Spark](Spark) applies Electrified as part of its attack.
 
 ## See also
 
-- [[Lightning|Lightning]]
-- [[Spark|Spark]]
-- [[Waterlogged|Waterlogged]]
-- [[Status-Effects|Status Effects]]
+- [Lightning](Lightning)
+- [Spark](Spark)
+- [Waterlogged](Waterlogged)
+- [Status Effects](Status-Effects)

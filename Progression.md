@@ -20,8 +20,8 @@ Fang uses the same passive level package but resolves attribute milestones auton
 
 ## Combat proficiency
 
-Combat training is tracked separately for **Finesse, Heavy, Polearms, Archery, Crossbow, and Spellcasting**, using **Unfamiliar → Familiar → Proficient → Expert**. See [[Combat-Proficiency|Combat Proficiency]].
+Combat training is tracked separately for **Finesse, Heavy, Polearms, Archery, Crossbow, and Spellcasting**, using **Unfamiliar → Familiar → Proficient → Expert**. See [Combat Proficiency](Combat-Proficiency).
 
 ## Practical skills
 
-The trained non-combat skills are **Trap Disarming, Lockpicking, and Stealing**, using **Novice → Practiced → Skilled → Expert**. Search itself is not a trainable practical-skill rank; its footprint is driven by [[Perception|Perception]]. See [[Practical-Skills|Practical Skills]].
+The trained non-combat skills are **Trap Disarming, Lockpicking, and Stealing**, using **Novice → Practiced → Skilled → Expert**. Search itself is not a trainable practical-skill rank; its footprint is driven by [Perception](Perception). See [Practical Skills](Practical-Skills).

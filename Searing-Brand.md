@@ -1,6 +1,6 @@
 # Searing Brand
 
-**Searing Brand** is an [[Ignite|Ignite]] family mastery evolution focused on a stronger single-target fire attack rather than an area or persistent-terrain form.
+**Searing Brand** is an [Ignite](Ignite) family mastery evolution focused on a stronger single-target fire attack rather than an area or persistent-terrain form.
 
 | Property | Value |
 |---|---:|
@@ -15,6 +15,6 @@ Selecting Brand adds the evolved form to the Ignite family; the base Ignite cast
 
 ## See also
 
-- [[Ignite|Ignite]]
-- [[Spell-Evolution|Spell Evolution]]
-- [[Fire|Fire]]
+- [Ignite](Ignite)
+- [Spell Evolution](Spell-Evolution)
+- [Fire](Fire)

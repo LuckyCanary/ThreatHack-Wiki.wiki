@@ -32,6 +32,6 @@ Deferred Ward Shield and Runic Focus are explicitly excluded from Era 1 procedur
 
 ## See also
 
-- [[Items|Items]]
-- [[Merchants|Merchants]]
-- [[Spells|Spells]]
+- [Items](Items)
+- [Merchants](Merchants)
+- [Spells](Spells)

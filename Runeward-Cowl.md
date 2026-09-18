@@ -16,5 +16,5 @@ Hostile magic deals less damage and struggles to take hold of your thoughts and 
 
 ## See also
 
-- [[Equipment|Equipment]]
-- [[Combat|Combat]]
+- [Equipment](Equipment)
+- [Combat](Combat)

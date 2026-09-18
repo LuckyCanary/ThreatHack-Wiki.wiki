@@ -12,5 +12,5 @@ Spent arrows seem less eager to break or vanish.
 
 ## See also
 
-- [[Equipment|Equipment]]
-- [[Combat|Combat]]
+- [Equipment](Equipment)
+- [Combat](Combat)

@@ -14,5 +14,5 @@ Contains two 300-nutrition portions.
 
 ## See also
 
-- [[Consumables|Consumables]]
-- [[Identification|Identification]]
+- [Consumables](Consumables)
+- [Identification](Identification)

@@ -16,7 +16,7 @@ If the actor was Oiled before ignition, the resulting Burning lasts longer.
 
 ## See also
 
-- [[Fire|Fire]]
-- [[Oiled|Oiled]]
-- [[Water|Water]]
-- [[Status-Effects|Status Effects]]
+- [Fire](Fire)
+- [Oiled](Oiled)
+- [Water](Water)
+- [Status Effects](Status-Effects)

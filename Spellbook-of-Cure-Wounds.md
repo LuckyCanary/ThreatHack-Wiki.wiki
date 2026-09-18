@@ -16,6 +16,6 @@ Learning a spell does not automatically make it one of the limited prepared spel
 
 ## See also
 
-- [[Magic|Magic]]
-- [[Spellbooks-and-Mastery|Spellbooks and Mastery]]
-- [[Spells|Spells]]
+- [Magic](Magic)
+- [Spellbooks and Mastery](Spellbooks-and-Mastery)
+- [Spells](Spells)

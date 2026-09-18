@@ -19,6 +19,6 @@ Obtained through the corresponding creature-remains bottling interaction rather 
 
 ## See also
 
-- [[Consumables|Consumables]]
-- [[Identification|Identification]]
-- [[Elements-and-Surfaces|Elements and Surfaces]]
+- [Consumables](Consumables)
+- [Identification](Identification)
+- [Elements and Surfaces](Elements-and-Surfaces)

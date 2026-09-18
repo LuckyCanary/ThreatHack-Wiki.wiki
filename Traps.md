@@ -28,6 +28,6 @@ Higher tiers are harder to discover and disarm. Successful finite-trap disarms a
 
 ## See also
 
-- [[Searching|Searching]]
-- [[Exploration|Exploration]]
-- [[Faith-and-Altars|Faith and Altars]]
+- [Searching](Searching)
+- [Exploration](Exploration)
+- [Faith and Altars](Faith-and-Altars)

@@ -14,5 +14,5 @@ Its open field of view sharpens awareness and precision with weapons.
 
 ## See also
 
-- [[Equipment|Equipment]]
-- [[Combat|Combat]]
+- [Equipment](Equipment)
+- [Combat](Combat)

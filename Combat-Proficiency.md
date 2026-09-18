@@ -30,10 +30,10 @@ Non-targeted learned utility magic can still train Spellcasting, but only once p
 
 Technique ranks primarily improve reliability instead of replacing weapon identity. Unfamiliar use carries accuracy/stability penalties; Proficient and Expert ranks add accuracy, with Archery also improving arrow recovery/pinning and Spellcasting improving magical accuracy, Potency, penetration, and cast stability.
 
-A weapon can also require a minimum technique rank; for example, [[Pilgrims-Hammer|Pilgrim's Hammer]] requires **Heavy Familiar** in addition to Might 3.
+A weapon can also require a minimum technique rank; for example, [Pilgrim's Hammer](Pilgrims-Hammer) requires **Heavy Familiar** in addition to Might 3.
 
 ## See also
 
-- [[Progression|Progression]]
-- [[Equipment-Requirements|Equipment Requirements]]
-- [[Weapons|Weapons]]
+- [Progression](Progression)
+- [Equipment Requirements](Equipment-Requirements)
+- [Weapons](Weapons)

@@ -16,5 +16,5 @@ Unlocks supported visible ordinary locks at range; it does not reveal secret doo
 
 ## See also
 
-- [[Consumables|Consumables]]
-- [[Identification|Identification]]
+- [Consumables](Consumables)
+- [Identification](Identification)

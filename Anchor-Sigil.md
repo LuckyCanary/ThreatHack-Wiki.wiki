@@ -6,6 +6,6 @@ Because it belongs to the authored Era 1 progression path, it should not be inte
 
 ## See also
 
-- [[Warding-Route|Warding Route]]
-- [[Warding-Chamber|Warding Chamber]]
-- [[Geomancer|Geomancer]]
+- [Warding Route](Warding-Route)
+- [Warding Chamber](Warding-Chamber)
+- [Geomancer](Geomancer)

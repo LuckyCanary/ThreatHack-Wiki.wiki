@@ -32,14 +32,14 @@ ThreatHack supports keyboard and mouse play. The central contextual interaction 
 
 - Hovering a relevant map tile updates inspection/context information.
 - Left-click handles map movement or the applicable contextual action.
-- `Ctrl` + left-click on a valid adjacent movement tile uses [[Withdraw|Withdraw]].
+- `Ctrl` + left-click on a valid adjacent movement tile uses [Withdraw](Withdraw).
 - The mouse wheel over an actionable nearby tile cycles that tile's context action, paralleling `Tab`.
 - Right-click on the world map is deliberately reserved/unbound.
-- Right-click is still used as **cancel/back** in menus and targeting, and right-clicking the HUD **Wait** control opens the [[Waiting|multi-turn Wait]] menu.
+- Right-click is still used as **cancel/back** in menus and targeting, and right-clicking the HUD **Wait** control opens the [multi-turn Wait](Waiting) menu.
 - HUD quick-swap and prepared-spell controls are clickable.
 
 ## HERE
 
-HERE includes interactions from underfoot and nearby cardinal/diagonal tiles. Facing helps choose the initial target when several nearby locations compete, but it does not replace the underlying context list. See [[HERE-Interactions|HERE Interactions]].
+HERE includes interactions from underfoot and nearby cardinal/diagonal tiles. Facing helps choose the initial target when several nearby locations compete, but it does not replace the underlying context list. See [HERE Interactions](HERE-Interactions).
 
 The public playtest does not expose the developer debug menu.

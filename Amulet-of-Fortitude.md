@@ -12,5 +12,5 @@ Excess vitality gathers around you instead of fading away.
 
 ## See also
 
-- [[Equipment|Equipment]]
-- [[Combat|Combat]]
+- [Equipment](Equipment)
+- [Combat](Combat)

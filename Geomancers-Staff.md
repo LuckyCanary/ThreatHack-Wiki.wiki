@@ -28,9 +28,9 @@ The artifact does **not** grant the Geomancer's Shock Lattice or Impalement boss
 
 ## Acquisition
 
-Recovered from the defeated [[Geomancer|Geomancer]] during the Era 1 finale.
+Recovered from the defeated [Geomancer](Geomancer) during the Era 1 finale.
 
 ## See also
 
-- [[Warding-Route|Warding Route]]
-- [[Item-Interaction-Matrix|Item Interaction Matrix]]
+- [Warding Route](Warding-Route)
+- [Item Interaction Matrix](Item-Interaction-Matrix)

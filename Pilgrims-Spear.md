@@ -20,5 +20,5 @@ Reach weapon for controlling approach. It becomes less accurate when a target cr
 
 ## See also
 
-- [[Weapons|Weapons]]
-- [[Combat|Combat]]
+- [Weapons](Weapons)
+- [Combat](Combat)

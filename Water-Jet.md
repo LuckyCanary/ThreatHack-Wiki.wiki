@@ -15,4 +15,4 @@ Water Jet is an active Tier-0 learned Water spell.
 
 At mastery 3 it can add Backwash or Deluge; those paths later become Riptide or Greater Deluge.
 
-See [[Waterlogged|Waterlogged]] and [[Spell-Evolution|Spell Evolution]].
+See [Waterlogged](Waterlogged) and [Spell Evolution](Spell-Evolution).

@@ -28,6 +28,6 @@ Stone Skin, Ward, Reveal, Confused, Sickened, Weakened, Strengthened, Hallucinat
 
 ## See also
 
-- [[Elemental-Resistance|Elemental Resistance]]
-- [[Combat|Combat]]
-- [[Magic|Magic]]
+- [Elemental Resistance](Elemental-Resistance)
+- [Combat](Combat)
+- [Magic](Magic)

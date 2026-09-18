@@ -10,6 +10,6 @@ Meditation conflicts with the Red Hunt and costs a follower 10 Favor.
 
 ## See also
 
-- [[Favor|Favor]]
-- [[Faith-and-Altars|Faith and Altars]]
-- [[Veiled-Path|Veiled Path]]
+- [Favor](Favor)
+- [Faith and Altars](Faith-and-Altars)
+- [Veiled Path](Veiled-Path)

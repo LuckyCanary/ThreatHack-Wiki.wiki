@@ -16,5 +16,5 @@ Applies a curse effect; it belongs to the negative unidentified-consumable pool.
 
 ## See also
 
-- [[Consumables|Consumables]]
-- [[Identification|Identification]]
+- [Consumables](Consumables)
+- [Identification](Identification)

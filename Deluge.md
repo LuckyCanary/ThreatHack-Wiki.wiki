@@ -11,7 +11,7 @@ Deluge is an authored Water area effect used by evolved/innate Water magic rathe
 
 ## See also
 
-- [[Water-Jet|Water Jet]]
-- [[Backwash|Backwash]]
-- [[Spell-Evolution|Spell Evolution]]
-- [[Water|Water]]
+- [Water Jet](Water-Jet)
+- [Backwash](Backwash)
+- [Spell Evolution](Spell-Evolution)
+- [Water](Water)

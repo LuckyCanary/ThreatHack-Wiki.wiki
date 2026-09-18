@@ -10,7 +10,7 @@ Winning a Red Hunt Barracks challenge conflicts with the Veiled Path and costs a
 
 ## See also
 
-- [[Favor|Favor]]
-- [[Faith-and-Altars|Faith and Altars]]
-- [[Red-Hunt|Red Hunt]]
-- [[Meditation|Meditation]]
+- [Favor](Favor)
+- [Faith and Altars](Faith-and-Altars)
+- [Red Hunt](Red-Hunt)
+- [Meditation](Meditation)

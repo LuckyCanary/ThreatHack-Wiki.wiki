@@ -16,5 +16,5 @@ Provides magic mapping of the current floor.
 
 ## See also
 
-- [[Consumables|Consumables]]
-- [[Identification|Identification]]
+- [Consumables](Consumables)
+- [Identification](Identification)

@@ -15,5 +15,5 @@ Fine grip and careful stitching steady precise attacks; long firing lanes still 
 
 ## See also
 
-- [[Equipment|Equipment]]
-- [[Combat|Combat]]
+- [Equipment](Equipment)
+- [Combat](Combat)

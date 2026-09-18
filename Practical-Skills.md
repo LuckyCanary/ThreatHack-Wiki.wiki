@@ -21,7 +21,7 @@ Successful meaningful accomplishments award skill progress; repeat farming of th
 
 ## See also
 
-- [[Progression|Progression]]
-- [[Perception|Perception]]
-- [[Traps|Traps]]
-- [[Doors-and-Locks|Doors and Locks]]
+- [Progression](Progression)
+- [Perception](Perception)
+- [Traps](Traps)
+- [Doors and Locks](Doors-and-Locks)

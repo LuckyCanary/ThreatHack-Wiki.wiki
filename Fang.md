@@ -15,7 +15,7 @@ Fang is the player's companion and uses the same broad actor systems as other li
 
 ## Commands
 
-Fang has persistent **Guard** and **Hunt** stances plus tactical **Direct Fang** and **Follow Me** commands. See [[Fang-Commands|Fang Commands]].
+Fang has persistent **Guard** and **Hunt** stances plus tactical **Direct Fang** and **Follow Me** commands. See [Fang Commands](Fang-Commands).
 
 ## Guard movement
 
@@ -23,6 +23,6 @@ Guard stance allows Fang to plan a screening route across the player's tile as t
 
 ## See also
 
-- [[Fang-Commands|Fang Commands]]
-- [[Fang-Interaction-Matrix|Fang Interaction Matrix]]
-- [[Shields-and-Guard|Shields and Guard]]
+- [Fang Commands](Fang-Commands)
+- [Fang Interaction Matrix](Fang-Interaction-Matrix)
+- [Shields and Guard](Shields-and-Guard)

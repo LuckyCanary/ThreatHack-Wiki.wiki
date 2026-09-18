@@ -4,7 +4,7 @@ Fire is both a damage element and an environmental transformation tool.
 
 ## Ignition
 
-[[Ignite|Ignite]], Fireball-like effects, burning ammunition, and other fire sources can ignite supported targets and terrain.
+[Ignite](Ignite), Fireball-like effects, burning ammunition, and other fire sources can ignite supported targets and terrain.
 
 ## Burning ground
 
@@ -16,8 +16,8 @@ Water can extinguish Burning and interacts strongly with oil-coated terrain or a
 
 ## See also
 
-- [[Ignite|Ignite]]
-- [[Burning|Burning]]
-- [[Oil|Oil]]
-- [[Water|Water]]
-- [[Elements-and-Surfaces|Elements and Surfaces]]
+- [Ignite](Ignite)
+- [Burning](Burning)
+- [Oil](Oil)
+- [Water](Water)
+- [Elements and Surfaces](Elements-and-Surfaces)

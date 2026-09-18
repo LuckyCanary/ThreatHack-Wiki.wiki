@@ -10,4 +10,4 @@ Reveal is an active Tier-0 self-buff that exposes concealed creatures to normal 
 | Target | Self |
 | Duration | 10 |
 
-See [[Magic|Magic]] and [[Perception|Perception]].
+See [Magic](Magic) and [Perception](Perception).

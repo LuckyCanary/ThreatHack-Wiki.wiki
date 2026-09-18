@@ -28,6 +28,6 @@ The Character screen uses the proficiency labels **Unfamiliar, Familiar, Profici
 
 ## See also
 
-- [[Attributes|Attributes]]
-- [[Equipment|Equipment]]
-- [[Progression|Progression]]
+- [Attributes](Attributes)
+- [Equipment](Equipment)
+- [Progression](Progression)

@@ -31,6 +31,6 @@ Any keyboard, mouse-button, or wheel input also exits the automatic waiting hand
 
 ## See also
 
-- [[Controls|Controls]]
-- [[Hunger|Hunger]]
-- [[Fang|Fang]]
+- [Controls](Controls)
+- [Hunger](Hunger)
+- [Fang](Fang)

@@ -12,4 +12,4 @@ Knock is an active Tier-0 learned utility spell that performs an unlock interact
 
 Undiscovered secret doors are not valid ordinary Knock targets because they remain wall architecture until revealed.
 
-See [[Doors-and-Locks|Doors and Locks]] and [[Secret-Doors|Secret Doors]].
+See [Doors and Locks](Doors-and-Locks) and [Secret Doors](Secret-Doors).

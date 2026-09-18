@@ -15,5 +15,5 @@ Enables a heavy Guard with 3 Block capacity and strong Stability.
 
 ## See also
 
-- [[Equipment|Equipment]]
-- [[Combat|Combat]]
+- [Equipment](Equipment)
+- [Combat](Combat)

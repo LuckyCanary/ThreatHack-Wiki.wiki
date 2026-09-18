@@ -13,4 +13,4 @@ ThreatHack rewards using terrain, positioning, equipment, consumables, magic, an
 5. Treat fountains as useful but risky finite resources.
 6. Explore branches for equipment, spellbooks, consumables, merchants, altars, and other opportunities before committing to the Warding route.
 
-See [[Controls|Controls]] for the complete input reference.
+See [Controls](Controls) for the complete input reference.

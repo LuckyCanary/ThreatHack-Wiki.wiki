@@ -35,6 +35,6 @@ Equipment can add further context-sensitive modifiers. Status application chance
 
 ## See also
 
-- [[Elements-and-Surfaces|Elements and Surfaces]]
-- [[Elemental-Interaction-Matrix|Elemental Interaction Matrix]]
-- [[Status-Effects|Status Effects]]
+- [Elements and Surfaces](Elements-and-Surfaces)
+- [Elemental Interaction Matrix](Elemental-Interaction-Matrix)
+- [Status Effects](Status-Effects)

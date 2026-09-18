@@ -13,5 +13,5 @@ When you hold your ground, the wraps conserve Mana while casting.
 
 ## See also
 
-- [[Equipment|Equipment]]
-- [[Combat|Combat]]
+- [Equipment](Equipment)
+- [Combat](Combat)

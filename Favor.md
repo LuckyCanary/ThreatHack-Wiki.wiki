@@ -32,7 +32,7 @@ Exploration, searching, inventory use, puzzles, dialogue, and backtracking do no
 
 ## See also
 
-- [[Faith-and-Altars|Faith and Altars]]
-- [[Red-Hunt|Red Hunt]]
-- [[Veiled-Path|Veiled Path]]
-- [[Meditation|Meditation]]
+- [Faith and Altars](Faith-and-Altars)
+- [Red Hunt](Red-Hunt)
+- [Veiled Path](Veiled-Path)
+- [Meditation](Meditation)

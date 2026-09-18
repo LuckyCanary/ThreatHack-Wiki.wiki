@@ -24,6 +24,10 @@ The same underlying interaction model is used whether context came from adjacenc
 
 ## See also
 
-- [[Controls|Controls]]
-- [[Mouse-Controls|Mouse Controls]]
-- [[Exploration|Exploration]]
+- [Controls](Controls)
+- [Mouse Controls](Mouse-Controls)
+- [Exploration](Exploration)
+
+## Cross-system reference
+
+See the [Ground Interaction Matrix](Ground-Interaction-Matrix) for the full object/state/action map.

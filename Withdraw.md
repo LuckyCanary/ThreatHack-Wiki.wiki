@@ -26,6 +26,6 @@ When Withdraw actually bypasses a live disengagement reaction, the game reports 
 
 ## See also
 
-- [[Combat|Combat]]
-- [[Melee-Combat|Melee Combat]]
-- [[Combat-Interaction-Matrix|Combat Interaction Matrix]]
+- [Combat](Combat)
+- [Melee Combat](Melee-Combat)
+- [Combat Interaction Matrix](Combat-Interaction-Matrix)
