@@ -15,5 +15,5 @@ Base projectile damage 5, maximum range 5. Bolts are used by the Crossbow.
 
 ## See also
 
-- [[Weapons]]
-- [[Combat]]
+- [[Weapons|Weapons]]
+- [[Combat|Combat]]

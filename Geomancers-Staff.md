@@ -25,5 +25,5 @@ Recovered from the defeated Geomancer at the end of Era 1.
 
 ## See also
 
-- [[Weapons]]
-- [[Combat]]
+- [[Weapons|Weapons]]
+- [[Combat|Combat]]

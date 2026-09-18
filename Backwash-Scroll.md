@@ -16,5 +16,5 @@ Displaces a target by up to two tiles and applies Waterlogged, subject to knockb
 
 ## See also
 
-- [[Consumables]]
-- [[Identification]]
+- [[Consumables|Consumables]]
+- [[Identification|Identification]]

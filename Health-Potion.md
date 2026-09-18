@@ -16,5 +16,5 @@ Heals the greater of 40 HP or 35% of maximum HP (rounded up). Known potions cann
 
 ## See also
 
-- [[Consumables]]
-- [[Identification]]
+- [[Consumables|Consumables]]
+- [[Identification|Identification]]

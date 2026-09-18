@@ -14,5 +14,5 @@ Your stance feels difficult to disrupt or drive backward.
 
 ## See also
 
-- [[Equipment]]
-- [[Combat]]
+- [[Equipment|Equipment]]
+- [[Combat|Combat]]

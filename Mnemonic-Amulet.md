@@ -12,5 +12,5 @@ Your thoughts open around an extra pattern of magic.
 
 ## See also
 
-- [[Equipment]]
-- [[Combat]]
+- [[Equipment|Equipment]]
+- [[Combat|Combat]]

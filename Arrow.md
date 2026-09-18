@@ -15,5 +15,5 @@ Base projectile damage 5, maximum range 5. Arrows can be recovered after shots a
 
 ## See also
 
-- [[Weapons]]
-- [[Combat]]
+- [[Weapons|Weapons]]
+- [[Combat|Combat]]

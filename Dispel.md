@@ -12,6 +12,6 @@ Targets an actor at up to range 5 and removes supported magical Ward protection.
 
 ## See also
 
-- [[Spells]]
-- [[Magic]]
-- [[Status Effects]]
+- [[Spells|Spells]]
+- [[Magic|Magic]]
+- [[Status-Effects|Status Effects]]

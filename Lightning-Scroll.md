@@ -16,5 +16,5 @@ Automatically strikes the nearest visible hostile within five tiles and applies 
 
 ## See also
 
-- [[Consumables]]
-- [[Identification]]
+- [[Consumables|Consumables]]
+- [[Identification|Identification]]

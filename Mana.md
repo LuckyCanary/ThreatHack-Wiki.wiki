@@ -12,11 +12,11 @@ Mana recovery comes from finite sources such as Mana Potions and supported fount
 
 ## Why it matters
 
-This keeps learned magic distinct from reusable weapon attacks such as the [[Runed Staff]], whose projectile is mana-free but constrained by recharge and channeling rules.
+This keeps learned magic distinct from reusable weapon attacks such as the [[Runed-Staff|Runed Staff]], whose projectile is mana-free but constrained by recharge and channeling rules.
 
 ## See also
 
-- [[Magic]]
-- [[Spells]]
-- [[Fountains]]
-- [[Runed Staff]]
+- [[Magic|Magic]]
+- [[Spells|Spells]]
+- [[Fountains|Fountains]]
+- [[Runed-Staff|Runed Staff]]

@@ -16,6 +16,6 @@ Meditation participates in the game's favor/religion systems and is especially r
 
 ## See also
 
-- [[Pilgrim Branch]]
-- [[Faith and Altars]]
-- [[Dungeon]]
+- [[Pilgrim-Branch|Pilgrim Branch]]
+- [[Faith-and-Altars|Faith and Altars]]
+- [[Dungeon|Dungeon]]

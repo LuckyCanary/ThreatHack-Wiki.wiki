@@ -16,6 +16,6 @@ Can oil carried equipment or arrows. Oiled arrows can then be ignited; drinking 
 
 ## See also
 
-- [[Consumables]]
-- [[Identification]]
-- [[Elements and Surfaces]]
+- [[Consumables|Consumables]]
+- [[Identification|Identification]]
+- [[Elements-and-Surfaces|Elements and Surfaces]]

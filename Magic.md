@@ -1,31 +1,31 @@
 # Magic
 
-Magic is one of ThreatHack's primary combat and utility systems. It is documented separately from [[Combat]] because learned spells have their own resource, preparation, mastery, targeting, and evolution rules.
+Magic is one of ThreatHack's primary combat and utility systems. It is documented separately from [[Combat|Combat]] because learned spells have their own resource, preparation, mastery, targeting, and evolution rules.
 
 ## How learned magic works
 
 1. A spellbook can permanently teach a root spell family.
 2. Known spells are permanent knowledge.
 3. A limited subset is **prepared** for immediate casting.
-4. Learned spells spend [[Mana]].
+4. Learned spells spend [[Mana|Mana]].
 5. Meaningful successful use and duplicate spellbooks can build mastery.
 6. Some spell families branch into stronger evolved forms.
 
-See [[Spellbooks and Mastery]] for progression and [[Spells]] for the current spell list.
+See [[Spellbooks-and-Mastery|Spellbooks and Mastery]] for progression and [[Spells|Spells]] for the current spell list.
 
 ## Active player spell families
 
 | Spell | Base Mana | Role |
 |---|---:|---|
-| [[Spark]] | 5 | Lightning projectile / Electrified setup |
-| [[Ignite]] | 5 | Fire ignition and terrain interaction |
-| [[Confuse]] | 10 | Control |
-| [[Water Jet]] | 7 | Water damage / Waterlogged setup |
-| [[Knock]] | 10 | Remote unlocking utility |
-| [[Stone Skin]] | 15 | Defensive self-buff |
-| [[Cure Wounds]] | 10 | Healing |
-| [[Reveal]] | 8 | Concealment detection |
-| [[Dispel]] | 10 | Magical protection removal |
+| [[Spark|Spark]] | 5 | Lightning projectile / Electrified setup |
+| [[Ignite|Ignite]] | 5 | Fire ignition and terrain interaction |
+| [[Confuse|Confuse]] | 10 | Control |
+| [[Water-Jet|Water Jet]] | 7 | Water damage / Waterlogged setup |
+| [[Knock|Knock]] | 10 | Remote unlocking utility |
+| [[Stone-Skin|Stone Skin]] | 15 | Defensive self-buff |
+| [[Cure-Wounds|Cure Wounds]] | 10 | Healing |
+| [[Reveal|Reveal]] | 8 | Concealment detection |
+| [[Dispel|Dispel]] | 10 | Magical protection removal |
 
 **Levitate is retired from the active learned player-spell pool in the current build.** Old definitions remain in the codebase, so older documents may still mention it.
 
@@ -35,9 +35,9 @@ Learned damage magic does not simply behave like a bow with different graphics. 
 
 ## See also
 
-- [[Combat]]
-- [[Spells]]
-- [[Spellbooks and Mastery]]
-- [[Mana]]
-- [[Spell Evolution]]
-- [[Elements and Surfaces]]
+- [[Combat|Combat]]
+- [[Spells|Spells]]
+- [[Spellbooks-and-Mastery|Spellbooks and Mastery]]
+- [[Mana|Mana]]
+- [[Spell-Evolution|Spell Evolution]]
+- [[Elements-and-Surfaces|Elements and Surfaces]]

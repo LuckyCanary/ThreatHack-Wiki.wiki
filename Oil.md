@@ -4,7 +4,7 @@ Oil is primarily an environmental setup state rather than a standalone damage ty
 
 ## Oiled
 
-Actors can become [[Oiled]]. Their next ignition lasts twice as long.
+Actors can become [[Oiled|Oiled]]. Their next ignition lasts twice as long.
 
 ## Ground oil
 
@@ -16,7 +16,7 @@ Water washes oil away, giving the player a way to undo dangerous oil setups.
 
 ## See also
 
-- [[Oiled]]
-- [[Fire]]
-- [[Water]]
-- [[Elements and Surfaces]]
+- [[Oiled|Oiled]]
+- [[Fire|Fire]]
+- [[Water|Water]]
+- [[Elements-and-Surfaces|Elements and Surfaces]]

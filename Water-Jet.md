@@ -1,6 +1,6 @@
 # Water Jet
 
-Applies [[Waterlogged]] and has maximum range 5. Water Jet is a root family with displacement and area evolutions.
+Applies [[Waterlogged|Waterlogged]] and has maximum range 5. Water Jet is a root family with displacement and area evolutions.
 
 ## Base spell
 
@@ -12,6 +12,6 @@ Applies [[Waterlogged]] and has maximum range 5. Water Jet is a root family with
 
 ## See also
 
-- [[Spells]]
-- [[Magic]]
-- [[Water]]
+- [[Spells|Spells]]
+- [[Magic|Magic]]
+- [[Water|Water]]

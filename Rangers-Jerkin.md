@@ -13,5 +13,5 @@ The light cut leaves your shoulders free for a steady draw.
 
 ## See also
 
-- [[Equipment]]
-- [[Combat]]
+- [[Equipment|Equipment]]
+- [[Combat|Combat]]

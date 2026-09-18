@@ -1,20 +1,20 @@
 # Elements and Surfaces
 
-ThreatHack's elemental system is shared by spells, creatures, ammunition, hazards, and terrain. It is therefore documented separately from both [[Combat]] and [[Magic]].
+ThreatHack's elemental system is shared by spells, creatures, ammunition, hazards, and terrain. It is therefore documented separately from both [[Combat|Combat]] and [[Magic|Magic]].
 
 ## Core elements
 
-- [[Fire]]
-- [[Water]]
-- [[Lightning]]
-- [[Oil]]
+- [[Fire|Fire]]
+- [[Water|Water]]
+- [[Lightning|Lightning]]
+- [[Oil|Oil]]
 
 ## Core actor states
 
-- [[Burning]]
-- [[Waterlogged]]
-- [[Oiled]]
-- [[Electrified]]
+- [[Burning|Burning]]
+- [[Waterlogged|Waterlogged]]
+- [[Oiled|Oiled]]
+- [[Electrified|Electrified]]
 
 ## Important interactions
 
@@ -30,6 +30,6 @@ Water and oil can exist as ground surfaces. Fire can propagate through connected
 
 ## See also
 
-- [[Combat]]
-- [[Magic]]
-- [[Status Effects]]
+- [[Combat|Combat]]
+- [[Magic|Magic]]
+- [[Status-Effects|Status Effects]]

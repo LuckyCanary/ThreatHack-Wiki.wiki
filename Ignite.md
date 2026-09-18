@@ -12,6 +12,6 @@ Targets a tile at up to range 5. Its main identity is ignition: it can apply Bur
 
 ## See also
 
-- [[Spells]]
-- [[Magic]]
-- [[Fire]]
+- [[Spells|Spells]]
+- [[Magic|Magic]]
+- [[Fire|Fire]]

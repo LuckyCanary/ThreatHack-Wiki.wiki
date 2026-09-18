@@ -12,5 +12,5 @@ Long firing lanes feel easier to judge.
 
 ## See also
 
-- [[Equipment]]
-- [[Combat]]
+- [[Equipment|Equipment]]
+- [[Combat|Combat]]

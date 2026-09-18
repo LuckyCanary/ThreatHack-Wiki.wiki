@@ -16,5 +16,5 @@ Applies sickness for 8 turns; sickness drains hunger rather than directly dealin
 
 ## See also
 
-- [[Consumables]]
-- [[Identification]]
+- [[Consumables|Consumables]]
+- [[Identification|Identification]]

@@ -19,5 +19,5 @@ The Survey route puzzle chain grants Pathfinder's Boots as its capstone reward o
 
 ## See also
 
-- [[Equipment]]
-- [[Combat]]
+- [[Equipment|Equipment]]
+- [[Combat|Combat]]

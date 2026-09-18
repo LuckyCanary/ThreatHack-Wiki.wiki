@@ -1,6 +1,6 @@
 # Spark
 
-Applies [[Electrified]]. Maximum range 4. Spark is a root family with an authored lightning evolution path.
+Applies [[Electrified|Electrified]]. Maximum range 4. Spark is a root family with an authored lightning evolution path.
 
 ## Base spell
 
@@ -12,6 +12,6 @@ Applies [[Electrified]]. Maximum range 4. Spark is a root family with an authore
 
 ## See also
 
-- [[Spells]]
-- [[Magic]]
-- [[Spell Evolution]]
+- [[Spells|Spells]]
+- [[Magic|Magic]]
+- [[Spell-Evolution|Spell Evolution]]

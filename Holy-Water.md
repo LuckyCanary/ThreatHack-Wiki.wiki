@@ -16,6 +16,6 @@ Moves one carried equipment item one BUC step toward blessed: cursedâ†’uncursedâ
 
 ## See also
 
-- [[Consumables]]
-- [[Identification]]
-- [[Elements and Surfaces]]
+- [[Consumables|Consumables]]
+- [[Identification|Identification]]
+- [[Elements-and-Surfaces|Elements and Surfaces]]

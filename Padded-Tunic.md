@@ -16,5 +16,5 @@ Part of the fixed new-run starting kit.
 
 ## See also
 
-- [[Equipment]]
-- [[Combat]]
+- [[Equipment|Equipment]]
+- [[Combat|Combat]]

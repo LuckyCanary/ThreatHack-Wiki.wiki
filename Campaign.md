@@ -2,9 +2,9 @@
 
 The current **v0.1.0 public playtest** is Era 1.
 
-A run descends through the **Main Ruins** at logical depths 1–5. Optional branch routes can vary by run, including the [[Survey Branch]], [[Pilgrim Branch]], and [[Treasury Branch]]. Progression then enters the required [[Warding Route]] at logical depths 6–8.
+A run descends through the **Main Ruins** at logical depths 1–5. Optional branch routes can vary by run, including the [[Survey-Branch|Survey Branch]], [[Pilgrim-Branch|Pilgrim Branch]], and [[Treasury-Branch|Treasury Branch]]. Progression then enters the required [[Warding-Route|Warding Route]] at logical depths 6–8.
 
-The Era 1 finale is the [[Geomancer]] encounter. Recovering the Geomancer's Staff and the Era 1 Chain objective, then taking the onward stair, completes the packaged demo.
+The Era 1 finale is the [[Geomancer|Geomancer]] encounter. Recovering the Geomancer's Staff and the Era 1 Chain objective, then taking the onward stair, completes the packaged demo.
 
 ## Era 1 structure
 
@@ -23,7 +23,7 @@ The private development project contains later campaign definitions beyond Era 1
 
 ## See also
 
-- [[Dungeon]]
-- [[Branches]]
-- [[Warding Route]]
-- [[Geomancer]]
+- [[Dungeon|Dungeon]]
+- [[Branches|Branches]]
+- [[Warding-Route|Warding Route]]
+- [[Geomancer|Geomancer]]

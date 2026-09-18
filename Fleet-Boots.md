@@ -14,5 +14,5 @@ Light, flexible soles resist stumbling and shorten hindering statuses, at the co
 
 ## See also
 
-- [[Equipment]]
-- [[Combat]]
+- [[Equipment|Equipment]]
+- [[Combat|Combat]]

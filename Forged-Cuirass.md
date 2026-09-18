@@ -13,5 +13,5 @@ The plate holds firmest when you are badly wounded.
 
 ## See also
 
-- [[Equipment]]
-- [[Combat]]
+- [[Equipment|Equipment]]
+- [[Combat|Combat]]

@@ -14,5 +14,5 @@ Successive melee hits kindle Heat, strengthening the next blow.
 
 ## See also
 
-- [[Equipment]]
-- [[Combat]]
+- [[Equipment|Equipment]]
+- [[Combat|Combat]]

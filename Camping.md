@@ -8,7 +8,7 @@ Waiting and searching advance world time but do not provide unrestricted passive
 
 ## See also
 
-- [[Controls]]
-- [[Magic]]
-- [[Spellbooks and Mastery]]
-- [[Hunger]]
+- [[Controls|Controls]]
+- [[Magic|Magic]]
+- [[Spellbooks-and-Mastery|Spellbooks and Mastery]]
+- [[Hunger|Hunger]]

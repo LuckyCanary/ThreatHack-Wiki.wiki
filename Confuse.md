@@ -1,6 +1,6 @@
 # Confuse
 
-Applies [[Confused]] for a base duration of 4 turns. Maximum range 5.
+Applies [[Confused|Confused]] for a base duration of 4 turns. Maximum range 5.
 
 ## Base spell
 
@@ -12,6 +12,6 @@ Applies [[Confused]] for a base duration of 4 turns. Maximum range 5.
 
 ## See also
 
-- [[Spells]]
-- [[Magic]]
-- [[Status Effects]]
+- [[Spells|Spells]]
+- [[Magic|Magic]]
+- [[Status-Effects|Status Effects]]

@@ -12,6 +12,6 @@ Unlocks supported visible ordinary locks at range, with maximum range 5. It is n
 
 ## See also
 
-- [[Spells]]
-- [[Magic]]
-- [[Exploration]]
+- [[Spells|Spells]]
+- [[Magic|Magic]]
+- [[Exploration|Exploration]]

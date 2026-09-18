@@ -13,5 +13,5 @@ Closing ground on a foe loads your next melee blow with momentum.
 
 ## See also
 
-- [[Equipment]]
-- [[Combat]]
+- [[Equipment|Equipment]]
+- [[Combat|Combat]]

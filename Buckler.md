@@ -15,5 +15,5 @@ Enables a light Guard with 1 Block capacity; capacity recovers between exchanges
 
 ## See also
 
-- [[Equipment]]
-- [[Combat]]
+- [[Equipment|Equipment]]
+- [[Combat|Combat]]

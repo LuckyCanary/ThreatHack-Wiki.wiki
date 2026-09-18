@@ -52,7 +52,7 @@ Fang uses the same level curve and **level-20 cap** as the player. He receives a
 
 ## See also
 
-- [[Hunger]]
-- [[Faith and Altars]]
-- [[Combat]]
-- [[Friendly Fire]]
+- [[Hunger|Hunger]]
+- [[Faith-and-Altars|Faith and Altars]]
+- [[Combat|Combat]]
+- [[Friendly-Fire|Friendly Fire]]

@@ -4,10 +4,10 @@ ThreatHack surfaces many temporary combat states directly to the player. Some ar
 
 ## Elemental conditions
 
-- [[Burning]] — takes 3 fire damage each turn; water extinguishes it
-- [[Waterlogged]] — more vulnerable to electricity
-- [[Oiled]] — the next ignition lasts twice as long; water removes the oil
-- [[Electrified]] — electrical charge that can enable chained effects
+- [[Burning|Burning]] — takes 3 fire damage each turn; water extinguishes it
+- [[Waterlogged|Waterlogged]] — more vulnerable to electricity
+- [[Oiled|Oiled]] — the next ignition lasts twice as long; water removes the oil
+- [[Electrified|Electrified]] — electrical charge that can enable chained effects
 
 ## Tactical openings and control
 
@@ -38,6 +38,6 @@ The game also contains effects such as Sickened, Weakened, Hallucinating, Concea
 
 ## See also
 
-- [[Combat]]
-- [[Elements and Surfaces]]
-- [[Magic]]
+- [[Combat|Combat]]
+- [[Elements-and-Surfaces|Elements and Surfaces]]
+- [[Magic|Magic]]

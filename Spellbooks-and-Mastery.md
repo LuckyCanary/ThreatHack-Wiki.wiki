@@ -28,7 +28,7 @@ Prepared slots limit immediate casting access, not permanent knowledge. Preparat
 
 ## See also
 
-- [[Magic]]
-- [[Spells]]
-- [[Spell Evolution]]
-- [[Mana]]
+- [[Magic|Magic]]
+- [[Spells|Spells]]
+- [[Spell-Evolution|Spell Evolution]]
+- [[Mana|Mana]]

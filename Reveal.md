@@ -12,6 +12,6 @@ Applies a Reveal effect for a base duration of 10 turns, allowing concealed crea
 
 ## See also
 
-- [[Spells]]
-- [[Magic]]
-- [[Exploration]]
+- [[Spells|Spells]]
+- [[Magic|Magic]]
+- [[Exploration|Exploration]]

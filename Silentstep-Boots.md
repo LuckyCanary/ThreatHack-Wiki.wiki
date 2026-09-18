@@ -13,5 +13,5 @@ Your footsteps feel hushed.
 
 ## See also
 
-- [[Equipment]]
-- [[Combat]]
+- [[Equipment|Equipment]]
+- [[Combat|Combat]]

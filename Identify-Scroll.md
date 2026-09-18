@@ -16,5 +16,5 @@ Globally teaches the selected item type where appropriate; equipment identificat
 
 ## See also
 
-- [[Consumables]]
-- [[Identification]]
+- [[Consumables|Consumables]]
+- [[Identification|Identification]]

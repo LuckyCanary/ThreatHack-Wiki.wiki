@@ -9,4 +9,4 @@ Special equipment generally keeps its core identity across BUC states: blessed v
 
 ## Requirements
 
-Some specialist equipment has attribute or technique requirements. See [[Equipment Requirements]] for the consolidated current list.
+Some specialist equipment has attribute or technique requirements. See [[Equipment-Requirements|Equipment Requirements]] for the consolidated current list.

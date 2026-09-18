@@ -4,7 +4,7 @@ The Warding Chamber is a special Era 1 encounter room built around the ward netw
 
 ## Encounter identity
 
-The room combines [[Ward Constructs|Ward Construct]], [[Ward Wisps|Ward Wisp]], and [[Glyph Scarabs|Glyph Scarab]] with ward machinery and room-specific progression. These enemies are designed to support one another rather than act as unrelated monsters.
+The room combines [[Ward-Construct|Ward Constructs]], [[Ward-Wisp|Ward Wisps]], and [[Glyph-Scarab|Glyph Scarabs]] with ward machinery and room-specific progression. These enemies are designed to support one another rather than act as unrelated monsters.
 
 - Ward Constructs provide direct pressure and protection.
 - Ward Wisps coordinate and support the network.
@@ -16,8 +16,8 @@ The Warding route contains guaranteed Warding Chamber landmarks before the Geoma
 
 ## See also
 
-- [[Warding Route]]
-- [[Ward Construct]]
-- [[Ward Wisp]]
-- [[Glyph Scarab]]
-- [[Geomancer]]
+- [[Warding-Route|Warding Route]]
+- [[Ward-Construct|Ward Construct]]
+- [[Ward-Wisp|Ward Wisp]]
+- [[Glyph-Scarab|Glyph Scarab]]
+- [[Geomancer|Geomancer]]

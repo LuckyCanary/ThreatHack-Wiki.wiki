@@ -20,6 +20,6 @@ Combat information can appear in the context card, but it should not permanently
 
 ## See also
 
-- [[Controls]]
-- [[Exploration]]
-- [[Combat]]
+- [[Controls|Controls]]
+- [[Exploration|Exploration]]
+- [[Combat|Combat]]

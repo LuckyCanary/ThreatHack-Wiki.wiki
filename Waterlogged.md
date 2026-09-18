@@ -8,11 +8,11 @@ Waterlogged makes the affected actor more vulnerable to electricity.
 
 ## Sources
 
-The player-facing [[Water Jet]] spell applies Waterlogged; other water effects can do the same.
+The player-facing [[Water-Jet|Water Jet]] spell applies Waterlogged; other water effects can do the same.
 
 ## See also
 
-- [[Water]]
-- [[Lightning]]
-- [[Water Jet]]
-- [[Status Effects]]
+- [[Water|Water]]
+- [[Lightning|Lightning]]
+- [[Water-Jet|Water Jet]]
+- [[Status-Effects|Status Effects]]

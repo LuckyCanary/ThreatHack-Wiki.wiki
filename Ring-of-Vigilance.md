@@ -13,5 +13,5 @@ Small disturbances stand out while your own searching grows quieter.
 
 ## See also
 
-- [[Equipment]]
-- [[Combat]]
+- [[Equipment|Equipment]]
+- [[Combat|Combat]]

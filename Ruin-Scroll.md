@@ -16,5 +16,5 @@ In addition to its own effect, reading it destroys one to three other carried sc
 
 ## See also
 
-- [[Consumables]]
-- [[Identification]]
+- [[Consumables|Consumables]]
+- [[Identification|Identification]]

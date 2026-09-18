@@ -16,6 +16,6 @@ Can be blessed at an altar to create Holy Water. It also participates in water i
 
 ## See also
 
-- [[Consumables]]
-- [[Identification]]
-- [[Elements and Surfaces]]
+- [[Consumables|Consumables]]
+- [[Identification|Identification]]
+- [[Elements-and-Surfaces|Elements and Surfaces]]

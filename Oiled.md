@@ -16,8 +16,8 @@ Oil can also exist on the ground and be ignited into burning terrain.
 
 ## See also
 
-- [[Oil]]
-- [[Fire]]
-- [[Water]]
-- [[Burning]]
-- [[Status Effects]]
+- [[Oil|Oil]]
+- [[Fire|Fire]]
+- [[Water|Water]]
+- [[Burning|Burning]]
+- [[Status-Effects|Status Effects]]

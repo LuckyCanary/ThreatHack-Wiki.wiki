@@ -8,7 +8,7 @@ Search is a practiced non-combat skill: successful accomplishments advance its v
 
 ## See also
 
-- [[Exploration]]
-- [[Traps]]
-- [[Progression]]
-- [[Ring of Vigilance]]
+- [[Exploration|Exploration]]
+- [[Traps|Traps]]
+- [[Progression|Progression]]
+- [[Ring-of-Vigilance|Ring of Vigilance]]

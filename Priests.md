@@ -6,6 +6,6 @@ Personally killing a fellow adherent costs 15 Favor. The neutral-attack confirma
 
 ## See also
 
-- [[NPCs]]
-- [[Faith and Altars]]
-- [[Favor]]
+- [[NPCs|NPCs]]
+- [[Faith-and-Altars|Faith and Altars]]
+- [[Favor|Favor]]

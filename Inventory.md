@@ -4,7 +4,7 @@ Press **I** to open the inventory and item-action interface. Inventory is limite
 
 ## Stacks
 
-Ammunition, potions, scrolls, lockpicks, bottles, coins, and some foods stack. Multi-use foods such as [[Food Ration]] and [[Royal Jelly]] are single items with internal charges rather than ordinary stacks.
+Ammunition, potions, scrolls, lockpicks, bottles, coins, and some foods stack. Multi-use foods such as [[Food-Ration|Food Ration]] and [[Royal-Jelly|Royal Jelly]] are single items with internal charges rather than ordinary stacks.
 
 ## Chests
 
@@ -12,11 +12,11 @@ Open chests support Take/Store mode. Whole stacks can be transferred, and **Take
 
 ## Equipment
 
-Equipped items occupy dedicated slots and are managed separately from ordinary backpack contents. See [[Equipment]] and [[Equipment Requirements]].
+Equipped items occupy dedicated slots and are managed separately from ordinary backpack contents. See [[Equipment|Equipment]] and [[Equipment-Requirements|Equipment Requirements]].
 
 ## See also
 
-- [[Items]]
-- [[Equipment]]
-- [[Identification]]
-- [[Merchants]]
+- [[Items|Items]]
+- [[Equipment|Equipment]]
+- [[Identification|Identification]]
+- [[Merchants|Merchants]]

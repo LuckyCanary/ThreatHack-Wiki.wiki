@@ -12,6 +12,6 @@ Applies temporary physical protection for a base duration of 8 turns. It can lat
 
 ## See also
 
-- [[Spells]]
-- [[Magic]]
-- [[Status Effects]]
+- [[Spells|Spells]]
+- [[Magic|Magic]]
+- [[Status-Effects|Status Effects]]

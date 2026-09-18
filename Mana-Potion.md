@@ -16,5 +16,5 @@ Restores up to 20 Mana. Mana does not passively regenerate.
 
 ## See also
 
-- [[Consumables]]
-- [[Identification]]
+- [[Consumables|Consumables]]
+- [[Identification|Identification]]

@@ -14,5 +14,5 @@ A current Era 1 item in ThreatHack.
 
 ## See also
 
-- [[Equipment]]
-- [[Combat]]
+- [[Equipment|Equipment]]
+- [[Combat|Combat]]

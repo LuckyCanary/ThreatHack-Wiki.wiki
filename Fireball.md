@@ -1,6 +1,6 @@
 # Fireball
 
-Fireball is an area Fire spell effect available through [[Fireball Scrolls|Fireball Scroll]] and the Ignite mastery evolution path rather than as a current root spellbook.
+Fireball is an area Fire spell effect available through [[Fireball-Scroll|Fireball Scrolls]] and the Ignite mastery evolution path rather than as a current root spellbook.
 
 | Property | Value |
 |---|---|
@@ -13,8 +13,8 @@ The main projectile reaches the center tile first, then the smaller cardinal spl
 
 ## See also
 
-- [[Ignite]]
-- [[Spell Evolution]]
-- [[Fireball Scroll]]
-- [[Fire]]
-- [[Friendly Fire]]
+- [[Ignite|Ignite]]
+- [[Spell-Evolution|Spell Evolution]]
+- [[Fireball-Scroll|Fireball Scroll]]
+- [[Fire|Fire]]
+- [[Friendly-Fire|Friendly Fire]]

@@ -16,5 +16,5 @@ Applies -7 melee/ranged power for 20 turns.
 
 ## See also
 
-- [[Consumables]]
-- [[Identification]]
+- [[Consumables|Consumables]]
+- [[Identification|Identification]]

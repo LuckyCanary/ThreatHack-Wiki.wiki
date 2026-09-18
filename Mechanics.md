@@ -4,54 +4,54 @@ This is the main index for ThreatHack's player-facing rules.
 
 ## Character and progression
 
-- [[Starting Stats]]
-- [[Attributes]]
-- [[Progression]]
-- [[Equipment Requirements]]
-- [[Hunger]]
+- [[Starting-Stats|Starting Stats]]
+- [[Attributes|Attributes]]
+- [[Progression|Progression]]
+- [[Equipment-Requirements|Equipment Requirements]]
+- [[Hunger|Hunger]]
 
 ## Combat
 
-- [[Combat]]
-- [[Melee Combat]]
-- [[Ranged Combat]]
-- [[Throwing]]
-- [[Shields and Guard]]
-- [[Status Effects]]
-- [[Friendly Fire]]
+- [[Combat|Combat]]
+- [[Melee-Combat|Melee Combat]]
+- [[Ranged-Combat|Ranged Combat]]
+- [[Throwing|Throwing]]
+- [[Shields-and-Guard|Shields and Guard]]
+- [[Status-Effects|Status Effects]]
+- [[Friendly-Fire|Friendly Fire]]
 
 ## Magic and elements
 
-- [[Magic]]
-- [[Spells]]
-- [[Spellbooks and Mastery]]
-- [[Mana]]
-- [[Spell Evolution]]
-- [[Elements and Surfaces]]
+- [[Magic|Magic]]
+- [[Spells|Spells]]
+- [[Spellbooks-and-Mastery|Spellbooks and Mastery]]
+- [[Mana|Mana]]
+- [[Spell-Evolution|Spell Evolution]]
+- [[Elements-and-Surfaces|Elements and Surfaces]]
 
 ## Exploration
 
-- [[Exploration]]
-- [[Searching]]
-- [[Noise]]
-- [[Doors and Locks]]
-- [[Traps]]
-- [[Fountains]]
-- [[Camping]]
+- [[Exploration|Exploration]]
+- [[Searching|Searching]]
+- [[Noise|Noise]]
+- [[Doors-and-Locks|Doors and Locks]]
+- [[Traps|Traps]]
+- [[Fountains|Fountains]]
+- [[Camping|Camping]]
 
 ## Items and economy
 
-- [[Inventory]]
-- [[Items]]
-- [[Identification]]
-- [[Blessed, Uncursed, and Cursed|Blessed Uncursed Cursed]]
-- [[Merchants]]
+- [[Inventory|Inventory]]
+- [[Items|Items]]
+- [[Identification|Identification]]
+- [[Blessed-Uncursed-Cursed|Blessed, Uncursed, and Cursed]]
+- [[Merchants|Merchants]]
 
 ## Faith and companion systems
 
-- [[Fang]]
-- [[Faith and Altars]]
-- [[Favor]]
-- [[Red Hunt]]
-- [[Veiled Path]]
-- [[Meditation]]
+- [[Fang|Fang]]
+- [[Faith-and-Altars|Faith and Altars]]
+- [[Favor|Favor]]
+- [[Red-Hunt|Red Hunt]]
+- [[Veiled-Path|Veiled Path]]
+- [[Meditation|Meditation]]

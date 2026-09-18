@@ -18,6 +18,6 @@ ThreatHack creatures are intended to be read in context. Nearby allies, terrain,
 
 ## See also
 
-- [[Creatures]]
-- [[Combat]]
-- [[Elements and Surfaces]]
+- [[Creatures|Creatures]]
+- [[Combat|Combat]]
+- [[Elements-and-Surfaces|Elements and Surfaces]]

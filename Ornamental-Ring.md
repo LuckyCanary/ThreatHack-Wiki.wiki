@@ -4,5 +4,5 @@ A Jewelry item available in the current Era 1 content set.
 
 ## See also
 
-- [[Equipment]]
-- [[Combat]]
+- [[Equipment|Equipment]]
+- [[Combat|Combat]]

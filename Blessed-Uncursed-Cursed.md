@@ -4,11 +4,11 @@ Equipment can be **blessed**, **uncursed**, or **cursed** (BUC). Equipment ident
 
 BUC modifies an item's existing identity rather than replacing it with unrelated properties. Beneficial magical gear becomes stronger when blessed and weaker when cursed, while harmful jewelry becomes less harmful when blessed and more harmful when cursed.
 
-[[Holy Water]] moves one carried equipment item one step toward blessed. Altars can also bless equipment directly for Favor.
+[[Holy-Water|Holy Water]] moves one carried equipment item one step toward blessed. Altars can also bless equipment directly for Favor.
 
 ## See also
 
-- [[Identification]]
-- [[Equipment]]
-- [[Holy Water]]
-- [[Faith and Altars]]
+- [[Identification|Identification]]
+- [[Equipment|Equipment]]
+- [[Holy-Water|Holy Water]]
+- [[Faith-and-Altars|Faith and Altars]]

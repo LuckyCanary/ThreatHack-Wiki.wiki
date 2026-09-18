@@ -8,6 +8,6 @@ A harmful unidentified spellbook rather than a normal learnable family. It belon
 
 ## See also
 
-- [[Magic]]
-- [[Spellbooks and Mastery]]
-- [[Spells]]
+- [[Magic|Magic]]
+- [[Spellbooks-and-Mastery|Spellbooks and Mastery]]
+- [[Spells|Spells]]

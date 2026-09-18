@@ -6,6 +6,6 @@ A Scavenger can report **bounded counts** of known caches, armed traps, and usab
 
 ## See also
 
-- [[NPCs]]
-- [[Exploration]]
-- [[Merchants]]
+- [[NPCs|NPCs]]
+- [[Exploration|Exploration]]
+- [[Merchants|Merchants]]

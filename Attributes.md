@@ -12,15 +12,15 @@ ThreatHack uses five core attributes. They influence combat and exploration syst
 
 ## Equipment gating
 
-Will is not only a magic resource stat. Current equipment includes Will-gated caster gear; Precision and Might also gate specialist equipment. See [[Equipment Requirements]] for the consolidated list.
+Will is not only a magic resource stat. Current equipment includes Will-gated caster gear; Precision and Might also gate specialist equipment. See [[Equipment-Requirements|Equipment Requirements]] for the consolidated list.
 
 ## Level growth
 
-Leveling provides automatic growth, while some level milestones provide player-directed attribute choices. The exact choice set and automatic growth are described on [[Progression]].
+Leveling provides automatic growth, while some level milestones provide player-directed attribute choices. The exact choice set and automatic growth are described on [[Progression|Progression]].
 
 ## See also
 
-- [[Starting Stats]]
-- [[Progression]]
-- [[Equipment Requirements]]
-- [[Magic]]
+- [[Starting-Stats|Starting Stats]]
+- [[Progression|Progression]]
+- [[Equipment-Requirements|Equipment Requirements]]
+- [[Magic|Magic]]

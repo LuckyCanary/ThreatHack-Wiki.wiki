@@ -12,5 +12,5 @@ The ring answers changes in spellwork with a harmonic pulse.
 
 ## See also
 
-- [[Equipment]]
-- [[Combat]]
+- [[Equipment|Equipment]]
+- [[Combat|Combat]]

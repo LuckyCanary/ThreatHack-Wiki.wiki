@@ -11,7 +11,7 @@ Every mastered family first chooses one general casting style:
 
 ## Ignite family
 
-At mastery 3, [[Ignite]] can branch toward:
+At mastery 3, [[Ignite|Ignite]] can branch toward:
 
 - **Fireball** — aimed area explosion
 - **Firewall** — persistent terrain denial
@@ -21,11 +21,11 @@ At mastery 6, the chosen branch deepens into **Greater Fireball**, **Lasting Fir
 
 ## Spark family
 
-At mastery 3, [[Spark]] can become **Lightning Strike**, a stronger focused lightning attack. At mastery 6 that path becomes **Chain Lightning**.
+At mastery 3, [[Spark|Spark]] can become **Lightning Strike**, a stronger focused lightning attack. At mastery 6 that path becomes **Chain Lightning**.
 
 ## Water Jet family
 
-At mastery 3, [[Water Jet]] can branch into:
+At mastery 3, [[Water-Jet|Water Jet]] can branch into:
 
 - **Backwash** — Waterlogged displacement
 - **Deluge** — area water damage and Waterlogged application
@@ -34,7 +34,7 @@ At mastery 6 those paths deepen into **Riptide** or **Greater Deluge**.
 
 ## Stone Skin family
 
-At mastery 3, [[Stone Skin]] can branch into:
+At mastery 3, [[Stone-Skin|Stone Skin]] can branch into:
 
 - **Bulwark** — stronger physical protection
 - **Ward** — direct-spell mitigation and hostile-control protection
@@ -43,6 +43,6 @@ At mastery 6 those paths deepen into **Adamant Skin** or **Greater Ward**.
 
 ## See also
 
-- [[Spellbooks and Mastery]]
-- [[Magic]]
-- [[Status Effects]]
+- [[Spellbooks-and-Mastery|Spellbooks and Mastery]]
+- [[Magic|Magic]]
+- [[Status-Effects|Status Effects]]

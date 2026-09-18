@@ -12,6 +12,6 @@ Heals a target actor within range 4.
 
 ## See also
 
-- [[Spells]]
-- [[Magic]]
-- [[Magic]]
+- [[Spells|Spells]]
+- [[Magic|Magic]]
+- [[Magic|Magic]]
