@@ -1,18 +1,19 @@
 # Bow
 
-Mobile two-handed physical ranged weapon.
+A mobile ranged weapon that rewards Aim and target selection, but cannot be fired while engaged in close combat.
 
-## Properties
+## Statistics
 
 | Property | Value |
 |---|---|
-| Combat profile | +5 ranged Power rating |
-| Weight | — |
-| Requirements / traits | Two-handed; Bow trait |
+| Slot/type | Weapon |
+| Requirements | None |
+| Traits | Bow, Two Handed |
+| Ranged power rating | 5 |
 
-## Role
+## Combat role
 
-Uses Arrows. It rewards Aim and target selection but cannot fire while an adjacent hostile crowds the shooter.
+Two-handed mobile ranged weapon. It cannot fire while a hostile is adjacent and becomes less accurate at longer distances.
 
 ## See also
 

@@ -1,23 +1,20 @@
 # Survey Branch
 
-The Survey route is an optional Era 1 branch emphasizing exploration, survey spaces, and environmental/navigation pressure.
+The Survey route is an optional Era 1 branch built around navigation and authored puzzle stations rather than raw combat density.
 
-## Population
+## Puzzle progression
 
-Its hostile roster emphasizes Ruin Delvers, Glyph Scarabs, Ward Wisps, and Fire Demons, with Scavengers as a neutral presence.
+Each Survey node contains a station puzzle that seals the forward stair until solved. Completing a station adds a reward to the authored chest beside that stair: alternating stations award a [[Lockpick]] or [[Mapping Scroll]].
 
-## Rooms
+Completing every required Survey station unlocks the branch capstone reward: [[Pathfinders Boots|Pathfinder's Boots]].
 
-Survey-themed generation favors spaces such as collapsed galleries, chain foundries, survey vaults, excavation workrooms, and blocked galleries.
+## Encounter identity
 
-## Loot pressure
-
-Loose item density is deliberately bounded so the branch's identity comes from exploration and authored spaces rather than simply showering the player with floor loot.
+Survey generation favors Ward Wisps, Glyph Scarabs, Ward Constructs, and some Ruin Delvers. It suppresses unrelated branch-room identities while increasing Ward-network themed rooms such as relays and failed ward chambers.
 
 ## See also
 
 - [[Branches]]
-- [[Ruin Delver]]
-- [[Glyph Scarab]]
-- [[Ward Wisp]]
-- [[Fire Demon]]
+- [[Pathfinders Boots]]
+- [[Mapping Scroll]]
+- [[Lockpick]]

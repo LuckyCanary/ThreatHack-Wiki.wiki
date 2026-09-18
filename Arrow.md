@@ -1,17 +1,19 @@
 # Arrow
 
-Arrows are stackable ammunition used by the [[Bow]].
+Bow ammunition.
 
-## Base profile
+## Effect
 
-Base projectile damage is 5 with maximum range 5 before weapon/actor modifiers. Generated stacks can contain 1–3 arrows.
+Base projectile damage 5, maximum range 5. Arrows can be recovered after shots and can be prepared with oil.
 
-## Recovery
+## Item properties
 
-Arrows can sometimes be recovered after shots; ranged efficiency and some equipment can improve practical recovery.
+| Property | Value |
+|---|---|
+| Category | Ammunition |
+| Stackable | Yes |
 
 ## See also
 
-- [[Bow]]
-- [[Ranged Combat]]
 - [[Weapons]]
+- [[Combat]]

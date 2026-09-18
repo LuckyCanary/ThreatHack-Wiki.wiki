@@ -1,18 +1,24 @@
 # Surveyor's Pick
 
-Two-handed utility weapon that finds seams in rubble, masonry, and construct plating.
+Its narrow point finds seams in masonry, rubble, and construct plating.
 
-## Properties
+## Statistics
 
 | Property | Value |
 |---|---|
-| Combat profile | 15 Power; +300 melee armor penetration; +10 construct-crack defense rating; +10 Impact |
+| Slot/type | Weapon |
+| Requirements | Might 2 |
+| Traits | Two Handed |
 | Weight | 6.0 |
-| Requirements / traits | Might 2; two-handed |
+| Power rating | 15 |
+| Construct crack defense reduction | 10 |
+| Construct crack duration | 3 |
+| Impact rating | 10 |
+| Melee armor penetration | 300 |
 
-## Role
+## Combat role
 
-It can crack construct defenses for 3 turns and doubles as a strong penetration tool.
+Two-handed utility weapon with strong armor penetration and Impact. It can crack construct defenses and is tied to Survey/excavation utility.
 
 ## See also
 

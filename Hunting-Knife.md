@@ -1,18 +1,24 @@
 # Hunting Knife
 
-Fast, accurate finesse weapon that exploits existing openings.
+Fast and accurate; existing openings make its precise cuts hit harder.
 
-## Properties
+## Statistics
 
 | Property | Value |
 |---|---|
-| Combat profile | 10 Power rating; +75 melee accuracy rating |
+| Slot/type | Weapon |
+| Requirements | None |
 | Weight | 2.0 |
-| Requirements / traits | No special attribute requirement |
+| Power rating | 10 |
+| Melee accuracy rating | 75 |
 
-## Role
+## Combat role
 
-Its fast, accurate profile is intended to capitalize on openings rather than brute-force heavy armor.
+Fast, accurate finesse weapon. It performs best when another effect has already created an opening.
+
+## Acquisition
+
+Part of the fixed new-run starting kit.
 
 ## See also
 

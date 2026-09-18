@@ -1,14 +1,24 @@
 # Mechanics
 
-ThreatHack's systems overlap heavily. This page is the central index for rules that apply across multiple items, creatures, rooms, and playstyles.
+This is the main index for ThreatHack's player-facing rules.
 
-## Fighting
+## Character and progression
+
+- [[Starting Stats]]
+- [[Attributes]]
+- [[Progression]]
+- [[Equipment Requirements]]
+- [[Hunger]]
+
+## Combat
 
 - [[Combat]]
 - [[Melee Combat]]
 - [[Ranged Combat]]
+- [[Throwing]]
+- [[Shields and Guard]]
 - [[Status Effects]]
-- [[Progression]]
+- [[Friendly Fire]]
 
 ## Magic and elements
 
@@ -16,18 +26,32 @@ ThreatHack's systems overlap heavily. This page is the central index for rules t
 - [[Spells]]
 - [[Spellbooks and Mastery]]
 - [[Mana]]
+- [[Spell Evolution]]
 - [[Elements and Surfaces]]
 
-## Exploration and dungeon systems
+## Exploration
 
 - [[Exploration]]
+- [[Searching]]
+- [[Noise]]
+- [[Doors and Locks]]
 - [[Traps]]
-- [[Identification]]
 - [[Fountains]]
-- [[Merchants]]
-- [[Faith and Altars]]
-- [[Meditation]]
+- [[Camping]]
 
-## Companion
+## Items and economy
+
+- [[Inventory]]
+- [[Items]]
+- [[Identification]]
+- [[Blessed Uncursed Cursed|Blessed, Uncursed, and Cursed]]
+- [[Merchants]]
+
+## Faith and companion systems
 
 - [[Fang]]
+- [[Faith and Altars]]
+- [[Favor]]
+- [[Red Hunt]]
+- [[Veiled Path]]
+- [[Meditation]]

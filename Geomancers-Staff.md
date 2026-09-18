@@ -1,18 +1,27 @@
 # Geomancer's Staff
 
-Unique Era 1 capstone staff recovered from the Geomancer.
+Grants the basic single-target Ward Shock used in the Geomancer encounter; Shock Lattice and Impalement remain boss techniques.
 
-## Properties
+## Statistics
 
 | Property | Value |
 |---|---|
-| Combat profile | +25 Power; +5 Defense; +10 Potency; +10 magic penetration |
+| Slot/type | Weapon |
+| Requirements | None |
+| Traits | Grants Ward Bind, Two Handed |
 | Weight | 2.0 |
-| Requirements / traits | Unique; two-handed |
+| Power rating | 25 |
+| Defense rating | 5 |
+| Potency rating | 10 |
+| Magic penetration | 10 |
 
-## Role
+## Combat role
 
-Grants the basic single-target Ward Shock associated with the boss encounter; the boss-only lattice and impalement techniques do not transfer to the player.
+Era 1 capstone weapon recovered from the Geomancer. It grants the basic single-target Ward Shock used during the boss encounter; the boss-only lattice and impalement techniques are not granted.
+
+## Acquisition
+
+Recovered from the defeated Geomancer at the end of Era 1.
 
 ## See also
 

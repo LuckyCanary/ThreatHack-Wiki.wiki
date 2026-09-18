@@ -1,17 +1,19 @@
 # Bolt
 
-Bolts are stackable ammunition used by the [[Crossbow]].
+Crossbow ammunition.
 
-## Base profile
+## Effect
 
-Base projectile damage is 5 with maximum range 5 before weapon/actor modifiers. Generated stacks can contain 1–2 bolts.
+Base projectile damage 5, maximum range 5. Bolts are used by the Crossbow.
 
-## Weapon rhythm
+## Item properties
 
-The crossbow itself must be reloaded after firing; carrying additional bolts does not skip that reload step.
+| Property | Value |
+|---|---|
+| Category | Ammunition |
+| Stackable | Yes |
 
 ## See also
 
-- [[Crossbow]]
-- [[Ranged Combat]]
 - [[Weapons]]
+- [[Combat]]

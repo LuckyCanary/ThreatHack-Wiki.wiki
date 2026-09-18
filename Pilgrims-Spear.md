@@ -1,18 +1,22 @@
 # Pilgrim's Spear
 
-Balanced two-handed thrusting weapon with Reach.
+Controls approach with Reach, but loses accuracy when enemies crowd inside the spear point.
 
-## Properties
+## Statistics
 
 | Property | Value |
 |---|---|
-| Combat profile | 15 Power; +25 melee accuracy; +150 melee armor penetration |
+| Slot/type | Weapon |
+| Requirements | Might 2 |
+| Traits | Reach |
 | Weight | 5.0 |
-| Requirements / traits | Might 2; two-handed; Reach |
+| Power rating | 15 |
+| Melee accuracy rating | 25 |
+| Melee armor penetration | 150 |
 
-## Role
+## Combat role
 
-Controls approach at reach but loses accuracy when enemies crowd inside the spear point.
+Reach weapon for controlling approach. It becomes less accurate when a target crowds inside the spear point.
 
 ## See also
 

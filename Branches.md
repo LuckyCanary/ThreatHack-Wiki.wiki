@@ -1,10 +1,25 @@
 # Branches
 
-Era 1 can include optional routes branching away from the Main Ruins. Branches use the same underlying dungeon systems but deliberately change room composition, population, services, loot pressure, and hazards.
+Era 1 uses a Main Ruins spine plus optional branch routes and a required final Warding route. Branches are real dungeon graph nodes rather than decorative side rooms, and their layouts and reward identities differ.
 
-- [[Survey Branch]] — exploration-oriented branch with survey-themed rooms and a puzzle component
-- [[Pilgrim Branch]] — higher sanctuary, altar, fountain, pilgrim, and priest presence
-- [[Treasury Branch]] — more treasure, locked containers, hidden doors, and traps
-- [[Warding Route]] — required ward-network route leading toward the Geomancer
+## Survey route
 
-Branch availability and route shape can vary by run.
+[[Survey Branch]] emphasizes navigation, puzzle stations, mapping/lockpick rewards, and a capstone [[Pathfinders Boots|Pathfinder's Boots]] reward after completing all required Survey stations.
+
+## Pilgrim route
+
+[[Pilgrim Branch]] emphasizes sanctuaries, shrines, neutral pilgrims/priests, fountains, altars, and a guaranteed Pilgrim Meditation Chamber.
+
+## Treasury route
+
+[[Treasury Branch]] sharply increases chest, lock, trap, and guarded-hoard pressure. Crossbow mechanisms are especially common there.
+
+## Warding route
+
+[[Warding Route]] is mandatory after Main Ruins depth 5. It contains the densest Ward-network encounters and leads to the [[Geomancer]].
+
+## See also
+
+- [[Campaign]]
+- [[Dungeon]]
+- [[Warding Chamber]]

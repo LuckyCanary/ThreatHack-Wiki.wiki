@@ -2,48 +2,51 @@
 
 [[Home]]
 
-**Start Here**
+**Getting Started**
 - [[Getting Started]]
 - [[Controls]]
+- [[Starting Stats]]
 - [[Campaign]]
-- [[Fang]]
 
-**Combat**
+**Mechanics**
+- [[Mechanics]]
 - [[Combat]]
-- [[Melee Combat]]
-- [[Ranged Combat]]
-- [[Status Effects]]
-- [[Progression]]
-
-**Magic**
 - [[Magic]]
-- [[Spells]]
-- [[Spellbooks and Mastery]]
-- [[Spell Evolution]]
-- [[Mana]]
 - [[Elements and Surfaces]]
-
-**Dungeon**
-- [[Dungeon]]
-- [[Branches]]
+- [[Progression]]
+- [[Hunger]]
 - [[Exploration]]
 - [[Traps]]
-- [[Warding Chamber]]
 
-**Reference**
-- [[Creatures]]
+**Character & Companion**
+- [[Attributes]]
+- [[Fang]]
+- [[Status Effects]]
+
+**Items**
 - [[Items]]
 - [[Weapons]]
-- [[Equipment]]
-- [[Consumables]]
-- [[Food]]
+- [[Armor]]
+- [[Jewelry]]
+- [[Potions]]
+- [[Scrolls]]
+- [[Spellbooks]]
 
-**World Systems**
-- [[Faith and Altars]]
-- [[Fountains]]
-- [[Meditation]]
+**World**
+- [[Dungeon]]
+- [[Branches]]
+- [[Creatures]]
+- [[NPCs]]
 - [[Merchants]]
-- [[Identification]]
+- [[Fountains]]
 
-**Bosses**
+**Faith**
+- [[Faith and Altars]]
+- [[Favor]]
+- [[Red Hunt]]
+- [[Veiled Path]]
+
+**Era 1 finale**
+- [[Warding Route]]
+- [[Warding Chamber]]
 - [[Geomancer]]

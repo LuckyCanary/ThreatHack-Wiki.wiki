@@ -1,18 +1,22 @@
 # Pilgrim's Hammer
 
-Heavy two-handed blunt weapon centered on Impact and commitment.
+The heavy head delivers exceptional Impact, but a missed swing leaves an opening.
 
-## Properties
+## Statistics
 
 | Property | Value |
 |---|---|
-| Combat profile | 20 Power; +100 melee armor penetration; +20 Impact |
+| Slot/type | Weapon |
+| Requirements | Might 3, Heavy Familiar |
+| Traits | Two Handed |
 | Weight | 7.0 |
-| Requirements / traits | Might 3; Heavy Familiar; two-handed |
+| Power rating | 20 |
+| Melee armor penetration | 100 |
+| Impact rating | 20 |
 
-## Role
+## Combat role
 
-A missed swing can leave an opening, so its power comes with commitment.
+Heavy two-handed weapon with high Impact and penetration. A missed swing can leave the wielder open.
 
 ## See also
 

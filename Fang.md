@@ -1,26 +1,58 @@
 # Fang
 
-**Fang** is the player's canine companion. He acts through the same turn scheduler as other actors, has his own health, hunger, progression, and tactical AI, and can reach **level 20**.
+Fang is the player's canine companion. He uses the same world scheduler as other actors, gains experience and levels, has his own hunger, and can be directed through persistent stances and temporary commands.
+
+## Starting profile
+
+| Property | Value |
+|---|---:|
+| Base body HP | 30 |
+| Innate armor | 1 |
+| Might | 3 |
+| Precision | 1 |
+| Vitality | 3 |
+| Perception | 4 |
+| Will | 1 |
+| Hunger | 1500 / 1500 |
+| Maximum level | 20 |
+| Movement-time multiplier | 75% |
+
+Fang has innate Guard and is immune to sickness.
 
 ## Tactics
 
-Press `T` to open Fang tactics.
+Press **T** to open Fang tactics.
 
-- **Guard** keeps Fang close, protects the player and himself, and tries to screen threats.
-- **Hunt** uses wider formation, combat, and scent ranges and persistently pursues a selected threat while Fang is sufficiently fed.
-- **Direct Fang** can assign a hostile target, an explored walkable rally tile, or a charged fountain.
-- **Follow Me** clears the tactical order.
+**Guard** keeps Fang close, emphasizes defending the player, and screens threats. The current implementation includes a **Guard-only screening leapfrog**: in appropriate corridor/formation situations Fang can cross the player's tile to a safe landing ahead **without displacing the player**. It still consumes Fang's normal scheduled movement, has safety checks, and is not used as a general food/pathing shortcut.
 
-### Guard screen leapfrog
+**Hunt** allows wider formation, scenting, and persistent pursuit while Fang is healthy and well fed. Weakness, starvation risk, being badly hurt, or being surrounded can pull either stance back toward survival behavior.
 
-Current Guard behavior includes a limited screen maneuver: when Fang is directly behind the player relative to the travel or threat direction, he can **cross the player's occupied tile and land on the safe tile directly ahead**. This is not a swap: the player is never displaced. The move is Guard-only, safety-checked, and cooldown-limited.
+## Commands
 
-## Hunger
+- **Direct Fang** — select a hostile target, explored walkable rally tile, or charged fountain.
+- **Follow Me** — clear the current tactical order and return to normal stance behavior.
 
-Fang is more forgiving to feed than the player and receives the full listed nutrition of corpses. He generally leaves fresh safe corpses for the player unless his nourishment becomes low, then emergency-forages according to his safety rules.
+Direct orders and genuine survival needs can temporarily override the stance.
 
-Fang refuses rotten or inedible flesh and normally avoids poisonous corpses until hunger becomes severe. Toxic flesh can still poison him.
+## Food and foraging
+
+Fang prefers safe corpses and leaves fresh safe corpses for the player unless his own nourishment falls below 150. He receives full corpse nutrition; the player receives 85% of a corpse's listed nutrition. Fang can eventually risk poisonous corpses in an emergency and takes normal poison damage from them.
 
 ## Bone piles
 
-When safe, Fang may investigate bone piles. Chewing them can temporarily improve his performance against skeletons and slow his hunger loss; occasionally he may bury a pile, delaying its later reanimation at a cost.
+When safe, Fang can investigate an unexamined bone pile within his leash. Chewing grants 30 turns of +50% damage against skeletons and slows hunger loss by 75%. There is a 15% chance he buries the bones; buried remains rise later on the ascent but return stronger.
+
+## Death and resurrection
+
+Fang's corpse remains marked on the explored map until collected. An altar can resurrect Fang for **10% of the player's current maximum HP (minimum 5)** plus **20 Favor**, provided his remains are carried or adjacent to the altar.
+
+## Progression
+
+Fang uses the same level curve and **level-20 cap** as the player. He receives autonomous versions of the player's passive growth package and automatic attribute choices when attribute growth is due.
+
+## See also
+
+- [[Hunger]]
+- [[Faith and Altars]]
+- [[Combat]]
+- [[Friendly Fire]]

@@ -1,23 +1,14 @@
 # Treasury Branch
 
-The Treasury route is an optional Era 1 branch that trades safety for concentrated loot opportunities.
+The Treasury route is an optional Era 1 high-reward, high-hazard branch.
 
-## Hazards
+It heavily favors **Strongbox Vaults**, **Display Vaults**, and **Guarded Hoards**, increases item density, and dramatically raises chest, trap, lock, hidden-door, and chokepoint-trap rates. Crossbow trap mechanisms are especially common.
 
-It sharply increases chest, trap, locked-chest, trapped-chest, hidden-door, locked-door, and chokepoint-trap pressure. Crossbow traps are especially associated with this branch.
-
-## Rooms
-
-Strongbox vaults, display vaults, and guarded hoards are heavily favored. A Guarded Hoard is required.
-
-## Population
-
-Ruin Delvers are particularly at home here, alongside Glyph Scarabs, Ward Wisps, Fire Demons, and Scavengers.
+The enemy mix favors Ruin Delvers and Ward creatures, with Fire Demons also present.
 
 ## See also
 
 - [[Branches]]
 - [[Traps]]
 - [[Crossbow Trap]]
-- [[Ruin Delver]]
 - [[Merchants]]

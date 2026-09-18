@@ -1,18 +1,23 @@
 # Runed Staff
 
-Reusable magical weapon and two-handed casting implement.
+A two-handed casting implement that strengthens Potency, penetration, and channel stability while projecting a reusable bolt.
 
-## Properties
+## Statistics
 
 | Property | Value |
 |---|---|
-| Combat profile | +5 Power; +10 Potency; +10 magic penetration; 5% spell-failure reduction |
+| Slot/type | Weapon |
+| Requirements | None |
+| Traits | Runed Staff, Two Handed |
 | Weight | 2.0 |
-| Requirements / traits | Two-handed; Runed Staff trait |
+| Power rating | 5 |
+| Potency rating | 10 |
+| Magic penetration | 10 |
+| Spell failure reduction | 0.05 |
 
-## Role
+## Combat role
 
-Projects a reusable mana-free bolt, but cannot channel while crowded and uses a recharge rhythm.
+Two-handed reusable magic weapon. Its bolt is Mana-free, while the staff also improves Potency, penetration, and channel stability.
 
 ## See also
 

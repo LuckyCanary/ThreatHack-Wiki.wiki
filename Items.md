@@ -1,28 +1,33 @@
 # Items
 
-Items in ThreatHack include equipment, consumables, ammunition, spellbooks, food, quest objects, tools, and valuables.
+ThreatHack's current Era 1 item system includes equipment, ammunition, food, unidentified consumables, spellbooks, tools, currency, and a small number of unique/artifact rewards.
 
 ## Equipment
 
 - [[Weapons]]
-- [[Equipment]]
-- [[Runic Focus]]
-- [[Arrow|Arrows]]
-- [[Bolt|Bolts]]
+- [[Armor]]
+- [[Shields and Guard]]
+- [[Jewelry]]
+- [[Equipment Requirements]]
+- [[Blessed Uncursed Cursed|Blessed, Uncursed, and Cursed]]
 
-## Consumables and progression
+## Consumables and resources
 
-- [[Consumables]]
+- [[Potions]]
+- [[Scrolls]]
+- [[Spellbooks]]
 - [[Food]]
-- [[Spellbooks and Mastery]]
+- [[Ammunition]]
+- [[Tools]]
+
+## Core item rules
+
+- [[Inventory]]
 - [[Identification]]
-
-## Item knowledge
-
-Some consumable and spellbook types participate in identification. Finding or using one item does not imply every mystery item in the run is automatically known; see [[Identification]].
-
-## See also
-
 - [[Merchants]]
-- [[Combat]]
-- [[Magic]]
+
+## Unique and encounter items
+
+- [[Geomancers Staff|Geomancer's Staff]]
+- [[Charged Ward Core]]
+- [[Cracked Ward Core]]

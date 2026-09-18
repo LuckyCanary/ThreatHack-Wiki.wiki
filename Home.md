@@ -1,47 +1,52 @@
 # ThreatHack Wiki
 
-Welcome to the **ThreatHack Wiki**, a player-facing reference for the current **v0.1.0 public playtest**. ThreatHack is a turn-based roguelike built around exploration, tactical combat, learned magic, environmental interactions, equipment, faith, branching dungeon routes, and a canine companion named Fang.
+Welcome to the **ThreatHack Wiki**, a player-facing encyclopedia for the current **v0.1.0 Era 1 public playtest**. This wiki is generated from and audited against the current game implementation rather than relying on older design notes alone.
 
-The public playtest covers **Era 1**. A run travels through the Main Ruins and optional branch routes, then enters the required Warding route and culminates in the Geomancer encounter.
+## Start here
 
-## New to ThreatHack?
-
-- [[Getting Started]] — what a new run expects from you
-- [[Controls]] — keyboard and mouse reference
-- [[Campaign]] — structure of the Era 1 playtest
-- [[Fang]] — companion behavior and commands
+- [[Getting Started]]
+- [[Controls]]
+- [[Starting Stats]]
+- [[Campaign]]
+- [[Fang]]
 
 ## Core systems
 
-| System | What it covers |
+| System | Reference |
 |---|---|
-| [[Combat]] | Melee, ranged attacks, openings, positioning, defense, and combat states |
-| [[Magic]] | Mana, learned spells, preparation, spellbooks, and spell mastery |
-| [[Elements and Surfaces]] | Fire, Water, Lightning, Oil, surfaces, and elemental state changes |
-| [[Exploration]] | Searching, doors, secrets, navigation, and dungeon interaction |
-| [[Progression]] | Character growth and practical/combat efficiencies |
-| [[Faith and Altars]] | Favor, altars, covenants, and religious interactions |
+| Fighting | [[Combat]], [[Melee Combat]], [[Ranged Combat]], [[Shields and Guard]] |
+| Magic | [[Magic]], [[Spells]], [[Spellbooks and Mastery]], [[Spell Evolution]] |
+| Environment | [[Elements and Surfaces]], [[Status Effects]], [[Traps]] |
+| Character | [[Attributes]], [[Progression]], [[Hunger]] |
+| Exploration | [[Exploration]], [[Searching]], [[Doors and Locks]], [[Noise]] |
+| Items | [[Items]], [[Equipment]], [[Consumables]], [[Identification]] |
+| Faith | [[Faith and Altars]], [[Favor]], [[Red Hunt]], [[Veiled Path]] |
 
-Magic is part of combat, but it has enough rules of its own to warrant a separate reference section. Combat covers the rules shared by fighting styles; Magic covers spellcasting and spell progression; Elements and Surfaces covers the environmental system used by both spells and non-magical effects.
+Magic is part of combat, but it remains a separate wiki section because spell knowledge, Mana, preparation, mastery, evolution, and magical targeting form a substantial subsystem of their own.
 
 ## Encyclopedia
 
 - [[Creatures]]
+- [[NPCs]]
 - [[Items]]
 - [[Weapons]]
-- [[Equipment]]
-- [[Consumables]]
+- [[Armor]]
+- [[Jewelry]]
+- [[Potions]]
+- [[Scrolls]]
+- [[Spellbooks]]
 - [[Spells]]
-- [[Status Effects]]
 - [[Traps]]
 - [[Dungeon]]
+- [[Branches]]
 
-## Bosses and encounters
+## Era 1 finale
 
-- [[Geomancer]]
-- [[Warding Chamber]]
 - [[Warding Route]]
+- [[Warding Chamber]]
+- [[Geomancer]]
+- [[Geomancers Staff|Geomancer's Staff]]
 
-## Wiki scope
+## Scope and spoilers
 
-This wiki describes mechanics and content relevant to the current public playtest. Development-only and later-era definitions that remain in the private source are not automatically treated as playable v0.1.0 content.
+The public playtest ends after the Era 1 Warding terminus on logical Depth 8. Later-era definitions present in the private development project are not treated here as current public content. Boss and encounter pages contain explicit spoiler headings where appropriate.

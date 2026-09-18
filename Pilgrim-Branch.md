@@ -1,18 +1,10 @@
 # Pilgrim Branch
 
-The Pilgrim route is an optional Era 1 branch with stronger sanctuary and faith identity.
+The Pilgrim route is an optional Era 1 branch with stronger sanctuary and faith support than the Main Ruins.
 
-## Services
+It guarantees a **Pilgrim Meditation Chamber** and strongly favors shrine chambers, pilgrim rests, and guarded sanctuaries. Fountains and altars are substantially more common than in ordinary ruins.
 
-Compared with other branches, it has higher fountain and altar chances and lower trap/chest pressure.
-
-## Population
-
-Pilgrims, Priests, and Scavengers are favored neutral inhabitants. Hostile generation emphasizes Ruin Delvers, Glyph Scarabs, and Fire Demons.
-
-## Meditation chamber
-
-The branch requires a **Pilgrim Meditation Chamber**, providing a reliable place for the branch's meditation interaction.
+The branch can contain neutral [[Pilgrims]], [[Priests]], and [[Scavengers]], while hostile pressure comes from Ruin Delvers, Glyph Scarabs, and Fire Demons.
 
 ## See also
 
