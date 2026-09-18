@@ -1,13 +1,29 @@
 # Campaign
 
-The **v0.1.0 public playtest is Era 1**.
+The current **v0.1.0 public playtest** is Era 1.
 
-The run begins in the **Main Ruins** at logical Depths 1–5. Optional Survey, Pilgrim, and Treasury routes can vary between runs. Progression eventually enters the required **Warding** route at logical Depths 6–8.
+A run descends through the **Main Ruins** at logical depths 1–5. Optional branch routes can vary by run, including the [[Survey Branch]], [[Pilgrim Branch]], and [[Treasury Branch]]. Progression then enters the required [[Warding Route]] at logical depths 6–8.
 
-The Era 1 objective is to defeat the **Geomancer**, recover his Staff and the **Anchor** component of the Chain of Sovereigns, then take the onward stair. In the public playtest, doing so opens the demo-complete screen rather than entering unfinished Era 2 content.
+The Era 1 finale is the [[Geomancer]] encounter. Recovering the Geomancer's Staff and the Era 1 Chain objective, then taking the onward stair, completes the packaged demo.
 
-## Era 1 identity
+## Era 1 structure
 
-Era 1 centers on geomantic ruins, ward machinery, elemental interactions, scavengers, constructs, wisps, scarabs, and the Geomancer's defensive network.
+```text
+Main Ruins (Depths 1–5)
+    ├─ optional Survey route
+    ├─ optional Pilgrim route
+    ├─ optional Treasury route
+    └─ required Warding route (Depths 6–8)
+            └─ Geomancer
+```
 
-Later-era actors and systems still exist in development source for testing and future work, but this wiki does not present them as current v0.1.0 campaign content.
+## Public-wiki scope
+
+The private development project contains later campaign definitions beyond Era 1. This wiki intentionally treats the public v0.1.0 playtest as the current game and does not present later development content as though it ships in the demo.
+
+## See also
+
+- [[Dungeon]]
+- [[Branches]]
+- [[Warding Route]]
+- [[Geomancer]]

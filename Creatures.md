@@ -1,13 +1,20 @@
 # Creatures
 
-Era 1's recurring hostile ecosystem includes geomantic and scavenger-themed threats such as:
+The current Era 1 public-playtest ecology includes ordinary dungeon rivals, elemental creatures, and ward-network enemies.
 
-- [Ward Wisp](Ward-Wisp)
-- [Glyph Scarab](Glyph-Scarab)
-- [Ward Construct](Ward-Construct)
-- [Ruin Delver](Ruin-Delver)
-- [Fire Demon](Fire-Demon)
-- [Water Nymph](Water-Nymph)
-- [Geomancer](Geomancer)
+## Common Era 1 threats
 
-Not every creature is drawn from the same floor table: some are tied to rooms, fountains, branches, encounters, or the Warding route.
+- [[Ruin Delver]] — mobile rival explorer using equipment and items
+- [[Glyph Scarab]] — ward-maintenance creature that applies Ward Marks
+- [[Ward Wisp]] — agile arcane support creature
+- [[Ward Construct]] — slow armored ward guardian
+- [[Water Nymph]] — water-aligned caster with strong elemental affinities
+- [[Fire Demon]] — agile fire-aligned caster
+
+## Boss
+
+- [[Geomancer]] — Era 1 boss
+
+Creature effectiveness depends on more than HP. Armor, evasion, resistances, immunities, movement timing, AI role, equipment, and environmental interactions all matter.
+
+See [[Elements and Surfaces]], [[Status Effects]], and [[Combat]] for shared mechanics.

@@ -1,11 +1,23 @@
 # Water Nymph
 
-Water Nymphs are dangerous water-aligned creatures associated with fountains.
+Water-aligned caster. Water attacks are ineffective, while lightning is a pronounced vulnerability.
 
-## Defenses
+## Base profile
 
-The current actor definition gives the Water Nymph extremely high water resistance plus water immunity, **50% fire resistance**, and a strong **lightning weakness**. This makes lightning a natural counter while fire is comparatively inefficient.
+| Property | Value |
+|---|---|
+| Body HP | 60 |
+| Innate Armor | 0 |
+| Physical Evasion | — |
+| Movement | 90% movement time |
+| Elemental profile | Water immune; Fire 50% resist; Lightning vulnerability; partial Burning resistance |
 
-## Behavior
+## Strategy notes
 
-A hostile fountain outcome can summon a Water Nymph that immediately knows who disturbed its water. The species has specialized water-magic behavior and can leave bottled nymph essence through its remains interaction.
+ThreatHack creatures are intended to be read in context. Nearby allies, terrain, surfaces, equipment, and room mechanics can matter as much as the creature's raw profile.
+
+## See also
+
+- [[Creatures]]
+- [[Combat]]
+- [[Elements and Surfaces]]

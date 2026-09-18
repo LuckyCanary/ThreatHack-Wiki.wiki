@@ -1,5 +1,23 @@
 # Glyph Scarab
 
-Glyph Scarabs are small ward-network creatures associated with maintenance and geomantic encounters.
+Ward-maintenance creature. Its melee applies Ward Marks, and its AI participates in ward-network repair/support behavior.
 
-Their current actor definition gives them modest armor, good perception, some physical evasion, partial fire/lightning resistance, and resistance to Burning and Electrified. Their melee attacks can apply a ward-related mark.
+## Base profile
+
+| Property | Value |
+|---|---|
+| Body HP | 20 |
+| Innate Armor | 1 |
+| Physical Evasion | 5% |
+| Movement | 85% movement time |
+| Elemental profile | Fire 25% resist; Lightning 20% resist; partial Burning/Electrified resistance |
+
+## Strategy notes
+
+ThreatHack creatures are intended to be read in context. Nearby allies, terrain, surfaces, equipment, and room mechanics can matter as much as the creature's raw profile.
+
+## See also
+
+- [[Creatures]]
+- [[Combat]]
+- [[Elements and Surfaces]]

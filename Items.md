@@ -1,14 +1,28 @@
 # Items
 
-ThreatHack's current content includes weapons, armor, shields, jewelry, ammunition, consumables, spellbooks, tools, quest items, food, and treasure.
+Items in ThreatHack include equipment, consumables, ammunition, spellbooks, food, quest objects, tools, and valuables.
 
-## Useful indexes
+## Equipment
 
-- [Weapons and Ranged Gear](Weapons)
-- [Armor and Equipment](Equipment)
-- [Consumables](Consumables)
-- [Food](Food)
-- [Magic](Magic)
-- [Identification](Identification)
+- [[Weapons]]
+- [[Equipment]]
+- [[Runic Focus]]
+- [[Arrow|Arrows]]
+- [[Bolt|Bolts]]
 
-The public wiki focuses on items obtainable or relevant in the Era 1 playtest. Development-source definitions for later content are not automatically treated as current demo loot.
+## Consumables and progression
+
+- [[Consumables]]
+- [[Food]]
+- [[Spellbooks and Mastery]]
+- [[Identification]]
+
+## Item knowledge
+
+Some consumable and spellbook types participate in identification. Finding or using one item does not imply every mystery item in the run is automatically known; see [[Identification]].
+
+## See also
+
+- [[Merchants]]
+- [[Combat]]
+- [[Magic]]

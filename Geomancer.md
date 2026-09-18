@@ -1,7 +1,26 @@
 # Geomancer
 
-The **Geomancer** is the Era 1 Warden and the boss of the public playtest's Warding terminus.
+The **Geomancer** is the culminating boss of the Era 1 public playtest and the endpoint of the [[Warding Route]].
 
-Defeating the encounter is part of the real Era 1 completion requirement. The player ultimately recovers the **Geomancer's Staff** and the **Anchor** component of the Chain of Sovereigns before taking the onward stair to complete the demo.
+> **Spoiler warning:** The sections below discuss encounter structure and rewards.
 
-The encounter is built around the Warding environment and its supporting actors rather than being only a direct-stat duel. This page intentionally avoids a full puzzle solution so the main wiki landing path remains newcomer-friendly; a dedicated spoiler strategy page can be added later.
+## Encounter identity
+
+The fight expands the ward-network lessons introduced by [[Warding Chamber|Warding Chambers]]. It is a multi-stage encounter built around ward machinery, defenders, movement, and explicit vulnerability windows rather than a single uninterrupted damage race.
+
+## Reading the fight
+
+The Geomancer is protected during command/mechanic states and becomes vulnerable during intended attack windows. Ward defenders and room machinery are part of the encounter state, so killing ordinary enemies is not always the same thing as progressing the boss.
+
+The encounter uses several authored phases and transitions, with dialogue and visual state changes intended to indicate the next objective.
+
+## Reward
+
+Defeating the Geomancer allows the player to recover the unique [[Geomancers Staff|Geomancer's Staff]] and advance the Era 1 campaign objective.
+
+## See also
+
+- [[Campaign]]
+- [[Warding Route]]
+- [[Warding Chamber]]
+- [[Geomancers Staff|Geomancer's Staff]]

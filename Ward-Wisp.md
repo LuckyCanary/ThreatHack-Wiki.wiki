@@ -1,5 +1,23 @@
 # Ward Wisp
 
-Ward Wisps are mobile ward-network support creatures. They are a recurring part of Era 1's geomantic encounter ecology and are frequently paired with Glyph Scarabs and Ward Constructs in authored Warding content.
+Agile arcane support. Its high lightning resistance and Electrified immunity make direct electrical pressure inefficient compared with other approaches.
 
-Their threat comes less from functioning as generic lightning monsters and more from their role inside ward encounters and support behavior.
+## Base profile
+
+| Property | Value |
+|---|---|
+| Body HP | 20 |
+| Innate Armor | 0 |
+| Physical Evasion | 20% |
+| Movement | Fast (70% movement time) |
+| Elemental profile | Lightning 80% resistance; Electrified immune |
+
+## Strategy notes
+
+ThreatHack creatures are intended to be read in context. Nearby allies, terrain, surfaces, equipment, and room mechanics can matter as much as the creature's raw profile.
+
+## See also
+
+- [[Creatures]]
+- [[Combat]]
+- [[Elements and Surfaces]]

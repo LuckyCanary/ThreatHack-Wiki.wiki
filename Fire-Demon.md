@@ -1,5 +1,23 @@
 # Fire Demon
 
-Fire Demons are fast fire-aligned Era 1 enemies.
+Fire-aligned evasive caster. It ignores fire/Burning pressure but is vulnerable to water.
 
-The current actor definition makes them effectively immune to fire and Burning while giving them a pronounced water weakness. Their magical resistance and evasiveness make them a different problem from heavily armored Ward Constructs.
+## Base profile
+
+| Property | Value |
+|---|---|
+| Body HP | 24 |
+| Innate Armor | 0 |
+| Physical Evasion | 18% |
+| Movement | Fast (80% movement time) |
+| Elemental profile | Fire immune; Water vulnerability; Burning immune |
+
+## Strategy notes
+
+ThreatHack creatures are intended to be read in context. Nearby allies, terrain, surfaces, equipment, and room mechanics can matter as much as the creature's raw profile.
+
+## See also
+
+- [[Creatures]]
+- [[Combat]]
+- [[Elements and Surfaces]]

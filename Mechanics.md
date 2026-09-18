@@ -1,17 +1,33 @@
 # Mechanics
 
-ThreatHack combines turn-based combat, exploration, character progression, identification, faith, environmental systems, and resource management.
+ThreatHack's systems overlap heavily. This page is the central index for rules that apply across multiple items, creatures, rooms, and playstyles.
 
-## Core systems
+## Fighting
 
-- [Combat](Combat)
-- [Progression](Progression)
-- [Exploration](Exploration)
-- [Identification](Identification)
-- [Faith and Altars](Faith-and-Altars)
-- [Fountains](Fountains)
-- [Merchants](Merchants)
-- [Magic](Magic)
-- [Elements and Surfaces](Elements-and-Surfaces)
+- [[Combat]]
+- [[Melee Combat]]
+- [[Ranged Combat]]
+- [[Status Effects]]
+- [[Progression]]
 
-See [Getting Started](Getting-Started) for an introductory overview.
+## Magic and elements
+
+- [[Magic]]
+- [[Spells]]
+- [[Spellbooks and Mastery]]
+- [[Mana]]
+- [[Elements and Surfaces]]
+
+## Exploration and dungeon systems
+
+- [[Exploration]]
+- [[Traps]]
+- [[Identification]]
+- [[Fountains]]
+- [[Merchants]]
+- [[Faith and Altars]]
+- [[Meditation]]
+
+## Companion
+
+- [[Fang]]

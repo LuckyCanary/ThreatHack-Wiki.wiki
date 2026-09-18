@@ -1,38 +1,49 @@
-**[ThreatHack Wiki](Home)**
+**ThreatHack Wiki**
 
-**Getting Started**
-- [Getting Started](Getting-Started)
-- [Controls](Controls)
-- [Campaign](Campaign)
-- [Fang](Fang)
+[[Home]]
 
-**Mechanics**
-- [Mechanics](Mechanics)
-- [Combat](Combat)
-- [Progression](Progression)
-- [Exploration](Exploration)
-- [Identification](Identification)
-- [Faith and Altars](Faith-and-Altars)
-- [Fountains](Fountains)
-- [Merchants](Merchants)
+**Start Here**
+- [[Getting Started]]
+- [[Controls]]
+- [[Campaign]]
+- [[Fang]]
+
+**Combat**
+- [[Combat]]
+- [[Melee Combat]]
+- [[Ranged Combat]]
+- [[Status Effects]]
+- [[Progression]]
 
 **Magic**
-- [Magic](Magic)
-- [Elements and Surfaces](Elements-and-Surfaces)
+- [[Magic]]
+- [[Spells]]
+- [[Spellbooks and Mastery]]
+- [[Spell Evolution]]
+- [[Mana]]
+- [[Elements and Surfaces]]
 
-**Items**
-- [Items](Items)
-- [Weapons](Weapons)
-- [Equipment](Equipment)
-- [Consumables](Consumables)
-- [Food](Food)
+**Dungeon**
+- [[Dungeon]]
+- [[Branches]]
+- [[Exploration]]
+- [[Traps]]
+- [[Warding Chamber]]
 
-**Creatures**
-- [Creatures](Creatures)
-- [Ward Construct](Ward-Construct)
-- [Ward Wisp](Ward-Wisp)
-- [Glyph Scarab](Glyph-Scarab)
-- [Water Nymph](Water-Nymph)
-- [Ruin Delver](Ruin-Delver)
-- [Fire Demon](Fire-Demon)
-- [Geomancer](Geomancer)
+**Reference**
+- [[Creatures]]
+- [[Items]]
+- [[Weapons]]
+- [[Equipment]]
+- [[Consumables]]
+- [[Food]]
+
+**World Systems**
+- [[Faith and Altars]]
+- [[Fountains]]
+- [[Meditation]]
+- [[Merchants]]
+- [[Identification]]
+
+**Bosses**
+- [[Geomancer]]

@@ -1,16 +1,24 @@
-# Weapons and Ranged Gear
+# Weapons
 
-Player-facing weapon definitions currently include:
+Era 1 weapons are designed around distinct roles rather than a simple linear damage ladder.
 
-- Hunting Knife
-- Surveyor's Pick
-- Pilgrim's Hammer
-- Pilgrim's Spear
-- Bow
-- Crossbow
-- Runed Staff
-- Geomancer's Staff
+## Melee and hybrid weapons
 
-A new run begins with the **Hunting Knife**. The Bow and Runed Staff are acquired later.
+- [[Hunting Knife]] — fast, accurate finesse weapon
+- [[Surveyors Pick|Surveyor's Pick]] — two-handed utility weapon that cracks constructs and rubble
+- [[Pilgrims Hammer|Pilgrim's Hammer]] — heavy two-handed Impact weapon
+- [[Pilgrims Spear|Pilgrim's Spear]] — two-handed Reach weapon
+- [[Runed Staff]] — reusable magical weapon and casting implement
+- [[Geomancers Staff|Geomancer's Staff]] — unique Era 1 capstone staff
 
-Bows use Arrows and require space to fire. The Crossbow uses Bolts. The Runed Staff is a reusable magical weapon with its own recharge behavior rather than a normal Mana-cost spell.
+## Ranged weapons
+
+- [[Bow]] — mobile physical ranged weapon using [[Arrow|Arrows]]
+- [[Crossbow]] — heavy precision ranged weapon using [[Bolt|Bolts]]
+
+## Related equipment
+
+- [[Runic Focus]] — off-hand casting focus
+- [[Equipment]] — armor, shields, rings, and other gear
+
+See [[Combat]], [[Melee Combat]], and [[Ranged Combat]] for the rules shared between weapons.

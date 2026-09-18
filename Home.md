@@ -1,35 +1,47 @@
 # ThreatHack Wiki
 
-Welcome to the **ThreatHack Wiki**, a player-facing reference for the current **v0.1.0 public playtest**. ThreatHack is a turn-based roguelike built around dungeon exploration, tactical combat, environmental interactions, magic, equipment, faith, and a canine companion named Fang.
+Welcome to the **ThreatHack Wiki**, a player-facing reference for the current **v0.1.0 public playtest**. ThreatHack is a turn-based roguelike built around exploration, tactical combat, learned magic, environmental interactions, equipment, faith, branching dungeon routes, and a canine companion named Fang.
 
-The current public playtest covers **Era 1**. A normal run descends through the Main Ruins and optional branches, enters the required Warding route, defeats the Geomancer, recovers the Era 1 objective, and concludes at logical **Depth 8**.
+The public playtest covers **Era 1**. A run travels through the Main Ruins and optional branch routes, then enters the required Warding route and culminates in the Geomancer encounter.
 
-## New players
+## New to ThreatHack?
 
-- [Getting Started](Getting-Started)
-- [Controls](Controls)
-- [Campaign](Campaign)
-- [Fang](Fang)
+- [[Getting Started]] — what a new run expects from you
+- [[Controls]] — keyboard and mouse reference
+- [[Campaign]] — structure of the Era 1 playtest
+- [[Fang]] — companion behavior and commands
 
-## Game systems
+## Core systems
 
-- [Mechanics](Mechanics)
-- [Combat](Combat)
-- [Progression](Progression)
-- [Exploration](Exploration)
-- [Magic](Magic)
-- [Elements and Surfaces](Elements-and-Surfaces)
-- [Faith and Altars](Faith-and-Altars)
+| System | What it covers |
+|---|---|
+| [[Combat]] | Melee, ranged attacks, openings, positioning, defense, and combat states |
+| [[Magic]] | Mana, learned spells, preparation, spellbooks, and spell mastery |
+| [[Elements and Surfaces]] | Fire, Water, Lightning, Oil, surfaces, and elemental state changes |
+| [[Exploration]] | Searching, doors, secrets, navigation, and dungeon interaction |
+| [[Progression]] | Character growth and practical/combat efficiencies |
+| [[Faith and Altars]] | Favor, altars, covenants, and religious interactions |
 
-## Reference
+Magic is part of combat, but it has enough rules of its own to warrant a separate reference section. Combat covers the rules shared by fighting styles; Magic covers spellcasting and spell progression; Elements and Surfaces covers the environmental system used by both spells and non-magical effects.
 
-- [Creatures](Creatures)
-- [Items](Items)
-- [Weapons and Ranged Gear](Weapons)
-- [Armor and Equipment](Equipment)
-- [Consumables](Consumables)
-- [Food](Food)
+## Encyclopedia
+
+- [[Creatures]]
+- [[Items]]
+- [[Weapons]]
+- [[Equipment]]
+- [[Consumables]]
+- [[Spells]]
+- [[Status Effects]]
+- [[Traps]]
+- [[Dungeon]]
+
+## Bosses and encounters
+
+- [[Geomancer]]
+- [[Warding Chamber]]
+- [[Warding Route]]
 
 ## Wiki scope
 
-This wiki describes mechanics and content relevant to the current public playtest. Development-only or later-era definitions that remain in the private game source are not automatically treated as playable v0.1.0 content.
+This wiki describes mechanics and content relevant to the current public playtest. Development-only and later-era definitions that remain in the private source are not automatically treated as playable v0.1.0 content.
