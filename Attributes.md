@@ -1,16 +1,22 @@
 # Attributes
 
-ThreatHack uses five core attributes. Equipment can require minimum attribute values, and attributes feed combat, survival, perception, and spellcasting systems.
+ThreatHack uses five core attributes. They influence combat and exploration systems, and some equipment has minimum attribute requirements.
 
-| Attribute | Broad role |
+| Attribute | Main player-facing roles |
 |---|---|
-| **Might** | Physical power, heavy-gear requirements, carrying and force-oriented play |
-| **Precision** | Weapon accuracy and ranged-oriented requirements |
-| **Vitality** | Maximum HP and durability |
+| **Might** | Physical power and requirements for heavier weapons, armor, and shields |
+| **Precision** | Accuracy-oriented play and requirements for precision/ranged equipment |
+| **Vitality** | HP and physical durability |
 | **Perception** | Awareness, searching, and detection |
-| **Will** | Mana and spellcasting-oriented checks |
+| **Will** | Mana/spellcasting support and requirements for some caster-oriented equipment |
 
-Player levels grow combat resources automatically, while periodic attribute choices let the player add +1 Might, Precision, or Will. Vitality and Perception remain important but are not part of that specific manual level-up choice.
+## Equipment gating
+
+Will is not only a magic resource stat. Current equipment includes Will-gated caster gear; Precision and Might also gate specialist equipment. See [[Equipment Requirements]] for the consolidated list.
+
+## Level growth
+
+Leveling provides automatic growth, while some level milestones provide player-directed attribute choices. The exact choice set and automatic growth are described on [[Progression]].
 
 ## See also
 

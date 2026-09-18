@@ -9,7 +9,7 @@ Light, flexible soles resist stumbling and shorten hindering statuses, at the co
 | Slot/type | Boots |
 | Requirements | None |
 | Defense rating | 2 |
-| Stumble reduction | 0.2 |
+| Stumble reduction | 20% |
 | Status duration reduction | 1 |
 
 ## See also

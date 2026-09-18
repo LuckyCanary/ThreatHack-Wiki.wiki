@@ -10,7 +10,7 @@ Successive melee hits kindle Heat, strengthening the next blow.
 | Requirements | Might 2 |
 | Power rating | 5 |
 | Ember Heat Max Rating | 10 |
-| Elemental resistances | {'fire': 0.15} |
+| Elemental resistances | Fire 15% |
 
 ## See also
 

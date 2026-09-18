@@ -8,7 +8,7 @@ The ring answers changes in spellwork with a harmonic pulse.
 |---|---|
 | Slot/type | Ring |
 | Requirements | None |
-| Resonance Mana discount | MANA_SCALE |
+| Resonance casting effect | Reduces Mana cost when its resonance condition is met |
 
 ## See also
 

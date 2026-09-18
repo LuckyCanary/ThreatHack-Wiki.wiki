@@ -8,7 +8,7 @@ Spent arrows seem less eager to break or vanish.
 |---|---|
 | Slot/type | Ring |
 | Requirements | None |
-| Arrow recovery bonus | 0.15 |
+| Arrow recovery bonus | +15 percentage points |
 
 ## See also
 

@@ -1,11 +1,13 @@
 # Wiki Scope
 
-This wiki targets the **current v0.1.0 public Era 1 playtest**. It deliberately distinguishes three kinds of content:
+This wiki describes the **current v0.1.0 Era 1 public playtest**.
 
-1. **Current playable content** — documented normally.
-2. **Defined but not currently distributed/learnable content** — generally omitted, or explicitly labeled when it matters to understanding another current mechanic.
-3. **Later-campaign development content** — omitted from ordinary player reference pages so private future content is not presented as part of the public demo.
+For accuracy, current implementation data and gameplay behavior take precedence over older design documents. Design notes are useful for names, flavor, and intended context, but a design-only mechanic is not presented as live gameplay unless the current build supports it.
 
-The wiki was cross-checked against the current game implementation, content registries, loot/generation tables, player-facing rules, and relevant tests. When older documentation contradicted current behavior, current implementation was used as the source of truth.
+The wiki distinguishes three broad cases:
 
-Notable corrected stale claims include Fang's Guard screening movement and level cap, and the retired learned Levitate family.
+1. **Current public content** — documented normally.
+2. **Implemented but not currently distributed/learnable content** — omitted from ordinary availability lists or explicitly identified when it matters to understanding another system.
+3. **Future/design-only content** — not presented as current gameplay.
+
+Because ThreatHack is under active development, exact values and availability should be updated when the public build changes.

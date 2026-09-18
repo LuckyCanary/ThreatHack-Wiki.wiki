@@ -10,7 +10,7 @@ Your stance feels difficult to disrupt or drive backward.
 | Requirements | None |
 | Defense rating | 10 |
 | Stun duration reduction | 1 |
-| Knockback prevention chance | 0.5 |
+| Knockback prevention chance | 50% |
 
 ## See also
 

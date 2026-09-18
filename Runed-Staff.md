@@ -13,7 +13,7 @@ A two-handed casting implement that strengthens Potency, penetration, and channe
 | Power rating | 5 |
 | Potency rating | 10 |
 | Magic penetration | 10 |
-| Spell failure reduction | 0.05 |
+| Spell failure reduction | 5 percentage points |
 
 ## Combat role
 

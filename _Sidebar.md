@@ -1,10 +1,12 @@
 **ThreatHack Wiki**
 
 [[Home]]
+- [[Reference Index]]
 
 **Getting Started**
 - [[Getting Started]]
 - [[Controls]]
+- [[Mouse Controls]]
 - [[Starting Stats]]
 - [[Campaign]]
 
@@ -27,6 +29,7 @@
 - [[Items]]
 - [[Weapons]]
 - [[Armor]]
+- [[Equipment Requirements]]
 - [[Jewelry]]
 - [[Potions]]
 - [[Scrolls]]

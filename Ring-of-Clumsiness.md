@@ -10,7 +10,7 @@ A current Era 1 item in ThreatHack.
 | Requirements | None |
 | Melee accuracy rating | -100 |
 | Ranged accuracy rating | -100 |
-| Movement stumble chance | 0.1 |
+| Movement stumble chance | 10% |
 
 ## See also
 

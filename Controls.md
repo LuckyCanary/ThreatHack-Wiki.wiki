@@ -27,6 +27,18 @@ ThreatHack supports keyboard and mouse play. The central contextual interaction 
 | `?` or `H` | Controls help |
 | `Esc` | Game menu |
 
+## Mouse controls
+
+ThreatHack supports mouse input alongside the keyboard rather than treating it as a separate control scheme.
+
+- **Hovering** a relevant tile or object can surface its context through the same interaction/context card used by adjacency and standing-on interactions.
+- **Left-click** is used for mouse-directed movement and contextual interaction where a valid target is available.
+- **Mouse wheel** cycles the same contextual selection that `Tab` cycles, so keyboard and mouse expose the same HERE options.
+- **Right-click** is intentionally left free rather than being bound to a conflicting alternate context menu.
+- When different context sources compete for the card, the most recently relevant interaction can replace the previous card; combat context should not permanently block environmental interaction choices.
+
+The goal is that hovering, standing on something, being adjacent to it, and using keyboard navigation all expose the **same underlying interaction model**, rather than separate overlapping popups.
+
 ## HERE interactions
 
 HERE can include picking up items, opening or closing doors and chests, eating a corpse, using a fountain, descending stairs, trading, and other context-sensitive interactions. Cardinal and diagonal adjacency both count.

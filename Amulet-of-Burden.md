@@ -8,7 +8,7 @@ A current Era 1 item in ThreatHack.
 |---|---|
 | Slot/type | Amulet |
 | Requirements | None |
-| Carry capacity multiplier | 0.75 |
+| Carry-capacity multiplier | 75% of normal |
 
 ## See also
 

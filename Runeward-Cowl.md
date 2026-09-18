@@ -10,9 +10,9 @@ Hostile magic deals less damage and struggles to take hold of your thoughts and 
 | Requirements | Will 3 |
 | Defense rating | 5 |
 | Magic resistance | 10 |
-| Elemental resistances | {'fire': 0.1, 'lightning': 0.1} |
+| Elemental resistances | Fire 10%, Lightning 10% |
 | Status duration reduction | 2 |
-| Bind prevention chance | 0.25 |
+| Bind prevention chance | 25% |
 
 ## See also
 

@@ -8,7 +8,7 @@ Excess vitality gathers around you instead of fading away.
 |---|---|
 | Slot/type | Amulet |
 | Requirements | None |
-| Fortitude overheal cap | 3 * HEALTH_SCALE |
+| Fortitude effect | Allows limited overhealing above normal maximum HP |
 
 ## See also
 

@@ -10,8 +10,8 @@ Insulated soles resist Lightning and electrical disruption, though poorly made p
 | Requirements | None |
 | Defense rating | 5 |
 | Hazard Damage Reduction Rating | 300 |
-| Elemental resistances | {'lightning': 0.2} |
-| Status Resistances | {'electrified': 0.25} |
+| Elemental resistances | Lightning 20% |
+| Status resistances | Electrified 25% |
 
 ## Acquisition
 

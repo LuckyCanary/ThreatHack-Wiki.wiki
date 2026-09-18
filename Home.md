@@ -9,6 +9,7 @@ Welcome to the **ThreatHack Wiki**, a player-facing encyclopedia for the current
 - [[Starting Stats]]
 - [[Campaign]]
 - [[Fang]]
+- [[Reference Index]]
 
 ## Core systems
 
@@ -50,3 +51,8 @@ Magic is part of combat, but it remains a separate wiki section because spell kn
 ## Scope and spoilers
 
 The public playtest ends after the Era 1 Warding terminus on logical Depth 8. Later-era definitions present in the private development project are not treated here as current public content. Boss and encounter pages contain explicit spoiler headings where appropriate.
+
+
+## Accuracy and version scope
+
+See [[Wiki Scope]] for how current implementation, unavailable content, and older design material are handled.

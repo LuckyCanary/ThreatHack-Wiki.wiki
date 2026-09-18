@@ -1,18 +1,30 @@
 # Equipment Requirements
 
-Some equipment can be carried but not effectively equipped until its requirements are met. Requirements can use core attributes and, for specialist gear, a combat-efficiency rank.
+Some equipment can be carried even when the player does not meet the requirements to use it effectively. The table below consolidates the requirements recorded on the current item pages so the overview does not drift away from the individual entries.
 
-Examples include:
+| Item | Requirement |
+|---|---|
+| [[Buckler]] | Might 2 |
+| [[Channeler's Wraps]] | Will 2 |
+| [[Crossbow]] | Might 3, Precision 2 |
+| [[Emberforged Gauntlets]] | Might 2 |
+| [[Forged Cuirass]] | Might 3 |
+| [[Hawkeye Gloves]] | Precision 2 |
+| [[Horned Helm]] | Might 3 |
+| [[Hunter's Hood]] | Precision 3 |
+| [[Kite Shield]] | Might 3 |
+| [[Pilgrim's Hammer]] | Might 3, Heavy Familiar |
+| [[Pilgrim's Spear]] | Might 2 |
+| [[Runeward Cowl]] | Will 3 |
+| [[Surveyor's Pick]] | Might 2 |
 
-- [[Surveyor's Pick|Surveyors Pick]] — Might 2
-- [[Pilgrim's Hammer|Pilgrims Hammer]] — Might 3 and Familiar Heavy technique
-- [[Pilgrim's Spear|Pilgrims Spear]] — Might 2
-- [[Crossbow]] — Might 3 and Precision 2
-- [[Forged Cuirass]] — Might 3
-- [[Buckler]] — Might 2
-- [[Kite Shield]] — Might 3
+The Character screen uses the proficiency labels **Unfamiliar, Familiar, Proficient, Expert** where a technique requirement applies.
 
-The Character screen exposes proficiency ranks using **Unfamiliar, Familiar, Proficient, Expert**.
+## Notes
+
+- Attribute requirements are minimums, not bonuses granted by the item.
+- A technique requirement is separate from an attribute requirement.
+- Items with no equip requirement are intentionally omitted from this table.
 
 ## See also
 

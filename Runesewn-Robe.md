@@ -9,7 +9,7 @@ Its stitched runes steady the shape of your spells.
 | Slot/type | Armor |
 | Requirements | None |
 | Defense rating | 5 |
-| Spell failure reduction | 0.05 |
+| Spell failure reduction | 5 percentage points |
 
 ## See also
 
