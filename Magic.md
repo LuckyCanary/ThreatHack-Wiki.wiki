@@ -17,15 +17,15 @@ See [[Spellbooks-and-Mastery|Spellbooks and Mastery]] for progression and [[Spel
 
 | Spell | Base Mana | Role |
 |---|---:|---|
-| [[Spark|Spark]] | 5 | Lightning projectile / Electrified setup |
-| [[Ignite|Ignite]] | 5 | Fire ignition and terrain interaction |
-| [[Confuse|Confuse]] | 10 | Control |
-| [[Water-Jet|Water Jet]] | 7 | Water damage / Waterlogged setup |
-| [[Knock|Knock]] | 10 | Remote unlocking utility |
-| [[Stone-Skin|Stone Skin]] | 15 | Defensive self-buff |
-| [[Cure-Wounds|Cure Wounds]] | 10 | Healing |
-| [[Reveal|Reveal]] | 8 | Concealment detection |
-| [[Dispel|Dispel]] | 10 | Magical protection removal |
+| [Spark](Spark) | 5 | Lightning projectile / Electrified setup |
+| [Ignite](Ignite) | 5 | Fire ignition and terrain interaction |
+| [Confuse](Confuse) | 10 | Control |
+| [Water Jet](Water-Jet) | 7 | Water damage / Waterlogged setup |
+| [Knock](Knock) | 10 | Remote unlocking utility |
+| [Stone Skin](Stone-Skin) | 15 | Defensive self-buff |
+| [Cure Wounds](Cure-Wounds) | 10 | Healing |
+| [Reveal](Reveal) | 8 | Concealment detection |
+| [Dispel](Dispel) | 10 | Magical protection removal |
 
 **Levitate is retired from the active learned player-spell pool in the current build.** Old definitions remain in the codebase, so older documents may still mention it.
 

@@ -4,8 +4,8 @@ Shields occupy the off-hand and enable a visible **Guard** resource. Guard has B
 
 | Shield | Defense | Poise | Guard capacity | Requirement |
 |---|---:|---:|---:|---|
-| [[Buckler|Buckler]] | 5 | 5 | 1 | Might 2 |
-| [[Kite-Shield|Kite Shield]] | 10 | 15 | 3 | Might 3 |
+| [Buckler](Buckler) | 5 | 5 | 1 | Might 2 |
+| [Kite Shield](Kite-Shield) | 10 | 15 | 3 | Might 3 |
 
 [[Ring-of-Steadfast-Guard|Ring of Steadfast Guard]] does not grant Guard by itself; it lets an existing shield Guard tolerate one additional level of sustained pressure.
 

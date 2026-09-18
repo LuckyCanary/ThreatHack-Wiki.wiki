@@ -6,14 +6,14 @@ Traps are hidden hazards discovered through searching or other detection. Reveal
 
 | Trap | Trigger | Minimum tier | Effect class |
 |---|---|---|---|
-| [[Damage-Trap|Damage Trap]] | Step | Simple | Direct damage |
-| [[Stun-Trap|Stun Trap]] | Step | Simple | Stun |
-| [[Crossbow-Trap|Crossbow Trap]] | Step | Advanced | Directional projectile |
-| [[Teleport-Trap|Teleport Trap]] | Step | Advanced | Teleportation |
-| [[Trapdoor|Trapdoor]] | Step | Advanced | Forced floor movement |
-| [[Alarm-Trap|Alarm Trap]] | Step | Simple | Alerts / noise |
-| [[Water-Release-Trap|Water Release Trap]] | Step | Simple | Releases water |
-| [[Oil-Release-Trap|Oil Release Trap]] | Step | Advanced | Releases oil |
+| [Damage Trap](Damage-Trap) | Step | Simple | Direct damage |
+| [Stun Trap](Stun-Trap) | Step | Simple | Stun |
+| [Crossbow Trap](Crossbow-Trap) | Step | Advanced | Directional projectile |
+| [Teleport Trap](Teleport-Trap) | Step | Advanced | Teleportation |
+| [Trapdoor](Trapdoor) | Step | Advanced | Forced floor movement |
+| [Alarm Trap](Alarm-Trap) | Step | Simple | Alerts / noise |
+| [Water Release Trap](Water-Release-Trap) | Step | Simple | Releases water |
+| [Oil Release Trap](Oil-Release-Trap) | Step | Advanced | Releases oil |
 | Trapped chest | Open | Simple | Damage payload |
 
 Alarm, water-release, and oil-release traps are wall-mounted mechanisms whose gameplay trigger remains on the adjacent floor tile.

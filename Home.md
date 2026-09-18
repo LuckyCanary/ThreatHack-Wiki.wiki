@@ -15,13 +15,13 @@ Welcome to the **ThreatHack Wiki**, a player-facing encyclopedia for the current
 
 | System | Reference |
 |---|---|
-| Fighting | [[Combat|Combat]], [[Melee-Combat|Melee Combat]], [[Ranged-Combat|Ranged Combat]], [[Shields-and-Guard|Shields and Guard]] |
-| Magic | [[Magic|Magic]], [[Spells|Spells]], [[Spellbooks-and-Mastery|Spellbooks and Mastery]], [[Spell-Evolution|Spell Evolution]] |
-| Environment | [[Elements-and-Surfaces|Elements and Surfaces]], [[Status-Effects|Status Effects]], [[Traps|Traps]] |
-| Character | [[Attributes|Attributes]], [[Progression|Progression]], [[Hunger|Hunger]] |
-| Exploration | [[Exploration|Exploration]], [[Searching|Searching]], [[Doors-and-Locks|Doors and Locks]], [[Noise|Noise]] |
-| Items | [[Items|Items]], [[Equipment|Equipment]], [[Consumables|Consumables]], [[Identification|Identification]] |
-| Faith | [[Faith-and-Altars|Faith and Altars]], [[Favor|Favor]], [[Red-Hunt|Red Hunt]], [[Veiled-Path|Veiled Path]] |
+| Fighting | [Combat](Combat), [Melee Combat](Melee-Combat), [Ranged Combat](Ranged-Combat), [Shields and Guard](Shields-and-Guard) |
+| Magic | [Magic](Magic), [Spells](Spells), [Spellbooks and Mastery](Spellbooks-and-Mastery), [Spell Evolution](Spell-Evolution) |
+| Environment | [Elements and Surfaces](Elements-and-Surfaces), [Status Effects](Status-Effects), [Traps](Traps) |
+| Character | [Attributes](Attributes), [Progression](Progression), [Hunger](Hunger) |
+| Exploration | [Exploration](Exploration), [Searching](Searching), [Doors and Locks](Doors-and-Locks), [Noise](Noise) |
+| Items | [Items](Items), [Equipment](Equipment), [Consumables](Consumables), [Identification](Identification) |
+| Faith | [Faith and Altars](Faith-and-Altars), [Favor](Favor), [Red Hunt](Red-Hunt), [Veiled Path](Veiled-Path) |
 
 Magic is part of combat, but it remains a separate wiki section because spell knowledge, Mana, preparation, mastery, evolution, and magical targeting form a substantial subsystem of their own.
 
