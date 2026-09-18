@@ -12,7 +12,7 @@ The [[Crossbow]] is a heavier precision weapon with strong power, accuracy, pene
 
 ## Ammunition
 
-Only compatible readied ammunition can fire. Bows use [[Arrow|Arrows]] and crossbows use [[Bolt|Bolts]]. Depleting or removing the active stack clears the ammunition slot rather than silently switching to another carried stack.
+Only compatible readied ammunition can fire. Bows use [[Arrows|Arrow]] and crossbows use [[Bolts|Bolt]]. Depleting or removing the active stack clears the ammunition slot rather than silently switching to another carried stack.
 
 ## Aim
 

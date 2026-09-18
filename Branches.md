@@ -4,7 +4,7 @@ Era 1 uses a Main Ruins spine plus optional branch routes and a required final W
 
 ## Survey route
 
-[[Survey Branch]] emphasizes navigation, puzzle stations, mapping/lockpick rewards, and a capstone [[Pathfinders Boots|Pathfinder's Boots]] reward after completing all required Survey stations.
+[[Survey Branch]] emphasizes navigation, puzzle stations, mapping/lockpick rewards, and a capstone [[Pathfinder's Boots|Pathfinders Boots]] reward after completing all required Survey stations.
 
 ## Pilgrim route
 

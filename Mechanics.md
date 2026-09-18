@@ -44,7 +44,7 @@ This is the main index for ThreatHack's player-facing rules.
 - [[Inventory]]
 - [[Items]]
 - [[Identification]]
-- [[Blessed Uncursed Cursed|Blessed, Uncursed, and Cursed]]
+- [[Blessed, Uncursed, and Cursed|Blessed Uncursed Cursed]]
 - [[Merchants]]
 
 ## Faith and companion systems

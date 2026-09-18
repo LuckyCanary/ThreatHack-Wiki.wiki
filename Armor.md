@@ -5,27 +5,27 @@ Armor includes body armor, helmets, gloves, boots/greaves, and shields. Differen
 ## Body armor
 
 - [[Padded Tunic]]
-- [[Rangers Jerkin|Ranger's Jerkin]]
+- [[Ranger's Jerkin|Rangers Jerkin]]
 - [[Runesewn Robe]]
 - [[Forged Cuirass]]
 
 ## Helmets
 
 - [[Horned Helm]]
-- [[Hunters Hood|Hunter's Hood]]
+- [[Hunter's Hood|Hunters Hood]]
 - [[Runeward Cowl]]
 
 ## Gloves
 
 - [[Emberforged Gauntlets]]
 - [[Hawkeye Gloves]]
-- [[Channelers Wraps|Channeler's Wraps]]
+- [[Channeler's Wraps|Channelers Wraps]]
 
 ## Boots and greaves
 
 - [[Silentstep Boots]]
 - [[Fleet Boots]]
-- [[Pathfinders Boots|Pathfinder's Boots]]
+- [[Pathfinder's Boots|Pathfinders Boots]]
 - [[Ironroot Greaves]]
 
 ## Shields
@@ -37,4 +37,4 @@ Armor includes body armor, helmets, gloves, boots/greaves, and shields. Differen
 ## See also
 
 - [[Equipment]]
-- [[Blessed Uncursed Cursed|Blessed, Uncursed, and Cursed]]
+- [[Blessed, Uncursed, and Cursed|Blessed Uncursed Cursed]]

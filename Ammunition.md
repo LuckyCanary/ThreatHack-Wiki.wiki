@@ -2,8 +2,8 @@
 
 Physical ranged weapons require compatible readied ammunition.
 
-- [[Arrow|Arrows]] — Bow ammunition; base projectile damage 5, maximum range 5.
-- [[Bolt|Bolts]] — Crossbow ammunition; base projectile damage 5, maximum range 5.
+- [[Arrows|Arrow]] — Bow ammunition; base projectile damage 5, maximum range 5.
+- [[Bolts|Bolt]] — Crossbow ammunition; base projectile damage 5, maximum range 5.
 
 Depleting or removing the active ammunition stack clears the ammunition slot rather than silently switching to another carried stack.
 

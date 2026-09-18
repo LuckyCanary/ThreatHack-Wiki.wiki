@@ -5,16 +5,16 @@ Era 1 weapons are designed around distinct tactical roles rather than a simple l
 ## Melee and hybrid weapons
 
 - [[Hunting Knife]] — fast, accurate finesse weapon
-- [[Surveyors Pick|Surveyor's Pick]] — two-handed utility weapon that cracks construct defenses
-- [[Pilgrims Hammer|Pilgrim's Hammer]] — heavy two-handed Impact weapon
-- [[Pilgrims Spear|Pilgrim's Spear]] — Reach weapon
+- [[Surveyor's Pick|Surveyors Pick]] — two-handed utility weapon that cracks construct defenses
+- [[Pilgrim's Hammer|Pilgrims Hammer]] — heavy two-handed Impact weapon
+- [[Pilgrim's Spear|Pilgrims Spear]] — Reach weapon
 - [[Runed Staff]] — reusable magical weapon and casting implement
-- [[Geomancers Staff|Geomancer's Staff]] — unique Era 1 capstone staff
+- [[Geomancer's Staff|Geomancers Staff]] — unique Era 1 capstone staff
 
 ## Ranged weapons
 
-- [[Bow]] — mobile physical ranged weapon using [[Arrow|Arrows]]
-- [[Crossbow]] — heavy precision ranged weapon using [[Bolt|Bolts]]
+- [[Bow]] — mobile physical ranged weapon using [[Arrows|Arrow]]
+- [[Crossbow]] — heavy precision ranged weapon using [[Bolts|Bolt]]
 
 The source defines additional deferred gear that is not part of the current public distribution; this wiki does not list it as obtainable Era 1 equipment.
 

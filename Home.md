@@ -45,7 +45,7 @@ Magic is part of combat, but it remains a separate wiki section because spell kn
 - [[Warding Route]]
 - [[Warding Chamber]]
 - [[Geomancer]]
-- [[Geomancers Staff|Geomancer's Staff]]
+- [[Geomancer's Staff|Geomancers Staff]]
 
 ## Scope and spoilers
 

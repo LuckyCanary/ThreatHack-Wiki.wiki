@@ -9,7 +9,7 @@ ThreatHack's current Era 1 item system includes equipment, ammunition, food, uni
 - [[Shields and Guard]]
 - [[Jewelry]]
 - [[Equipment Requirements]]
-- [[Blessed Uncursed Cursed|Blessed, Uncursed, and Cursed]]
+- [[Blessed, Uncursed, and Cursed|Blessed Uncursed Cursed]]
 
 ## Consumables and resources
 
@@ -28,6 +28,6 @@ ThreatHack's current Era 1 item system includes equipment, ammunition, food, uni
 
 ## Unique and encounter items
 
-- [[Geomancers Staff|Geomancer's Staff]]
+- [[Geomancer's Staff|Geomancers Staff]]
 - [[Charged Ward Core]]
 - [[Cracked Ward Core]]

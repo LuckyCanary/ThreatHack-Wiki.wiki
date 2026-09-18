@@ -4,9 +4,9 @@ Some equipment can be carried but not effectively equipped until its requirement
 
 Examples include:
 
-- [[Surveyors Pick|Surveyor's Pick]] — Might 2
-- [[Pilgrims Hammer|Pilgrim's Hammer]] — Might 3 and Familiar Heavy technique
-- [[Pilgrims Spear|Pilgrim's Spear]] — Might 2
+- [[Surveyor's Pick|Surveyors Pick]] — Might 2
+- [[Pilgrim's Hammer|Pilgrims Hammer]] — Might 3 and Familiar Heavy technique
+- [[Pilgrim's Spear|Pilgrims Spear]] — Might 2
 - [[Crossbow]] — Might 3 and Precision 2
 - [[Forged Cuirass]] — Might 3
 - [[Buckler]] — Might 2

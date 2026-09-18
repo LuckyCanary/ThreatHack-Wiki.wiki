@@ -6,7 +6,7 @@ The Survey route is an optional Era 1 branch built around navigation and authore
 
 Each Survey node contains a station puzzle that seals the forward stair until solved. Completing a station adds a reward to the authored chest beside that stair: alternating stations award a [[Lockpick]] or [[Mapping Scroll]].
 
-Completing every required Survey station unlocks the branch capstone reward: [[Pathfinders Boots|Pathfinder's Boots]].
+Completing every required Survey station unlocks the branch capstone reward: [[Pathfinder's Boots|Pathfinders Boots]].
 
 ## Encounter identity
 

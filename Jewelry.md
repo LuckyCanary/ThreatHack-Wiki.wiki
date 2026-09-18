@@ -28,4 +28,4 @@ Magical jewelry follows effect-first BUC scaling: blessing strengthens its defin
 
 - [[Equipment]]
 - [[Identification]]
-- [[Blessed Uncursed Cursed|Blessed, Uncursed, and Cursed]]
+- [[Blessed, Uncursed, and Cursed|Blessed Uncursed Cursed]]

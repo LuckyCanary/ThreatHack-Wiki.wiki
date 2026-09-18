@@ -12,11 +12,11 @@ Physical openings can make follow-up attacks more reliable or more damaging. **E
 
 ## Crowding and reach
 
-Some weapons care about distance. The [[Pilgrims Spear|Pilgrim's Spear]] has Reach and is intended to control approach, while losing accuracy when enemies crowd inside its ideal range.
+Some weapons care about distance. The [[Pilgrim's Spear|Pilgrims Spear]] has Reach and is intended to control approach, while losing accuracy when enemies crowd inside its ideal range.
 
 ## Heavy attacks
 
-Heavy weapons emphasize Impact and penetration. The [[Pilgrims Hammer|Pilgrim's Hammer]] can leave an opening after a missed swing, making commitment part of its identity.
+Heavy weapons emphasize Impact and penetration. The [[Pilgrim's Hammer|Pilgrims Hammer]] can leave an opening after a missed swing, making commitment part of its identity.
 
 ## See also
 
