@@ -1,35 +1,24 @@
 # Elements and Surfaces
 
-ThreatHack's elemental system is shared by spells, creatures, ammunition, hazards, and terrain. It is therefore documented separately from both [[Combat|Combat]] and [[Magic|Magic]].
+ThreatHack's elemental system is shared by spells, creatures, ammunition, hazards, equipment, and terrain. It is therefore documented separately from both [[Combat|Combat]] and [[Magic|Magic]].
 
-## Core elements
+## Core elements and states
 
-- [[Fire|Fire]]
-- [[Water|Water]]
-- [[Lightning|Lightning]]
-- [[Oil|Oil]]
+- [[Fire|Fire]] / [[Burning|Burning]]
+- [[Water|Water]] / [[Waterlogged|Waterlogged]]
+- [[Lightning|Lightning]] / [[Electrified|Electrified]]
+- [[Oil|Oil]] / [[Oiled|Oiled]]
 
-## Core actor states
+## State transformations
 
-- [[Burning|Burning]]
-- [[Waterlogged|Waterlogged]]
-- [[Oiled|Oiled]]
-- [[Electrified|Electrified]]
+Waterlogged immediately extinguishes Burning. If water meets an Oiled actor, the oil is washed off and that interaction does **not** immediately replace it with Waterlogged. Fire aimed at a Waterlogged actor consumes Waterlogged instead of applying Burning. Igniting an Oiled actor consumes Oiled and doubles the base Burning duration.
 
-## Important interactions
+Oil cannot coat an actor while Waterlogged.
 
-| Interaction | Result |
-|---|---|
-| Fire + Oil | Ignites oil and can create burning ground |
-| Water + Oil | Water washes oil away |
-| Water + Burning | Water can extinguish Burning |
-| Lightning + Waterlogged target | Waterlogged increases electrical vulnerability |
-| Oiled + ignition | The resulting Burning lasts longer |
+## Ground surfaces
 
-Water and oil can exist as ground surfaces. Fire can propagate through connected oil into temporary burning surfaces. The same elemental resolver is used across different delivery systems, so the environment matters even when an effect did not originate from a learned spell.
+Water can extinguish ground fire and wash away oil patches. Oil does not overwrite existing water or fire. Connected oil can ignite as a pool, and adjacent active fire can spread into connected oil on a surface update. Fire striking water dries/removes the affected water tile with a steam response.
 
-## See also
+Newly ignited oil can rarely produce a [[Fire-Demon|Fire Demon]], making the environment a potential creature source rather than only a damage surface.
 
-- [[Combat|Combat]]
-- [[Magic|Magic]]
-- [[Status-Effects|Status Effects]]
+For exact damage modifiers, see [[Elemental-Resistance|Elemental Resistance]]. For the larger cross-system table, see [[Elemental-Interaction-Matrix|Elemental Interaction Matrix]].

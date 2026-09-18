@@ -1,6 +1,6 @@
 # Items
 
-ThreatHack's current Era 1 item system includes equipment, ammunition, food, unidentified consumables, spellbooks, tools, currency, and a small number of unique/artifact rewards.
+ThreatHack's current Era 1 item system includes equipment, ammunition, food, unidentified consumables, spellbooks, tools, currency, and unique/progression rewards.
 
 ## Equipment
 
@@ -20,14 +20,15 @@ ThreatHack's current Era 1 item system includes equipment, ammunition, food, uni
 - [[Ammunition|Ammunition]]
 - [[Tools|Tools]]
 
-## Core item rules
+## Cross-system item reference
 
-- [[Inventory|Inventory]]
-- [[Identification|Identification]]
-- [[Merchants|Merchants]]
+[[Item-Interaction-Matrix|Item Interaction Matrix]] summarizes which current items participate in elemental, terrain, transform, religion, trap, AI-use, and progression systems.
 
-## Unique and encounter items
+## Unique and progression items
 
 - [[Geomancers-Staff|Geomancer's Staff]]
+- [[Anchor-Sigil|Anchor Sigil]]
 - [[Charged-Ward-Core|Charged Ward Core]]
 - [[Cracked-Ward-Core|Cracked Ward Core]]
+
+Definitions belonging only to later campaign/deferred content are not mixed into the ordinary Era 1 acquisition lists.

@@ -55,3 +55,7 @@ This is the main index for ThreatHack's player-facing rules.
 - [[Red-Hunt|Red Hunt]]
 - [[Veiled-Path|Veiled Path]]
 - [[Meditation|Meditation]]
+
+## Related reference
+
+See [[Interaction-Matrix|Interaction Matrix]].

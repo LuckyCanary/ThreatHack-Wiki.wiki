@@ -1,32 +1,37 @@
 # Combat
 
-Combat is turn-based and uses the same world scheduler for the player, Fang, and enemies. Positioning, weapon type, openings, armor, evasion, elemental state, terrain, hunger, and status effects can all change a fight.
+Combat is turn-based and uses the same scheduler for the player, Fang, and enemies. Positioning, action speed, weapon type, proficiency, openings, Guard, armor, evasion, elemental state, terrain, hunger, and temporary effects can all matter.
 
-Magic is a combat style, but its resource and progression rules are documented separately in [[Magic|Magic]]. Environmental damage and elemental states are covered in [[Elements-and-Surfaces|Elements and Surfaces]].
+Magic is a combat style, but its resource and progression rules are documented separately in [[Magic|Magic]].
 
-## Major combat styles
+## Combat styles
 
-- [[Melee-Combat|Melee Combat]] — close-range weapon attacks and weapon-specific traits
-- [[Ranged-Combat|Ranged Combat]] — bows, crossbows, ammunition, Aim, and projectile rules
-- [[Magic|Magic]] — learned spells, Mana, preparation, mastery, and casting
-- [[Runed-Staff|Runed Staff]] — a reusable magical weapon that is not an ordinary learned spell
+- [[Melee-Combat|Melee Combat]]
+- [[Ranged-Combat|Ranged Combat]]
+- [[Magic|Magic]]
+- [[Throwing|Throwing]]
 
-## Physical openings and combat states
+## Threat and movement reactions
 
-ThreatHack uses visible combat states rather than a hidden universal combo meter. Examples include **Exposed**, **Armor Fractured**, **Pinned**, **Stunned**, **Guarding**, and **Aiming**. See [[Status-Effects|Status Effects]] for the full player-facing reference.
+Ordinary melee threatens adjacent tiles. Reach weapons can threaten straight or diagonal locations two tiles away when the gap is usable. Leaving a hostile's threat with ordinary movement can provoke one disengagement reaction; entering a Reach weapon's outer threat can provoke a Reach intercept. [[Withdraw|Withdraw]] suppresses disengagement reactions at a time cost, but not Reach entry reactions.
 
-## Projectiles
+## Openings
 
-Projectile attacks resolve when the projectile reaches its committed world tile. Hit/miss, damage, recovery, breakage, and messages resolve on arrival rather than at launch.
+- **Exposed** disables Guard and physical Evasion. The next damaging physical hit consumes the opening and deals **1.5×** damage.
+- **Armor Fractured** reduces physical mitigation by **15 Armor rating** and normally lasts 3 turns.
+- A Guard break creates a short Exposed opening.
 
-## Positioning
+## Guard
 
-Distance and adjacency matter. Bows cannot be fired while a hostile is adjacent, spears are designed to control approach rather than crowded fighting, and several magical/ranged attacks also require room to channel or aim.
+Guard is deterministic capacity, not a random full-block roll. A stable Guard intercepts connected melee pressure while capacity remains. Ordinary pressure spends 1 capacity; attacks with at least 20 authored Impact spend 2. Repeated pressure delays recovery, while a pressure-free coarse world turn lets Guard recover 1 capacity. See [[Shields-and-Guard|Shields and Guard]].
 
-## Related systems
+## Technique training
 
-- [[Weapons|Weapons]]
-- [[Equipment|Equipment]]
+Weapon families and spellcasting improve through meaningful use. See [[Combat-Proficiency|Combat Proficiency]].
+
+## See also
+
+- [[Combat-Interaction-Matrix|Combat Interaction Matrix]]
 - [[Status-Effects|Status Effects]]
 - [[Elements-and-Surfaces|Elements and Surfaces]]
-- [[Progression|Progression]]
+- [[Equipment|Equipment]]

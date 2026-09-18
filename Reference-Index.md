@@ -1,72 +1,22 @@
 # Reference Index
 
-This page provides quick routes into the detailed reference material.
+## Controls and interface
+[[Controls|Controls]] · [[Mouse-Controls|Mouse Controls]] · [[HERE-Interactions|HERE Interactions]] · [[Waiting|Waiting]] · [[Minimap|Minimap]]
 
-## Character and progression
+## Combat and progression
+[[Combat|Combat]] · [[Melee-Combat|Melee Combat]] · [[Ranged-Combat|Ranged Combat]] · [[Withdraw|Withdraw]] · [[Shields-and-Guard|Shields and Guard]] · [[Combat-Proficiency|Combat Proficiency]] · [[Practical-Skills|Practical Skills]] · [[Action-Timing|Action Timing]]
 
-- [[Attributes|Attributes]]
-- [[Starting-Stats|Starting Stats]]
-- [[Progression|Progression]]
-- [[Hunger|Hunger]]
-- [[Fang|Fang]]
-
-## Combat
-
-- [[Combat|Combat]]
-- [[Melee-Combat|Melee Combat]]
-- [[Ranged-Combat|Ranged Combat]]
-- [[Throwing|Throwing]]
-- [[Shields-and-Guard|Shields and Guard]]
-- [[Friendly-Fire|Friendly Fire]]
-- [[Status-Effects|Status Effects]]
-
-## Equipment and items
-
-- [[Items|Items]]
-- [[Equipment|Equipment]]
-- [[Equipment-Requirements|Equipment Requirements]]
-- [[Weapons|Weapons]]
-- [[Armor|Armor]]
-- [[Jewelry|Jewelry]]
-- [[Ammunition|Ammunition]]
-- [[Tools|Tools]]
-- [[Consumables|Consumables]]
-- [[Potions|Potions]]
-- [[Scrolls|Scrolls]]
-- [[Spellbooks|Spellbooks]]
-- [[Food|Food]]
+## Character and companion
+[[Attributes|Attributes]] · [[Perception|Perception]] · [[Progression|Progression]] · [[Hunger|Hunger]] · [[Fang|Fang]] · [[Fang-Commands|Fang Commands]]
 
 ## Magic and environment
+[[Magic|Magic]] · [[Spells|Spells]] · [[Spellbooks|Spellbooks]] · [[Spell-Evolution|Spell Evolution]] · [[Elements-and-Surfaces|Elements and Surfaces]] · [[Elemental-Resistance|Elemental Resistance]] · [[Status-Effects|Status Effects]]
 
-- [[Magic|Magic]]
-- [[Spells|Spells]]
-- [[Mana|Mana]]
-- [[Spellbooks-and-Mastery|Spellbooks and Mastery]]
-- [[Spell-Evolution|Spell Evolution]]
-- [[Elements-and-Surfaces|Elements and Surfaces]]
+## Items
+[[Items|Items]] · [[Weapons|Weapons]] · [[Armor|Armor]] · [[Jewelry|Jewelry]] · [[Potions|Potions]] · [[Scrolls|Scrolls]] · [[Food|Food]] · [[Tools|Tools]] · [[Equipment-Requirements|Equipment Requirements]] · [[Loot-and-Availability|Loot and Availability]]
 
-## Exploration and world
+## Dungeon
+[[Dungeon|Dungeon]] · [[Branches|Branches]] · [[Exploration|Exploration]] · [[Searching|Searching]] · [[Secret-Doors|Secret Doors]] · [[Doors-and-Locks|Doors and Locks]] · [[Traps|Traps]] · [[Creatures|Creatures]] · [[Creature-Stats|Creature Stats]]
 
-- [[Controls|Controls]]
-- [[Mouse-Controls|Mouse Controls]]
-- [[Exploration|Exploration]]
-- [[Searching|Searching]]
-- [[Doors-and-Locks|Doors and Locks]]
-- [[Noise|Noise]]
-- [[Traps|Traps]]
-- [[Fountains|Fountains]]
-- [[Camping|Camping]]
-- [[Dungeon|Dungeon]]
-- [[Branches|Branches]]
-- [[Creatures|Creatures]]
-- [[NPCs|NPCs]]
-
-## Faith and Era 1 progression
-
-- [[Faith-and-Altars|Faith and Altars]]
-- [[Favor|Favor]]
-- [[Red-Hunt|Red Hunt]]
-- [[Veiled-Path|Veiled Path]]
-- [[Warding-Route|Warding Route]]
-- [[Warding-Chamber|Warding Chamber]]
-- [[Geomancer|Geomancer]]
+## Cross-system interaction matrices
+[[Interaction-Matrix|Interaction Matrix]] · [[Elemental-Interaction-Matrix|Elemental]] · [[Combat-Interaction-Matrix|Combat]] · [[Item-Interaction-Matrix|Items]] · [[Creature-Interaction-Matrix|Creatures]] · [[Fang-Interaction-Matrix|Fang]] · [[Dungeon-Interaction-Matrix|Dungeon]]

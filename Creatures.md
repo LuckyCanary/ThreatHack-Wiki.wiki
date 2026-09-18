@@ -18,3 +18,7 @@ The current Era 1 public-playtest ecology includes ordinary dungeon rivals, elem
 Creature effectiveness depends on more than HP. Armor, evasion, resistances, immunities, movement timing, AI role, equipment, and environmental interactions all matter.
 
 See [[Elements-and-Surfaces|Elements and Surfaces]], [[Status-Effects|Status Effects]], and [[Combat|Combat]] for shared mechanics.
+
+## Related reference
+
+See [[Creature-Interaction-Matrix|Creature Interaction Matrix]].

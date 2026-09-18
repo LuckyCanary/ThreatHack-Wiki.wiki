@@ -1,17 +1,15 @@
 # Knock
 
-Unlocks supported visible ordinary locks at range, with maximum range 5. It is not a substitute for discovering secret doors.
-
-## Base spell
+Knock is an active Tier-0 learned utility spell that performs an unlock interaction on a valid target tile.
 
 | Property | Value |
 |---|---|
 | Mana | 10 |
-| Targeting | Tile |
-| Effect | Utility |
+| Learning requirement | Will 1 |
+| Earliest ordinary access | Floor 3 |
+| Maximum range | 5 |
+| Target | Tile |
 
-## See also
+Undiscovered secret doors are not valid ordinary Knock targets because they remain wall architecture until revealed.
 
-- [[Spells|Spells]]
-- [[Magic|Magic]]
-- [[Exploration|Exploration]]
+See [[Doors-and-Locks|Doors and Locks]] and [[Secret-Doors|Secret Doors]].

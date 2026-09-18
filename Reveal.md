@@ -1,17 +1,13 @@
 # Reveal
 
-Applies a Reveal effect for a base duration of 10 turns, allowing concealed creatures to be seen normally.
-
-## Base spell
+Reveal is an active Tier-0 self-buff that exposes concealed creatures to normal sight.
 
 | Property | Value |
 |---|---|
 | Mana | 8 |
-| Targeting | Self |
-| Effect | Detection |
+| Learning requirement | Will 1 |
+| Earliest ordinary access | Floor 3 |
+| Target | Self |
+| Duration | 10 |
 
-## See also
-
-- [[Spells|Spells]]
-- [[Magic|Magic]]
-- [[Exploration|Exploration]]
+See [[Magic|Magic]] and [[Perception|Perception]].

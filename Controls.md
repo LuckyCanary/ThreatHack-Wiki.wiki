@@ -1,12 +1,13 @@
 # Controls
 
-ThreatHack supports keyboard and mouse play. The central contextual interaction is **HERE**: nearby actions are collected into one list, `Tab` cycles them, and `Space` performs the selected action.
+ThreatHack supports keyboard and mouse play. The central contextual interaction is **HERE**: nearby actions are collected into one contextual selection, `Tab` cycles them, and `Space` performs the selected action.
 
-| Key | Action |
+| Input | Action |
 |---|---|
 | `Q W E / A D / Z S C` | Eight-direction movement/attack |
 | Arrow keys / Numpad | Move or attack |
 | `Shift` + direction | Face without moving |
+| `Ctrl` + direction | [Withdraw](Withdraw) one tile |
 | `.` / Numpad `5` | Wait one turn |
 | `Space` | Use selected HERE action |
 | `Tab` | Cycle HERE actions |
@@ -27,20 +28,18 @@ ThreatHack supports keyboard and mouse play. The central contextual interaction 
 | `?` or `H` | Controls help |
 | `Esc` | Game menu |
 
-## Mouse controls
+## Mouse
 
-ThreatHack supports mouse input alongside the keyboard rather than treating it as a separate control scheme.
+- Hovering a relevant map tile updates inspection/context information.
+- Left-click handles map movement or the applicable contextual action.
+- `Ctrl` + left-click on a valid adjacent movement tile uses [[Withdraw|Withdraw]].
+- The mouse wheel over an actionable nearby tile cycles that tile's context action, paralleling `Tab`.
+- Right-click on the world map is deliberately reserved/unbound.
+- Right-click is still used as **cancel/back** in menus and targeting, and right-clicking the HUD **Wait** control opens the [[Waiting|multi-turn Wait]] menu.
+- HUD quick-swap and prepared-spell controls are clickable.
 
-- **Hovering** a relevant tile or object can surface its context through the same interaction/context card used by adjacency and standing-on interactions.
-- **Left-click** is used for mouse-directed movement and contextual interaction where a valid target is available.
-- **Mouse wheel** cycles the same contextual selection that `Tab` cycles, so keyboard and mouse expose the same HERE options.
-- **Right-click** is intentionally left free rather than being bound to a conflicting alternate context menu.
-- When different context sources compete for the card, the most recently relevant interaction can replace the previous card; combat context should not permanently block environmental interaction choices.
+## HERE
 
-The goal is that hovering, standing on something, being adjacent to it, and using keyboard navigation all expose the **same underlying interaction model**, rather than separate overlapping popups.
+HERE includes interactions from underfoot and nearby cardinal/diagonal tiles. Facing helps choose the initial target when several nearby locations compete, but it does not replace the underlying context list. See [[HERE-Interactions|HERE Interactions]].
 
-## HERE interactions
-
-HERE can include picking up items, opening or closing doors and chests, eating a corpse, using a fountain, descending stairs, trading, and other context-sensitive interactions. Cardinal and diagonal adjacency both count.
-
-The **public playtest does not expose the developer debug menu**, even though development builds contain one.
+The public playtest does not expose the developer debug menu.

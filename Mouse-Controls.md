@@ -1,25 +1,26 @@
 # Mouse Controls
 
-Mouse play uses the same contextual interaction system as keyboard play.
+Mouse play shares the same world actions and [[HERE-Interactions|HERE/context system]] as keyboard play.
 
-## Context and hovering
+## World map
 
-Hovering a relevant tile or object can display its available context through the normal interaction/context card. Hover context is not meant to create a second competing popup system.
+- **Hover:** updates inspection and contextual information for the hovered location.
+- **Left-click:** issues an appropriate map movement or interaction command.
+- **Ctrl + left-click:** when aimed at a valid adjacent movement tile, performs [[Withdraw|Withdraw]].
+- **Mouse wheel:** when used over an actionable nearby tile, cycles that tile's available contextual action.
+- **Right-click:** intentionally has no ordinary world-map action assigned.
 
-## Movement and interaction
+## Menus and HUD
 
-- **Left-click** supports mouse-directed movement and context-sensitive interaction when appropriate.
-- **Mouse wheel** cycles the current contextual/HERE option, equivalent to pressing `Tab`.
-- **Right-click** is intentionally unassigned so it remains available for future or user-facing bindings rather than opening a competing context menu.
+Right-click is not globally unused. It functions as cancel/back in applicable menus or targeting handlers. On the HUD, right-clicking **Wait** opens the [[Waiting|multi-turn Wait]] menu. Tactical quick-swap and prepared-spell HUD slots can also be clicked.
 
-Because the interaction card is shared, mouse hover, adjacency, standing on an object, and keyboard selection should agree about what can currently be acted upon.
+## Context priority
 
-## Combat context
-
-Combat information can appear in the context card, but it should not permanently obscure a newer environmental interaction such as a door or other usable object. The current interaction context is allowed to take precedence when it becomes the more recent relevant context.
+Hovering, standing on something, adjacency, and keyboard selection feed the same context-card model rather than separate competing interaction popups. A newly relevant interaction can replace older combat/context information so combat does not permanently hide usable environmental actions.
 
 ## See also
 
 - [[Controls|Controls]]
-- [[Exploration|Exploration]]
-- [[Combat|Combat]]
+- [[HERE-Interactions|HERE Interactions]]
+- [[Withdraw|Withdraw]]
+- [[Waiting|Waiting]]

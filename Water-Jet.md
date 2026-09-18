@@ -1,17 +1,18 @@
 # Water Jet
 
-Applies [[Waterlogged|Waterlogged]] and has maximum range 5. Water Jet is a root family with displacement and area evolutions.
-
-## Base spell
+Water Jet is an active Tier-0 learned Water spell.
 
 | Property | Value |
 |---|---|
 | Mana | 7 |
-| Targeting | Actor |
-| Effect | 8 water |
+| Learning requirement | Will 1 |
+| Earliest ordinary access | Floor 2 |
+| Target | Actor |
+| Maximum range | 5 |
+| Base damage | 8 Water |
+| Base Potency rating | 5 |
+| Status | Waterlogged |
 
-## See also
+At mastery 3 it can add Backwash or Deluge; those paths later become Riptide or Greater Deluge.
 
-- [[Spells|Spells]]
-- [[Magic|Magic]]
-- [[Water|Water]]
+See [[Waterlogged|Waterlogged]] and [[Spell-Evolution|Spell Evolution]].

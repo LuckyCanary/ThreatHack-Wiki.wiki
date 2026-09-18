@@ -1,43 +1,25 @@
 # Magic
 
-Magic is one of ThreatHack's primary combat and utility systems. It is documented separately from [[Combat|Combat]] because learned spells have their own resource, preparation, mastery, targeting, and evolution rules.
+Magic is one of ThreatHack's combat styles, but it has enough independent rules to be a separate reference section: Mana, permanent spell knowledge, prepared families, learning requirements, proficiency, mastery, evolutions, targeting, and elemental interactions.
 
-## How learned magic works
+## Learning and preparation
 
-1. A spellbook can permanently teach a root spell family.
-2. Known spells are permanent knowledge.
-3. A limited subset is **prepared** for immediate casting.
-4. Learned spells spend [[Mana|Mana]].
-5. Meaningful successful use and duplicate spellbooks can build mastery.
-6. Some spell families branch into stronger evolved forms.
+Spellbooks permanently teach root spell families when the player meets the Will requirement. Simple and Normal spells require **Will 1**, Difficult spells require **Will 2**, and Severe spells require **Will 3**. The current active player roots top out at Difficult, so [[Stone-Skin|Stone Skin]] is the only active root requiring Will 2; the other active roots require Will 1.
 
-See [[Spellbooks-and-Mastery|Spellbooks and Mastery]] for progression and [[Spells|Spells]] for the current spell list.
+Base prepared-family capacity is **2**. Effects such as the [[Mnemonic-Amulet|Mnemonic Amulet]] can change that capacity. Preparation selects root families; selected evolutions remain forms within their root family.
 
-## Active player spell families
+## Current active roots
 
-| Spell | Base Mana | Role |
-|---|---:|---|
-| [Spark](Spark) | 5 | Lightning projectile / Electrified setup |
-| [Ignite](Ignite) | 5 | Fire ignition and terrain interaction |
-| [Confuse](Confuse) | 10 | Control |
-| [Water Jet](Water-Jet) | 7 | Water damage / Waterlogged setup |
-| [Knock](Knock) | 10 | Remote unlocking utility |
-| [Stone Skin](Stone-Skin) | 15 | Defensive self-buff |
-| [Cure Wounds](Cure-Wounds) | 10 | Healing |
-| [Reveal](Reveal) | 8 | Concealment detection |
-| [Dispel](Dispel) | 10 | Magical protection removal |
+See [[Spells|Spells]] for the nine-spell table with Mana, range, Will, and earliest ordinary floor.
 
-**Levitate is retired from the active learned player-spell pool in the current build.** Old definitions remain in the codebase, so older documents may still mention it.
+## Spellcasting proficiency
 
-## Magic and combat
+Learned spell use and Runed Staff use share the [[Combat-Proficiency|Spellcasting]] technique. Higher ranks improve magical accuracy, Potency, penetration, and cast stability.
 
-Learned damage magic does not simply behave like a bow with different graphics. Physical openings are primarily for weapon-like attacks, while learned spell reliability is governed by casting rules and elemental effects use the elemental resolver.
+## Mastery and evolution
 
-## See also
+Meaningful use builds family mastery. Duplicate spellbooks can grant mastery rather than becoming meaningless duplicates. Evolutions add castable variants while the root remains available. See [[Spellbooks-and-Mastery|Spellbooks and Mastery]] and [[Spell-Evolution|Spell Evolution]].
 
-- [[Combat|Combat]]
-- [[Spells|Spells]]
-- [[Spellbooks-and-Mastery|Spellbooks and Mastery]]
-- [[Mana|Mana]]
-- [[Spell-Evolution|Spell Evolution]]
-- [[Elements-and-Surfaces|Elements and Surfaces]]
+## Environment
+
+Elemental magic uses the same resolver as other elemental damage. [[Waterlogged|Waterlogged]], [[Oiled|Oiled]], ground water/oil, equipment, immunity, and temporary ward effects can all alter the final result. See [[Elemental-Resistance|Elemental Resistance]].

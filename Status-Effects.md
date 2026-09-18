@@ -1,43 +1,33 @@
 # Status Effects
 
-ThreatHack surfaces many temporary combat states directly to the player. Some are harmful conditions, some are buffs, and some represent tactical openings or stances.
+ThreatHack uses temporary states for elemental interactions, tactical openings, buffs, and control. Equipment can reduce durations of harmful statuses; individual status immunity/resistance is separate from elemental damage resistance.
 
 ## Elemental conditions
 
-- [[Burning|Burning]] — takes 3 fire damage each turn; water extinguishes it
-- [[Waterlogged|Waterlogged]] — more vulnerable to electricity
-- [[Oiled|Oiled]] — the next ignition lasts twice as long; water removes the oil
-- [[Electrified|Electrified]] — electrical charge that can enable chained effects
+| State | Base behavior |
+|---|---|
+| [Burning](Burning) | Base duration 3; 3 fire damage per tick; Waterlogged prevents the ignition and is consumed; Oiled doubles base duration and is consumed |
+| [Waterlogged](Waterlogged) | Base duration 12; extinguishes Burning; modifies elemental resistance |
+| [Oiled](Oiled) | Base duration 24; cannot apply while Waterlogged; increases fire vulnerability and changes the next ignition |
+| [Electrified](Electrified) | Base duration 2; clears prepared ranged Aim and can be resisted/reduced |
 
-## Tactical openings and control
+## Tactical states
 
 | State | Effect |
 |---|---|
 | **Pinned** | The next movement attempt tears free instead of moving |
 | **Stunned** | Cannot act |
-| **Armor Fractured** | -15 Armor against physical attacks |
-| **Exposed** | Guard and physical Evasion are disabled; next damaging physical hit deals 50% more damage |
-| **Confused** | Actions and movement become unreliable |
-| **Ward-bound** | Movement is restrained by wards |
+| **Armor Fractured** | -15 physical Armor rating; normally 3 turns |
+| **Exposed** | Guard and physical Evasion disabled; next damaging physical hit deals 1.5× damage and consumes Exposed |
+| **Aiming** | Prepared ranged shot state; Electrified interrupts it |
+| **Guarding** | Connected melee pressure is blocked while Guard capacity remains |
 
-## Stances and buffs
+## Magical/support states
 
-| State | Effect |
-|---|---|
-| **Aiming** | Next valid shot gains major accuracy and improved pinning |
-| **Guarding** | Blocks connected melee hits while Guard capacity remains |
-| **Stone Skin** | Strong temporary physical protection |
-| **Ward** | Reduces direct spell damage and blocks hostile control magic |
-| **Reveal** | Concealed creatures can be seen normally |
-| **Centered** | +5% physical evasion and hunger drains 75% slower |
-| **Battle Fervor** | +4 melee/ranged Power rating |
-
-## Other conditions
-
-The game also contains effects such as Sickened, Weakened, Hallucinating, Concealed, Strengthened, equipment penalties, and encounter-specific ward states.
+Stone Skin, Ward, Reveal, Confused, Sickened, Weakened, Strengthened, Hallucinating, Concealed, ward-binding states, and encounter-specific effects use the same actor-state framework but have their own mechanics.
 
 ## See also
 
+- [[Elemental-Resistance|Elemental Resistance]]
 - [[Combat|Combat]]
-- [[Elements-and-Surfaces|Elements and Surfaces]]
 - [[Magic|Magic]]

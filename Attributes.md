@@ -1,26 +1,31 @@
 # Attributes
 
-ThreatHack uses five core attributes. They influence combat and exploration systems, and some equipment has minimum attribute requirements.
+ThreatHack uses five intrinsic attributes. They are compact aptitudes rather than a traditional six-stat RPG sheet, and each attribute feeds several systems.
 
-| Attribute | Main player-facing roles |
+| Attribute | Current implemented roles |
 |---|---|
-| **Might** | Physical power and requirements for heavier weapons, armor, and shields |
-| **Precision** | Accuracy-oriented play and requirements for precision/ranged equipment |
-| **Vitality** | HP and physical durability |
-| **Perception** | Awareness, searching, and detection |
-| **Will** | Mana/spellcasting support and requirements for some caster-oriented equipment |
+| **Might** | melee power/force, Impact/Stability-related calculations, thrown force, carrying, heavy-equipment requirements |
+| **Precision** | ranged/finesse accuracy and power, locks, traps, stealing, precision-equipment requirements |
+| **Vitality** | maximum HP |
+| **Perception** | sight/hearing range, searching, practical-skill support, awareness |
+| **Will** | maximum Mana, spell reliability/aim, Resolve, spell learning, caster-equipment requirements |
 
-## Equipment gating
+## Direct resource scaling
 
-Will is not only a magic resource stat. Current equipment includes Will-gated caster gear; Precision and Might also gate specialist equipment. See [[Equipment-Requirements|Equipment Requirements]] for the consolidated list.
+- Each point of **Vitality** contributes **25 maximum HP**.
+- Each point of **Will** contributes **20 maximum Mana**.
+- Each point of **Might above/below the baseline of 2** changes carrying capacity by **5 weight units**.
 
-## Level growth
+Attributes have a minimum value of 1.
 
-Leveling provides automatic growth, while some level milestones provide player-directed attribute choices. The exact choice set and automatic growth are described on [[Progression|Progression]].
+## Perception
 
-## See also
+Effective Perception includes intrinsic Perception plus equipment and applicable faith bonuses, then clamps to 1–6. It changes sight/hearing range and the deterministic Search radius. See [[Perception|Perception]].
 
-- [[Starting-Stats|Starting Stats]]
-- [[Progression|Progression]]
-- [[Equipment-Requirements|Equipment Requirements]]
-- [[Magic|Magic]]
+## Equipment and magic requirements
+
+Might, Precision, and Will gate some specialist equipment. Will also gates permanent spell learning by difficulty. See [[Equipment-Requirements|Equipment Requirements]] and [[Magic|Magic]].
+
+## Player-selected growth
+
+The player's direct attribute-choice milestones apply only to **Might, Precision, and Will**, beginning at levels 3, 5, 8, and 13 within the current level-20 cap. Vitality and Perception do not appear in that manual milestone choice. See [[Progression|Progression]].

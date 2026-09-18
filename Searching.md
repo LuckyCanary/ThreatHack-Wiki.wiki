@@ -1,14 +1,28 @@
 # Searching
 
-Press **X** to Search / Examine. Searching is the active way to discover hidden traps and other concealed features.
+Search inspects a deterministic visible footprint for hidden features. It is not a repeated random roll on every tile.
 
-Revealing a trap does **not** make it safe. Face a revealed floor trap or trapped chest and use the contextual interaction to attempt a disarm. Failed disarms leave the trap armed, cause minor damage, and can alert nearby enemies.
+## Radius
 
-Search is a practiced non-combat skill: successful accomplishments advance its visible rank independently of character level.
+Base search radius is 3. Effective [[Perception|Perception]] modifies it according to:
+
+`radius = clamp(3 + Perception - 2, 2, 6)`
+
+Only tiles the actor has line of sight to are searched.
+
+## What Search can reveal
+
+- [[Secret-Doors|secret doors]], which become ordinary closed doors when found
+- hidden floor traps
+- traps on chests
+
+The exact searched footprint is briefly highlighted. The map remembers searched tiles; attempting to Search when the entire current footprint has already been thoroughly searched is refused instead of encouraging repetitive searching.
+
+Search itself produces **Quiet** noise (base radius 4), so nearby listeners can still respond.
 
 ## See also
 
 - [[Exploration|Exploration]]
+- [[Perception|Perception]]
+- [[Noise|Noise]]
 - [[Traps|Traps]]
-- [[Progression|Progression]]
-- [[Ring-of-Vigilance|Ring of Vigilance]]

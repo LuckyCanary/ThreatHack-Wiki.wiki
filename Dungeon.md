@@ -20,3 +20,7 @@ The public v0.1.0 playtest covers Era 1 across the Main Ruins, optional branch r
 - [[Traps|Traps]]
 
 See [[Campaign|Campaign]] for the overall Era 1 objective.
+
+## Related reference
+
+See [[Dungeon-Interaction-Matrix|Dungeon Interaction Matrix]].

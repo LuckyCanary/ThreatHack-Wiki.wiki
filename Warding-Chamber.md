@@ -1,23 +1,19 @@
 # Warding Chamber
 
-The Warding Chamber is a special Era 1 encounter room built around the ward network rather than ordinary random combat.
+The Warding Chamber is a special Era 1 encounter landmark built around the ward network rather than an ordinary random combat room.
 
-## Encounter identity
+## Where it appears
 
-The room combines [[Ward-Construct|Ward Constructs]], [[Ward-Wisp|Ward Wisps]], and [[Glyph-Scarab|Glyph Scarabs]] with ward machinery and room-specific progression. These enemies are designed to support one another rather than act as unrelated monsters.
+The current dungeon graph assigns one Warding Chamber landmark budget to **Warding 1 (logical depth 6)** and one to **Warding 2 (logical depth 7)**. Major Warding Chambers are no longer injected by generic floor-number logic outside the Warding branch.
 
-- Ward Constructs provide direct pressure and protection.
-- Ward Wisps coordinate and support the network.
-- Glyph Scarabs maintain ward infrastructure and can repair supported ward entities/remains.
+## Encounter ecology
 
-## Progression role
+The chamber combines [[Ward-Construct|Ward Constructs]], [[Ward-Wisp|Ward Wisps]], and [[Glyph-Scarab|Glyph Scarabs]] with ward machinery. Their behavior is deliberately interdependent: constructs provide direct pressure, wisps operate support/network behaviors, and scarabs can maintain or repair ward infrastructure.
 
-The Warding route contains guaranteed Warding Chamber landmarks before the Geomancer terminus. Their mechanics teach the player to read ward-network relationships before the boss encounter expands those ideas.
+The chambers teach the ward relationships that are expanded in the [[Geomancer|Geomancer]] finale.
 
 ## See also
 
 - [[Warding-Route|Warding Route]]
-- [[Ward-Construct|Ward Construct]]
-- [[Ward-Wisp|Ward Wisp]]
-- [[Glyph-Scarab|Glyph Scarab]]
-- [[Geomancer|Geomancer]]
+- [[Creature-Interaction-Matrix|Creature Interaction Matrix]]
+- [[Dungeon-Interaction-Matrix|Dungeon Interaction Matrix]]

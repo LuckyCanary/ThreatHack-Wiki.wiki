@@ -15,3 +15,7 @@ Darkness limits unaided vision. Permanent environmental lights such as braziers,
 ## Rooms
 
 The dungeon mixes procedural rooms with authored semantic room types. Era 1 includes specialized spaces such as Meditation Halls, Chapels, Barracks, Survey-related spaces, Warding Chambers, and other geomantic rooms.
+
+## Related reference
+
+See [[HERE-Interactions|HERE Interactions]].

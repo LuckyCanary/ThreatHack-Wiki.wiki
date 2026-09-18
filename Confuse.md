@@ -1,17 +1,17 @@
 # Confuse
 
-Applies [[Confused|Confused]] for a base duration of 4 turns. Maximum range 5.
-
-## Base spell
+Confuse is an active Tier-0 learned control spell.
 
 | Property | Value |
 |---|---|
 | Mana | 10 |
-| Targeting | Actor |
-| Effect | Control |
+| Learning requirement | Will 1 |
+| Earliest ordinary access | Floor 3 |
+| Target | Actor |
+| Maximum range | 5 |
+| Base duration | 4 |
+| Base Potency rating | 5 |
 
-## See also
+It applies Confused rather than dealing direct elemental damage.
 
-- [[Spells|Spells]]
-- [[Magic|Magic]]
-- [[Status-Effects|Status Effects]]
+See [[Magic|Magic]] and [[Status-Effects|Status Effects]].

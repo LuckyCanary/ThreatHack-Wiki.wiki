@@ -2,27 +2,33 @@
 
 [[Home|Home]]
 - [[Reference-Index|Reference Index]]
+- [[Interaction-Matrix|Interaction Matrix]]
 
 **Getting Started**
 - [[Getting-Started|Getting Started]]
 - [[Controls|Controls]]
 - [[Mouse-Controls|Mouse Controls]]
-- [[Starting-Stats|Starting Stats]]
+- [[HERE-Interactions|HERE Interactions]]
+- [[Waiting|Waiting]]
 - [[Campaign|Campaign]]
 
-**Mechanics**
-- [[Mechanics|Mechanics]]
+**Combat & Character**
 - [[Combat|Combat]]
-- [[Magic|Magic]]
-- [[Elements-and-Surfaces|Elements and Surfaces]]
-- [[Progression|Progression]]
-- [[Hunger|Hunger]]
-- [[Exploration|Exploration]]
-- [[Traps|Traps]]
-
-**Character & Companion**
+- [[Withdraw|Withdraw]]
+- [[Combat-Proficiency|Combat Proficiency]]
+- [[Action-Timing|Action Timing]]
 - [[Attributes|Attributes]]
+- [[Perception|Perception]]
+- [[Practical-Skills|Practical Skills]]
 - [[Fang|Fang]]
+- [[Fang-Commands|Fang Commands]]
+
+**Magic & Environment**
+- [[Magic|Magic]]
+- [[Spells|Spells]]
+- [[Spell-Evolution|Spell Evolution]]
+- [[Elements-and-Surfaces|Elements and Surfaces]]
+- [[Elemental-Resistance|Elemental Resistance]]
 - [[Status-Effects|Status Effects]]
 
 **Items**
@@ -31,25 +37,20 @@
 - [[Armor|Armor]]
 - [[Equipment-Requirements|Equipment Requirements]]
 - [[Jewelry|Jewelry]]
-- [[Potions|Potions]]
-- [[Scrolls|Scrolls]]
-- [[Spellbooks|Spellbooks]]
+- [[Consumables|Consumables]]
+- [[Loot-and-Availability|Loot and Availability]]
 
 **World**
 - [[Dungeon|Dungeon]]
 - [[Branches|Branches]]
 - [[Creatures|Creatures]]
-- [[NPCs|NPCs]]
-- [[Merchants|Merchants]]
-- [[Fountains|Fountains]]
+- [[Creature-Stats|Creature Stats]]
+- [[Searching|Searching]]
+- [[Secret-Doors|Secret Doors]]
+- [[Traps|Traps]]
 
-**Faith**
-- [[Faith-and-Altars|Faith and Altars]]
-- [[Favor|Favor]]
-- [[Red-Hunt|Red Hunt]]
-- [[Veiled-Path|Veiled Path]]
-
-**Era 1 finale**
+**Era 1 Finale**
 - [[Warding-Route|Warding Route]]
 - [[Warding-Chamber|Warding Chamber]]
 - [[Geomancer|Geomancer]]
+- [[Geomancers-Staff|Geomancer's Staff]]

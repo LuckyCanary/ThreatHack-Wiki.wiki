@@ -1,17 +1,16 @@
 # Ignite
 
-Targets a tile at up to range 5. Its main identity is ignition: it can apply Burning, mutate fire-reactive terrain, and interact with prepared ammunition.
-
-## Base spell
+Ignite is an active Tier-0 learned Fire spell aimed at a tile.
 
 | Property | Value |
 |---|---|
 | Mana | 5 |
-| Targeting | Tile |
-| Effect | 1 fire plus ignition |
+| Learning requirement | Will 1 |
+| Earliest ordinary access | Floor 2 |
+| Maximum range | 5 |
+| Base damage | 1 Fire |
+| Effects | Burning, terrain mutation, prepared-ammunition ignition interaction |
 
-## See also
+Ignite's mastery-3 choices are Fireball, Firewall, and [[Searing-Brand|Searing Brand]]. The root remains castable after evolving.
 
-- [[Spells|Spells]]
-- [[Magic|Magic]]
-- [[Fire|Fire]]
+See [[Fire|Fire]] and [[Spell-Evolution|Spell Evolution]].

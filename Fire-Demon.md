@@ -1,23 +1,25 @@
 # Fire Demon
 
-Fire-aligned evasive caster. It ignores fire/Burning pressure but is vulnerable to water.
-
-## Base profile
+The **Fire Demon** is the current implemented name of the Era 1 fire-aligned environmental creature.
 
 | Property | Value |
-|---|---|
-| Body HP | 24 |
-| Innate Armor | 0 |
+|---|---:|
+| HP | 24 |
+| Armor | 0 |
+| Magic Resistance | 1 |
+| Movement time | 80% |
+| XP | 32 |
 | Physical Evasion | 18% |
-| Movement | Fast (80% movement time) |
-| Elemental profile | Fire immune; Water vulnerability; Burning immune |
+| Fire resistance | 90% + Fire immunity |
+| Water resistance | -50% vulnerability |
+| Burning | Immune |
 
-## Strategy notes
+## Environment interaction
 
-ThreatHack creatures are intended to be read in context. Nearby allies, terrain, surfaces, equipment, and room mechanics can matter as much as the creature's raw profile.
+Fire Demons are tied to the oil/fire ecosystem rather than being only ordinary room population. Newly ignited connected oil can rarely produce one, with the ignition event controlling the emergence so a connected pool does not repeatedly spawn them from the same ignition.
 
 ## See also
 
-- [[Creatures|Creatures]]
-- [[Combat|Combat]]
-- [[Elements-and-Surfaces|Elements and Surfaces]]
+- [[Fire|Fire]]
+- [[Oil|Oil]]
+- [[Elemental-Interaction-Matrix|Elemental Interaction Matrix]]

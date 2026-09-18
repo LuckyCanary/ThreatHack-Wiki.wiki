@@ -1,17 +1,14 @@
 # Dispel
 
-Targets an actor at up to range 5 and removes supported magical Ward protection.
-
-## Base spell
+Dispel is an active Tier-1 learned spell that removes Magic Ward from an actor.
 
 | Property | Value |
 |---|---|
 | Mana | 10 |
-| Targeting | Actor |
-| Effect | Counter-magic |
+| Learning requirement | Will 1 |
+| Earliest ordinary access | Floor 4 |
+| Target | Actor |
+| Maximum range | 5 |
+| Effect | Removes `magic_ward` |
 
-## See also
-
-- [[Spells|Spells]]
-- [[Magic|Magic]]
-- [[Status-Effects|Status Effects]]
+See [[Magic|Magic]] and [[Spell-Evolution|Spell Evolution]].

@@ -1,48 +1,50 @@
 # Spell Evolution
 
-Some learned spell families can transform through use and duplicate spellbooks. Evolutions are authored branches, not automatic linear replacements, and the root form remains available.
+Repeated meaningful use can unlock choices within a learned root family. Evolutions **add forms** to the family; choosing an evolution does not delete the root spell.
 
-## Foundation choice — mastery 1
+Mastery thresholds are **1, 3, and 6 points**. One mastery point is earned every 3 meaningful casts, subject to anti-farming caps. A duplicate spellbook grants +1 mastery point.
 
-Every mastered family first chooses one general casting style:
+## Universal first choice — mastery 1
 
 - **Efficient** — learned casts cost 3 less Mana.
-- **Stable** — channel-failure chance is reduced by 8%.
+- **Stable** — reduces channel/cast failure by 8 percentage points.
 
-## Ignite family
+## Ignite
 
-At mastery 3, [[Ignite|Ignite]] can branch toward:
+At mastery 3: **Fireball**, **Firewall**, or **Searing Brand**.
 
-- **Fireball** — aimed area explosion
-- **Firewall** — persistent terrain denial
-- **Searing Brand** — focused single-target burning pressure
+At mastery 6 those paths become **Greater Fireball**, **Lasting Firewall**, or **White-Hot Brand**.
 
-At mastery 6, the chosen branch deepens into **Greater Fireball**, **Lasting Firewall**, or **White-Hot Brand**.
+## Spark
 
-## Spark family
+Mastery 3: **Lightning Strike**. Mastery 6: **Chain Lightning**.
 
-At mastery 3, [[Spark|Spark]] can become **Lightning Strike**, a stronger focused lightning attack. At mastery 6 that path becomes **Chain Lightning**.
+## Water Jet
 
-## Water Jet family
+Mastery 3: **Backwash** or **Deluge**. Mastery 6: **Riptide** or **Greater Deluge**.
 
-At mastery 3, [[Water-Jet|Water Jet]] can branch into:
+## Stone Skin
 
-- **Backwash** — Waterlogged displacement
-- **Deluge** — area water damage and Waterlogged application
+Mastery 3: **Bulwark** or **Ward**. Mastery 6: **Adamant Skin** or **Greater Ward**.
 
-At mastery 6 those paths deepen into **Riptide** or **Greater Deluge**.
+## Selected exact evolved values
 
-## Stone Skin family
+| Form | Mana | Notable values |
+|---|---:|---|
+| Greater Fireball | 24 | 28 Fire damage, 3×3 area |
+| Firewall | 11 | base damage 4, duration 10 |
+| Lasting Firewall | 14 | duration 18 |
+| Searing Brand | 9 | damage 10 |
+| White-Hot Brand | 14 | damage 18 |
+| Lightning Strike | 15 | 35 Lightning damage + Electrified |
+| Chain Lightning | 20 | chained Lightning form |
+| Backwash | 10 | displacement 2 + Waterlogged |
+| Riptide | 14 | displacement/effect power 3; potency 8 |
+| Deluge | 15 | 10 Water damage in plus-shaped area + Waterlogged |
+| Greater Deluge | 20 | 14 Water damage, 3×3 area |
+| Bulwark | 15 | Stone Skin duration 12 |
+| Adamant Skin | 18 | Stone Skin duration 16 |
+| Ward | 15 | Magic Ward duration 8 |
+| Greater Ward | 18 | Magic Ward duration 12 |
 
-At mastery 3, [[Stone-Skin|Stone Skin]] can branch into:
-
-- **Bulwark** — stronger physical protection
-- **Ward** — direct-spell mitigation and hostile-control protection
-
-At mastery 6 those paths deepen into **Adamant Skin** or **Greater Ward**.
-
-## See also
-
-- [[Spellbooks-and-Mastery|Spellbooks and Mastery]]
-- [[Magic|Magic]]
-- [[Status-Effects|Status Effects]]
+See [[Searing-Brand|Searing Brand]], [[Fireball|Fireball]], [[Lightning-Strike|Lightning Strike]], [[Backwash|Backwash]], and [[Deluge|Deluge]].
