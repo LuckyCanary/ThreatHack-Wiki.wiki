@@ -1,19 +1,5 @@
-# Loaf of Bread
+# Loaf of Bread (legacy)
 
-Substantial food item.
+Loaf of Bread remains registered for older saves and developer fixtures, but is **not part of current Era 1 production food generation**.
 
-## Effect
-
-Restores 150 nutrition.
-
-## Item properties
-
-| Property | Value |
-|---|---|
-| Category | Food |
-| Stackable | Yes |
-
-## See also
-
-- [Consumables](Consumables)
-- [Identification](Identification)
+It restores **150 nutrition** when present in a migrated save or debug fixture. Current preserved provisions are documented on [Food](Food) and [Loot and Availability](Loot-and-Availability).

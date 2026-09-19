@@ -1,0 +1,5 @@
+# Apple (legacy)
+
+Apple remains registered for older saves and developer fixtures, but is **not part of current Era 1 production food generation**.
+
+It restores **50 nutrition** when present in a migrated save or debug fixture. Current preserved provisions are documented on [Food](Food) and [Loot and Availability](Loot-and-Availability).

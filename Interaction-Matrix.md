@@ -10,6 +10,7 @@ ThreatHack is built around systems changing the meaning of other systems. These 
 | How do Fire, Water, Lightning, Oil, statuses, and surfaces combine? | [Elemental](Elemental-Interaction-Matrix) |
 | What triggers reactions, Guard pressure, Reach, Aim, openings, or Withdraw rules? | [Combat](Combat-Interaction-Matrix) |
 | Which items transform or have unusual cross-system uses? | [Items](Item-Interaction-Matrix) |
+| How do forage, preserved food, cooking, and alchemy connect? | [Cooking and survival](Cooking-and-Alchemy) |
 | How do creatures affect one another or the environment? | [Creatures](Creature-Interaction-Matrix) |
 | How do neutral NPCs, hiring, theft, surrender, and priest services work? | [Social](Social-Interaction-Matrix) |
 | How does Fang interact with commands, food, fountains, routing, and Guard? | [Fang](Fang-Interaction-Matrix) |

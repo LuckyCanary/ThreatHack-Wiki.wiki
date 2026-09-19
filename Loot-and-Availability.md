@@ -1,39 +1,28 @@
 # Loot and Availability
 
-Era 1 does not expose the whole item catalog at once. **Loose-floor loot and merchant stock have separate gates**, while branch rewards and creature-specific drops can bypass those ordinary tables. This distinction matters when asking whether an item is merely defined or actually obtainable in the current demo.
+Era 1 now distinguishes **human-carried preserved provisions** from **dungeon forage**. This reduces the old effect of finding fresh generic groceries scattered across ancient rooms while keeping procedural sustain available.
 
-## Loose-floor progression
+## Preserved food
 
-| Earliest tier | Notable additions to ordinary loose-floor loot |
-|---|---|
-| Floor 1 | Unidentified potions/scrolls, Arrows, Bolts, Gold, Apple, Cheese, Bread, Food Ration, Lockpick, Fire Striker, ornamental jewelry, Ring of Frailty, Ring of Clumsiness, Amulet of Burden |
-| Floor 2 | Spark/Ignite spellbooks, Bow, Crossbow, Buckler, Runed Staff, Surveyor's Pick, Runesewn Robe, Ranger's Jerkin, Emberforged Gauntlets, Silentstep Boots, Hawkeye Gloves, Channeler's Wraps, Water Jet spellbook |
-| Floor 3 | Confuse, Knock, Water Jet, Reveal and Cure Wounds spellbooks; Ironroot Greaves, Fleet Boots, Mnemonic Amulet, Ring of Vigilance, Horned Helm, Hunter's Hood, Runeward Cowl |
-| Floor 4 | Pilgrim's Hammer, Ring of Resonance, Ring of Might, Ring of Archery, Windreader Amulet, Forged Cuirass, Kite Shield, Amulet of Fortitude, Ring of Steadfast Guard, Devotional Amulet, Dispel spellbook |
-| Floor 5 | Stone Skin spellbook and late-tier food weighting changes |
+The current provision roster is Field Ration, Dried Fruit, Hard Cheese, and Dried Fish. These can appear through ordinary Era 1 loot/merchant systems, with substantially lower loose-floor weighting than the old Apple/Cheese/Bread table. Field Rations are especially uncommon as random loose-floor food.
 
-Weights vary by floor; appearing in a tier means the item is eligible, not guaranteed.
+## Dungeon forage
 
-## Merchant progression
+Dungeon Fungus Clusters are harvestable into Cave Fungus. Pale Cave Moss can be watered into a lush state and harvested into Pale Moss for alchemy. Some Root Intrusions can provide Kindling. These resources route into the Survival Kit.
 
-| Earliest floor | Notable stock unlocked |
-|---|---|
-| 1 | Basic food, Arrows, Health Potion, Identify/Mapping, Lockpick, Hunting Knife, Ranger's Jerkin; unidentified potion/scroll effects can also appear so shop stock does not reveal an unknown appearance |
-| 2 | Bolts, Fire Striker, Surveyor's Pick, Bow, Buckler, Crossbow, Runed Staff, Runesewn Robe, Strength/Mana potions, Lightning/Knock effects, Spark/Ignite spellbooks, Silentstep Boots, Hawkeye Gloves, Channeler's Wraps |
-| 3 | Confuse, Cure Wounds, Knock, Water Jet and Reveal spellbooks; Backwash/Fireball scrolls; Ring of Vigilance, Horned Helm, Hunter's Hood, Runeward Cowl, Pilgrim's Spear, Fleet Boots |
-| 4 | Dispel spellbook, Pilgrim's Hammer, late rings/amulets, Kite Shield, Forged Cuirass, Emberforged Gauntlets |
-| 5 | Stone Skin spellbook, Pathfinder's Boots |
+## Starting kit
+
+A new run begins with:
+
+- Hunting Knife
+- Padded Tunic
+- one two-portion Field Ration
+- one Kindling Bundle in the Survival Kit
 
 ## Other acquisition paths
 
-- **Starting kit:** Hunting Knife, Padded Tunic, Food Ration.
-- **Survey route:** Pathfinder's Boots are also a capstone reward path rather than only a shop possibility.
-- **Creature/remains tables:** Water Nymphs, Ward creatures, and other actors can have dedicated loot/remains outcomes.
-- **Ruin Delver:** drops what it is actually carrying/scavenged rather than creating a synthetic fixed death bundle.
-- **Era 1 finale:** Geomancer's Staff is a unique capstone reward.
+Survey rewards, creature/remains tables, Ruin Delver carried loot, merchants, authored caches, searchable decorations, and the Era 1 finale continue to use their existing source-specific rules.
 
-## Defined but not ordinary current-demo loot
+Legacy Apple, Cheese Wedge, Loaf of Bread, and Food Ration definitions remain loadable for compatibility but are not part of current production food generation.
 
-Ward Shield and Runic Focus are defined equipment but excluded from ordinary Era 1 procedural/merchant distribution. The Levitate spellbook is retired from the active learned-spell pool. Later-development items such as Everfull Quiver are not ordinary current-demo content.
-
-See [Items](Items), [Merchants](Merchants), and [Branches](Branches).
+See [Food](Food), [Survival Kit](Survival-Kit), [Cooking and Alchemy](Cooking-and-Alchemy), and [Merchants](Merchants).

@@ -1,6 +1,6 @@
 # Getting Started
 
-A new run begins with a **Hunting Knife**, **Padded Tunic**, and **one Food Ration**. There is no pre-run weapon or provision selection in the current flow.
+A new run begins with a **Hunting Knife**, **Padded Tunic**, **one two-portion Field Ration**, and a permanent **Survival Kit** containing one Kindling Bundle. There is no pre-run weapon or provision selection in the current flow.
 
 ThreatHack rewards using terrain, positioning, equipment, consumables, magic, and Fang together rather than treating every encounter as an adjacent damage race.
 

@@ -13,6 +13,8 @@
 | Follow Me | Active tactical order | Clears the temporary order and resumes formation; persistent stance remains |
 | Glyph Scarab remains | Fang not full | Fang can forage the remains and gain nutrition |
 | Ordinary edible corpse / floor food | Foraging permitted | Fang can seek and consume eligible food while respecting leash/stance constraints |
+| Bottle of Water | Pour while adjacent | Extinguishes Burning or washes away Oiled without rolling the fountain drink table |
+| Water Jet | Support target while Burning/Oiled | Can cleanse Fang for 0 direct damage; hostile Water Jet behavior is unchanged |
 | Sickened source | Fang | Fang is naturally immune to Sickened consequences |
 | Automatic Wait | Fang needs rescue/combat attention | Waiting interrupts rather than blindly consuming the full requested wait |
 

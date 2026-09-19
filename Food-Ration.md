@@ -1,22 +1,5 @@
-# Food Ration
+# Food Ration (legacy)
 
-Two-use reserve food.
+Food Ration is retained as a compatibility content ID for older saves and developer fixtures. It is no longer the current starting provision or part of normal Era 1 food distribution.
 
-## Effect
-
-Contains two 250-nutrition portions. A new run starts with one ration.
-
-## Item properties
-
-| Property | Value |
-|---|---|
-| Category | Food |
-
-## Acquisition
-
-One Food Ration is included in every new-run starting kit.
-
-## See also
-
-- [Consumables](Consumables)
-- [Identification](Identification)
+The current item is [Field Ration](Field-Ration), which uses a visible Field Ration → Half Ration transformation instead of an invisible two-charge state.

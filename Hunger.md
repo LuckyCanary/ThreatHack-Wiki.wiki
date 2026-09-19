@@ -1,10 +1,12 @@
 # Hunger
 
-Hunger is a persistent expedition resource for both the player and Fang. Ordinary digestion advances with world time but pauses every fifth turn.
+Hunger is a persistent expedition resource for both the player and Fang. Ordinary digestion advances with world time but pauses every fourth turn.
 
 ## Player
 
 The player starts at **1400 / 1400** hunger. Hunger penalties can reduce melee and ranged power. Fresh corpses give the player 85% of their listed nutrition, while ordinary carried food gives its full listed nutrition.
+
+A **Well Fed** camp meal reduces ordinary hunger drain by **15%** until the next successful camp.
 
 ## Fang
 
@@ -12,16 +14,8 @@ Fang starts at **1500 / 1500** hunger. He emergency-forages only when sufficient
 
 ## Food
 
-- [Apple](Apple) — 50 nutrition
-- [Cheese Wedge](Cheese-Wedge) — 100
-- [Loaf of Bread](Loaf-of-Bread) — 150
-- [Food Ration](Food-Ration) — two 250-nutrition portions
-- [Royal Jelly](Royal-Jelly) — two 300-nutrition portions
+The current Era 1 roster is documented on [Food](Food). A new run starts with a two-portion [Field Ration](Field-Ration), while Cave Fungus provides a dungeon-foraged supplement. Prepared meals can provide Well Fed, Hearty recovery, or Settled Stomach without multiplying their ingredient calories.
 
 Rotten flesh causes hunger-draining sickness rather than preserving its original corpse reward.
 
-## See also
-
-- [Food](Food)
-- [Fang](Fang)
-- [Camping](Camping)
+See [Food](Food), [Fang](Fang), [Camping](Camping), and [Survival Kit](Survival-Kit).

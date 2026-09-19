@@ -23,9 +23,10 @@ Max HP already includes the HP granted by starting Vitality; Max Mana likewise i
 
 - [Hunting Knife](Hunting-Knife)
 - [Padded Tunic](Padded-Tunic)
-- [Food Ration](Food-Ration)
+- [Field Ration](Field-Ration)
+- [Survival Kit](Survival-Kit) with 1 [Kindling Bundle](Kindling-Bundle)
 
-The starting kit supports immediate melee combat and gives two 250-nutrition ration portions without committing the character to a permanent class.
+The starting kit supports immediate melee combat and gives two 250-nutrition ration portions without committing the character to a permanent class. The Survival Kit also provides permanent camp-only cookware/firestarting capability and organized storage for gathered survival materials.
 
 ## See also
 

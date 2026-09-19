@@ -1,20 +1,7 @@
 # Mana Potion
 
-Restores Mana.
+Restores up to **20 Mana**. Mana does not passively regenerate.
 
-## Effect
+Besides ordinary acquisition, field alchemy can brew a Mana Potion from **Bottle of Water + Bottled Wisp Essence**. Two physical bottles enter that recipe, so it produces the Mana Potion plus one Empty Bottle. Brewing identifies the Mana Potion's run-specific appearance.
 
-Restores up to 20 Mana. Mana does not passively regenerate.
-
-## Item properties
-
-| Property | Value |
-|---|---|
-| Category | Potion |
-| Stackable | Yes |
-| Starts unidentified | Yes |
-
-## See also
-
-- [Consumables](Consumables)
-- [Identification](Identification)
+See [Cooking and Alchemy](Cooking-and-Alchemy), [Bottled Wisp Essence](Bottled-Wisp-Essence), and [Identification](Identification).

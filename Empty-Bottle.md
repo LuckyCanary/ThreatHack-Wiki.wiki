@@ -1,14 +1,7 @@
 # Empty Bottle
 
-Reusable liquid container.
+Reusable liquid container and Survival Kit material.
 
-## Effect
+Empty Bottles automatically route into the [Survival Kit](Survival-Kit). They can collect fountain water, collect oil from a barrel, and participate in the existing remains-bottling interactions. Empty Bottles always shatter when thrown.
 
-Produced after drinking a potion; can collect ordinary fountain water or Holy Water from a blessed fountain. Always shatters when thrown.
-
-## Item properties
-
-| Property | Value |
-|---|---|
-| Category | Tool |
-| Stackable | Yes |
+The player's normal potion-use lifecycle returns an Empty Bottle when the consumed physical potion bottle is exhausted. Hot cooking also returns the Water bottle as an Empty Bottle, while the Water + Wisp Essence alchemy recipe preserves its second bottle as an additional Empty Bottle.

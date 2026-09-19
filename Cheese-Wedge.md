@@ -1,19 +1,5 @@
-# Cheese Wedge
+# Cheese Wedge (legacy)
 
-Medium food item.
+Cheese Wedge remains registered for older saves and developer fixtures, but is **not part of current Era 1 production food generation**.
 
-## Effect
-
-Restores 100 nutrition.
-
-## Item properties
-
-| Property | Value |
-|---|---|
-| Category | Food |
-| Stackable | Yes |
-
-## See also
-
-- [Consumables](Consumables)
-- [Identification](Identification)
+It restores **100 nutrition** when present in a migrated save or debug fixture. Current preserved provisions are documented on [Food](Food) and [Loot and Availability](Loot-and-Availability).

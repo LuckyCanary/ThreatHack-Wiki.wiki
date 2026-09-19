@@ -1,19 +1,5 @@
-# Apple
+# Apple (legacy)
 
-Small food item.
+Apple remains registered for older saves and developer fixtures, but is **not part of current Era 1 production food generation**.
 
-## Effect
-
-Restores 50 nutrition.
-
-## Item properties
-
-| Property | Value |
-|---|---|
-| Category | Food |
-| Stackable | Yes |
-
-## See also
-
-- [Consumables](Consumables)
-- [Identification](Identification)
+It restores **50 nutrition** when present in a migrated save or debug fixture. Current preserved provisions are documented on [Food](Food) and [Loot and Availability](Loot-and-Availability).
